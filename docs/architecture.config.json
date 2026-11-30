@@ -1,0 +1,30 @@
+{
+  "startOnLoad": false,
+  "securityLevel": "strict",
+  "theme": "base",
+  "layout": "elk",
+  "look": "classic",
+  "fontFamily": "Georgia, serif",
+  "themeVariables": {
+    "fontFamily": "Georgia, serif",
+    "fontSize": "20px",
+    "lineColor": "#6e795e",
+    "textColor": "#2c2a1e",
+    "edgeLabelBackground": "#faf3d7",
+    "background": "#faf3d7"
+  },
+  "flowchart": {
+    "htmlLabels": false,
+    "curve": "linear",
+    "nodeSpacing": 42,
+    "rankSpacing": 30,
+    "padding": 16,
+    "wrappingWidth": 420,
+    "minNodeWidth": 320,
+    "useMaxWidth": true
+  },
+  "elk": {
+    "mergeEdges": false,
+    "nodePlacementStrategy": "BRANDES_KOEPF"
+  }
+}

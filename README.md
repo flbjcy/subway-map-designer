@@ -25,6 +25,8 @@ flowchart LR
   S --> O[Station positions and route paths]
 ```
 
+The [detailed architecture diagram and its Mermaid source](docs/architecture.md) show the network inputs, intermediate predictions and drawing stages.
+
 The current architecture has about 16.3 million parameters. Every training update combines human-layout denoising and whole-network design losses. Human examples supply a design prior; geometric losses discourage bends, detours, collisions, crowding and excessive distortion. The decoder enforces horizontal, vertical and diagonal segments and consistent shared-edge geometry. Crossings and awkward layouts remain possible.
 
 ## Install and check

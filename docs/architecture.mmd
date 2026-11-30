@@ -1,0 +1,33 @@
+flowchart TB
+  accTitle: How the subway-map model works
+  accDescr: The geographic network conditions a graph Transformer and diffusion model. Random noise is denoised into proposed station positions. Drawing heads predict anchors, turns, corners and station gaps. The structured decoder uses these predictions and the original network to construct vector paths without changing station identities or connections.
+
+  network["Input network<br/>Stations · connections · routes<br/>Geographic coordinates"]
+  encoder["Graph Transformer<br/>4 encoder blocks"]
+  noise["Random noise"]
+  diffusion["Conditional diffusion<br/>8 denoising blocks · 24 DDIM steps"]
+  positions["Proposed station positions"]
+  heads["Drawing heads<br/>4 graph Transformer blocks"]
+  decisions["Drawing decisions<br/>Anchors · turns · corners · station gaps"]
+  decoder["Structured decoder<br/>Shared route paths · ordered stations<br/>Horizontal, vertical and 45° segments"]
+  output["Redrawn map<br/>New station positions and vector paths<br/>Same stations and connections"]
+
+  network --> encoder
+  encoder --> diffusion
+  noise --> diffusion
+  diffusion --> positions
+  positions --> heads
+  heads --> decisions
+  decisions --> decoder
+  decoder --> output
+  network -. "Network structure" .-> heads
+  network -. "Fixed topology" .-> decoder
+
+  classDef given fill:#faf3d7,stroke:#b6ad8a,color:#2c2a1e,stroke-width:1.3px
+  classDef learned fill:#e9eddd,stroke:#637963,color:#2c2a1e,stroke-width:1.6px
+  classDef geometry fill:#f1e5c7,stroke:#9b8150,color:#2c2a1e,stroke-width:1.6px
+  classDef result fill:#e5ebd8,stroke:#637963,color:#2c2a1e,stroke-width:1.6px
+  class network,noise,positions,decisions given
+  class encoder,diffusion,heads learned
+  class decoder geometry
+  class output result

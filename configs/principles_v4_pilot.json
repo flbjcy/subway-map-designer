@@ -1,0 +1,20 @@
+{
+  "seed": 20261129,
+  "quality_steps": 1500,
+  "quality_lr": 0.001,
+  "quality_width": 64,
+  "quality_weight": 0.05,
+  "quality_min_accuracy": 0.75,
+  "quality_min_city_accuracy": 0.6,
+  "steps_per_arm": 1000,
+  "lr": 0.00003,
+  "rollout_steps": 12,
+  "grad_steps": 3,
+  "sample_steps": 50,
+  "regularization_weight": 0.02,
+  "eval_every": 250,
+  "log_every": 25,
+  "gradient_clip": 1.0,
+  "arms": ["supervised", "geometry", "learned_quality"],
+  "checkpoint_sha256": "a723e263c7564c2c35cf8cb93641f4d054ffd2d42c7cc48e38fa255e0c064a5a"
+}

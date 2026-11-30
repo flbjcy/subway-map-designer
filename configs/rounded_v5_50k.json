@@ -1,0 +1,21 @@
+{
+ "seed":20261129,
+ "steps":50000,
+ "generator_lr":0.00003,
+ "refiner_lr":0.0001,
+ "warmup":500,
+ "weight_decay":0.01,
+ "ema_decay":0.999,
+ "rollout_steps":12,
+ "grad_steps":3,
+ "sample_steps":50,
+ "reference_regularization":0.01,
+ "quality_weight":0.005,
+ "eval_every":1000,
+ "save_every":500,
+ "log_every":50,
+ "gradient_clip":1.0,
+ "sampling":"network-weighted-by-clipped-sqrt-station-count-then-reference",
+ "refiner":{"width":256,"layers":4,"heads":8},
+ "initialization_sha256":"a723e263c7564c2c35cf8cb93641f4d054ffd2d42c7cc48e38fa255e0c064a5a"
+}

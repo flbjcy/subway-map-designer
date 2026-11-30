@@ -1,0 +1,42 @@
+{
+  "seed": 20261130,
+  "steps": 50000,
+  "initialization": "from_scratch",
+  "lr": 0.0001,
+  "weight_decay": 0.01,
+  "warmup": 1000,
+  "geometry_weight": 0.2,
+  "geometry_warmup": 5000,
+  "ema_decay": 0.999,
+  "gradient_clip": 1.0,
+  "timesteps": 1000,
+  "sample_steps": 24,
+  "rollout_steps": 24,
+  "grad_steps": 4,
+  "save_every": 250,
+  "eval_every": 1000,
+  "log_every": 50,
+  "model": {
+    "width": 256,
+    "heads": 8,
+    "encoder_layers": 4,
+    "denoiser_layers": 8,
+    "dropout": 0.1,
+    "geographic_residual": true,
+    "stable_blocks": true,
+    "rich_features": true
+  },
+  "heads": {
+    "width": 256,
+    "layers": 4,
+    "heads": 8
+  },
+  "revision": "v9_map_wide_station_spacing",
+  "map_spacing": {
+    "lower": 0.65,
+    "upper": 1.6,
+    "edge_weight": 1.0,
+    "corridor_weight": 0.35,
+    "local_weight": 0.1
+  }
+}

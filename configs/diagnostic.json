@@ -1,0 +1,8 @@
+{
+  "model":{"width":64,"heads":4,"encoder_layers":1,"denoiser_layers":2,"dropout":0.0},
+  "timesteps":100,"sample_steps":30,"steps":1000,"batch_size":4,"seed":20261128,
+  "lr":0.001,"weight_decay":0.01,"gradient_clip":1.0,"cpu_threads":2,
+  "geometry_warmup_steps":100,"geometry_every":2,"geometry_max_noise_fraction":0.6,
+  "log_every":100,"eval_every":500,"sample_cities":1,
+  "geometry_weights":{"angle":0.03,"turning":0.02,"detour":0.03,"station_clearance":0.15,"edge_clearance":0.05,"station_edge_clearance":0.05,"crossing":0.05,"geographic_direction":0.03,"frame":0.1,"ring_area":0.1}
+}

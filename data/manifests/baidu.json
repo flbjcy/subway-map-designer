@@ -1,0 +1,6480 @@
+[
+  {
+    "city": "beijing",
+    "city_metadata": {
+      "cn_name": "\u5317\u4eac\u5e02",
+      "cename": "beijing",
+      "code": 131,
+      "cpre": "bj"
+    },
+    "source": "baidu",
+    "catalog_version": "2026112701",
+    "status": "excluded_test_or_related_city"
+  },
+  {
+    "city": "shanghai",
+    "city_metadata": {
+      "cn_name": "\u4e0a\u6d77\u5e02",
+      "cename": "shanghai",
+      "code": 289,
+      "cpre": "shh",
+      "cxfDis": 0
+    },
+    "source": "baidu",
+    "catalog_version": "2026112701",
+    "status": "downloaded",
+    "url": "https://map.baidu.com/fwmap/upload/subway_data/sw_shanghai.xml?2026112701",
+    "file": "raw/baidu/shanghai.xml",
+    "sha256": "dd6685dfeb6f223d477cf71311671025d72e17f9f36198e19c532bdfa2e81ad9",
+    "bytes": 208150,
+    "retrieved_at": "2026-11-29T16:41:13.239622+00:00",
+    "audit": {
+      "route_records": 25,
+      "station_observations": 604,
+      "unique_nonempty_station_uids": 412,
+      "missing_uids": 0,
+      "nonstation_shape_points": 369,
+      "missing_or_invalid_schematic": 0,
+      "missing_or_invalid_geographic_fields": 141,
+      "conflicting_uid_observations": [
+        {
+          "uid": "c6de303a996927a041ab9ad9",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "d157882c48c2934cd3f49ed9",
+          "fields": [
+            "px",
+            "py"
+          ]
+        },
+        {
+          "uid": "20fdd70650e300ad2cfaa7d9",
+          "fields": [
+            "sid",
+            "x",
+            "px",
+            "py"
+          ]
+        },
+        {
+          "uid": "343aa820df4728442ad7abd9",
+          "fields": [
+            "sid",
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "5bfd3476e7bc47605bf6bea5",
+          "fields": [
+            "px",
+            "py"
+          ]
+        },
+        {
+          "uid": "ca02562f160a30200c3dda4a",
+          "fields": [
+            "px",
+            "py"
+          ]
+        },
+        {
+          "uid": "6395f6745c12d31fc7effbd9",
+          "fields": [
+            "px",
+            "py"
+          ]
+        },
+        {
+          "uid": "d37cdeef88813cb716c8f6d9",
+          "fields": [
+            "px",
+            "py"
+          ]
+        },
+        {
+          "uid": "2be28709740e4c06203bf2d9",
+          "fields": [
+            "px",
+            "py"
+          ]
+        },
+        {
+          "uid": "2b63945565ebb27fcc04efd9",
+          "fields": [
+            "sid",
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "bad9713e7f6bf160f4b916e8",
+          "fields": [
+            "sid",
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "dfb631026a2bea753717dc47",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "92e911a8a616e9644154d7d9",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "49da5d573370194b9ce321d9",
+          "fields": [
+            "px",
+            "py"
+          ]
+        },
+        {
+          "uid": "31b6aeefc10b565fb1077d9f",
+          "fields": [
+            "sid"
+          ]
+        },
+        {
+          "uid": "b3721bece30ad8582ab97cd9",
+          "fields": [
+            "px",
+            "py"
+          ]
+        },
+        {
+          "uid": "97cc5de2781c4681f70e77d9",
+          "fields": [
+            "px",
+            "py"
+          ]
+        },
+        {
+          "uid": "c2e2ee0eb10d0c73038972d9",
+          "fields": [
+            "sid",
+            "x",
+            "y",
+            "px",
+            "py"
+          ]
+        },
+        {
+          "uid": "3c0a6be493fd1da9c72ba1e2",
+          "fields": [
+            "px",
+            "py"
+          ]
+        },
+        {
+          "uid": "e4eeb3056cf31073266e98de",
+          "fields": [
+            "sid",
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "d73063f755192ee8dad891de",
+          "fields": [
+            "px",
+            "py"
+          ]
+        },
+        {
+          "uid": "848c32ece30ad8582bb97c87",
+          "fields": [
+            "sid",
+            "x",
+            "y",
+            "px",
+            "py"
+          ]
+        },
+        {
+          "uid": "ca8749e5a59333554351c0de",
+          "fields": [
+            "px",
+            "py"
+          ]
+        },
+        {
+          "uid": "302c1c82e310f2aaca213dde",
+          "fields": [
+            "px",
+            "py"
+          ]
+        },
+        {
+          "uid": "0b8d91ee92e17dabc71b7569",
+          "fields": [
+            "px",
+            "py"
+          ]
+        },
+        {
+          "uid": "bac38f0792b68e5dffa77869",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "9ea87a167967957c96f08c69",
+          "fields": [
+            "px",
+            "py"
+          ]
+        },
+        {
+          "uid": "c0374dc1879e82b225e0a0b8",
+          "fields": [
+            "sid",
+            "x"
+          ]
+        },
+        {
+          "uid": "9d4b90b9321db961dcee8b47",
+          "fields": [
+            "px",
+            "py"
+          ]
+        },
+        {
+          "uid": "3300a2df36beb45380288a47",
+          "fields": [
+            "px",
+            "py"
+          ]
+        },
+        {
+          "uid": "d91611fbc46333c4932ca3a8",
+          "fields": [
+            "px",
+            "py"
+          ]
+        },
+        {
+          "uid": "af89910ff0217e2e343a710f",
+          "fields": [
+            "px",
+            "py"
+          ]
+        },
+        {
+          "uid": "a3cf64a2adb37d159e82eada",
+          "fields": [
+            "px",
+            "py"
+          ]
+        }
+      ],
+      "amap_overlap": {
+        "amap_city": "shanghai",
+        "exact_name_overlap": 416,
+        "amap_names": 418,
+        "baidu_names": 433,
+        "amap_only": [
+          "\u56fd\u5bb6\u4f1a\u5c55\u4e2d\u5fc3(2\u53f7\u7ebf)",
+          "\u6d66\u4e1c1\u53f72\u53f7\u822a\u7ad9\u697c"
+        ],
+        "baidu_only": [
+          "\u4e0a\u6d77\u5357\u7ad9(\u91d1\u5c71\u94c1\u8def)",
+          "\u4e1c\u5ddd\u8def(5\u53f7\u7ebf\u652f\u7ebf)",
+          "\u4ead\u6797",
+          "\u53f6\u69ad",
+          "\u56fd\u5bb6\u4f1a\u5c55\u4e2d\u5fc3",
+          "\u65b0\u6865",
+          "\u6625\u7533",
+          "\u66f9\u6768\u8def(14)",
+          "\u6c5f\u6768\u5357\u8def",
+          "\u6d66\u4e1c1\u53f72\u53f7\u822a\u7ad9\u697c(2\u53f7\u7ebf)",
+          "\u6d66\u4e1c1\u53f72\u53f7\u822a\u7ad9\u697c(\u5e02\u57df\u673a\u573a\u7ebf)",
+          "\u6d66\u4e1c1\u53f72\u53f7\u822a\u7ad9\u697c(\u78c1\u6d6e\u7ebf)",
+          "\u8398\u5e84(\u91d1\u5c71\u94c1\u8def)",
+          "\u8f66\u58a9",
+          "\u91d1\u5c71\u536b",
+          "\u91d1\u5c71\u56ed\u533a",
+          "\u9f99\u9633\u8def(\u78c1\u6d6e\u7ebf)"
+        ],
+        "status": "candidate_only_not_identity_or_topology_verified"
+      },
+      "training_ready": false
+    }
+  },
+  {
+    "city": "guangzhou",
+    "city_metadata": {
+      "cn_name": "\u5e7f\u5dde\u5e02",
+      "cename": "guangzhou",
+      "code": 257,
+      "cpre": "gzh"
+    },
+    "source": "baidu",
+    "catalog_version": "2026112701",
+    "status": "downloaded",
+    "url": "https://map.baidu.com/fwmap/upload/subway_data/sw_guangzhou.xml?2026112701",
+    "file": "raw/baidu/guangzhou.xml",
+    "sha256": "a613cad9e0944353878012808a9a49a8deea99f19dab239154b00925761b5533",
+    "bytes": 193765,
+    "retrieved_at": "2026-11-29T16:41:13.239023+00:00",
+    "audit": {
+      "route_records": 33,
+      "station_observations": 611,
+      "unique_nonempty_station_uids": 293,
+      "missing_uids": 209,
+      "nonstation_shape_points": 357,
+      "missing_or_invalid_schematic": 0,
+      "missing_or_invalid_geographic_fields": 349,
+      "conflicting_uid_observations": [
+        {
+          "uid": "35fa51fd5b009d930bb93adf",
+          "fields": [
+            "sid",
+            "x",
+            "y",
+            "px",
+            "py"
+          ]
+        },
+        {
+          "uid": "ed21f81195be8a4e2db17edf",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "d597c92d9f0580f47ab55c83",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "b5345735381517cbc036443b",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "12279b29d9158dcac16c142b",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "b3741bece30ad8582ab97cdf",
+          "fields": [
+            "sid",
+            "x"
+          ]
+        },
+        {
+          "uid": "dcb8e4ec781e5cb8f8f0cb2b",
+          "fields": [
+            "sid",
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "8415d06aec6547822bb97c72",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "c1c2e10c884d0b59b120a847",
+          "fields": [
+            "sid",
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "90947784539870eaa4c7564a",
+          "fields": [
+            "sid",
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "18b921a72d5f6ae9d1f49e7a",
+          "fields": [
+            "sid",
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "5a5fffdc5cca423ead31e5af",
+          "fields": [
+            "sid",
+            "x"
+          ]
+        },
+        {
+          "uid": "d9c15e46613535bbfd0eb025",
+          "fields": [
+            "sid",
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "b7e284be255d8121704b8722",
+          "fields": [
+            "sid",
+            "x"
+          ]
+        },
+        {
+          "uid": "5a04c6014ff6cf5541d63e84",
+          "fields": [
+            "sid",
+            "y"
+          ]
+        },
+        {
+          "uid": "d33132f710b5a7a5108824cd",
+          "fields": [
+            "sid",
+            "x",
+            "y"
+          ]
+        }
+      ],
+      "amap_overlap": {
+        "amap_city": "guangzhou",
+        "exact_name_overlap": 330,
+        "amap_names": 333,
+        "baidu_names": 496,
+        "amap_only": [
+          "\u5e86\u76db",
+          "\u673a\u573a\u5317(T2)",
+          "\u6797\u5cb3\u4e1c(2\u53f7\u7ebf)"
+        ],
+        "baidu_only": [
+          "",
+          "\u4e09\u5c71\u65b0\u57ce\u5317",
+          "\u4e09\u5c71\u65b0\u57ce\u5357",
+          "\u4e09\u6c34\u5317\u7ad9",
+          "\u4e0b\u4e2d\u8def",
+          "\u4e1c\u4e50\u8def",
+          "\u4e1c\u57ce\u5357\u7ad9",
+          "\u4e1c\u73af\u7ad9",
+          "\u4e1c\u839e\u6e2f",
+          "\u4e1c\u839e\u897f\u7ad9",
+          "\u4e2d\u533a",
+          "\u4e2d\u5802",
+          "\u4e2d\u5c71\u516c\u56ed",
+          "\u4e50\u540c",
+          "\u4e5d\u4f5b",
+          "\u4e91\u4e1c\u6d77\u7ad9",
+          "\u4e91\u5c71\u7ad9",
+          "\u4e9a\u827a\u516c\u56ed",
+          "\u4f1a\u5c55\u4e1c",
+          "\u4f1a\u5c55\u4e2d",
+          "\u4f1a\u5c55\u897f",
+          "\u4f1a\u8bae\u4e2d\u5fc3",
+          "\u4f26\u6559",
+          "\u4f5b\u5871",
+          "\u4f5b\u5c71\u5927\u5b66",
+          "\u4f5b\u5c71\u7ad9",
+          "\u4f5b\u5c71\u897f",
+          "\u4f5b\u5c71\u897f\u7ad9",
+          "\u5174\u4e1a\u4e1c\u8def",
+          "\u5316\u9f99\u5357",
+          "\u5317\u5e08\u5927\u5b9e\u9a8c\u5b66\u6821",
+          "\u5317\u6ed8\u897f\u7ad9",
+          "\u533a\u5c11\u5e74\u5bab(\u841d\u5c97)",
+          "\u534e\u7fe0\u8def",
+          "\u5357\u6d77\u5927\u5b66\u57ce",
+          "\u5357\u98ce",
+          "\u535a\u7231\u4e2d\u8def",
+          "\u539a\u8857",
+          "\u53e0\u6ed8",
+          "\u56db\u4f1a\u7ad9",
+          "\u5730\u94c1\u6c34\u897f",
+          "\u5730\u94c1\u957f\u5e73",
+          "\u5730\u94c1\u9999\u96ea",
+          "\u590f\u4e1c",
+          "\u590f\u897f",
+          "\u5927\u58a9",
+          "\u5927\u65fa\u7ad9",
+          "\u5927\u6717\u9547\u7ad9",
+          "\u5927\u6e90",
+          "\u5927\u77f3\u4e1c",
+          "\u5927\u826f\u949f\u697c",
+          "\u5b5d\u5fb7\u4e1c",
+          "\u5b63\u534e\u516d\u8def",
+          "\u5b98\u6865\u5317\u7ad9",
+          "\u5bee\u6b65\u7ad9",
+          "\u5c0f\u91d1\u53e3\u7ad9",
+          "\u5c91\u6751",
+          "\u5cad\u5934",
+          "\u5cad\u5934\u4e1c",
+          "\u5cb3\u6b65",
+          "\u5cfb\u6cf0\u8def",
+          "\u5e02\u6c11\u5e7f\u573a",
+          "\u5e38\u5e73\u4e1c\u7ad9",
+          "\u5e38\u5e73\u5357\u7ad9",
+          "\u5e3d\u5cf0\u5c71",
+          "\u5e72\u90e8\u5065\u5eb7\u4e2d\u5fc3",
+          "\u5e73\u5357",
+          "\u5e73\u897f",
+          "\u5e7f\u5dde\u5854\u4e1c",
+          "\u5e7f\u5dde\u5927\u5b66\u57ce",
+          "\u5e7f\u5dde\u767d\u4e91\u7ad9(\u5e7f\u6e05\u57ce\u9645\u7ebf)",
+          "\u5e7f\u5dde\u83b2\u82b1\u5c71\u7ad9",
+          "\u5e7f\u5dde\u957f\u9686\u7ad9",
+          "\u5e7f\u6559",
+          "\u5e86\u76db(\u5357\u6c99\u5317)",
+          "\u5eb7\u6021\u516c\u56ed",
+          "\u5f00\u6e90\u5927\u9053\u4e1c",
+          "\u60e0\u5dde\u5317\u7ad9",
+          "\u60e0\u73af\u7ad9",
+          "\u6566\u539a",
+          "\u6587\u7ff0\u6e56\u516c\u56ed(\u5b63\u534e\u5b9e\u9a8c\u5ba4)",
+          "\u65b0\u4e30\u8def",
+          "\u65b0\u5858\u5357",
+          "\u65b0\u9f99",
+          "\u671b\u725b\u58a9",
+          "\u673a\u573a\u5317(2\u53f7\u822a\u7ad9\u697c)",
+          "\u677e\u5c71\u6e56\u5317\u7ad9",
+          "\u6797\u5cb3\u4e1c",
+          "\u6797\u5cb3\u4e1c(\u5357\u6d77\u6709\u8f68\u7535\u8f661\u53f7\u7ebf)",
+          "\u6797\u5cb3\u5317",
+          "\u6a1f\u6728\u5934\u4e1c\u7ad9",
+          "\u6c34\u897f(\u6709\u8f68)",
+          "\u6c38\u5b81\u5317",
+          "\u6c38\u5b81\u5357",
+          "\u6c5f\u9ad8",
+          "\u6c99\u4e95\u897f",
+          "\u6ca5\u6797\u5317\u7ad9",
+          "\u6d2a\u6885",
+          "\u6d32\u5fc3",
+          "\u6df1\u5733\u673a\u573a(3\u53f7\u822a\u7ad9\u697c)",
+          "\u6df1\u5733\u673a\u573a\u5317",
+          "\u6e05\u57ce",
+          "\u6f6d\u6d32\u4f1a\u5c55",
+          "\u71d5\u6e56",
+          "\u72ee\u5c71\u5317\u7ad9",
+          "\u72ee\u5c71\u7ad9",
+          "\u72ee\u5cad",
+          "\u730e\u5fb7\u5927\u6865\u5357",
+          "\u7389\u5668\u8857",
+          "\u7389\u5ca9\u8def",
+          "\u73af\u5e02\u5317",
+          "\u7436\u6d32\u5854",
+          "\u7436\u6d32\u5927\u6865\u5357",
+          "\u7436\u918d",
+          "\u756a\u79ba\u7ad9",
+          "\u767d\u4e91\u673a\u573a\u4e1c(3\u53f7\u822a\u7ad9\u697c)",
+          "\u767d\u4e91\u673a\u573a\u5317(2\u53f7\u822a\u7ad9\u697c)",
+          "\u767d\u4e91\u673a\u573a\u5357(1\u53f7\u822a\u7ad9\u697c)",
+          "\u767d\u4e91\u6e56",
+          "\u795e\u5c71",
+          "\u798f\u6d77\u897f",
+          "\u79d1\u76db\u8def",
+          "\u7aef\u5dde\u7ad9",
+          "\u7ebf\u5751",
+          "\u7f57\u6751",
+          "\u7f8c\u6d1e",
+          "\u8054\u548c",
+          "\u8087\u5e86\u7ad9",
+          "\u82b1\u57ce\u8857",
+          "\u82b1\u5c71\u9547",
+          "\u82b1\u90fd",
+          "\u8354\u6751",
+          "\u841d\u5cf0",
+          "\u864e\u95e8\u4e1c",
+          "\u864e\u95e8\u5317",
+          "\u897f\u5e73\u897f\u7ad9",
+          "\u897f\u6e56\u4e1c\u7ad9",
+          "\u897f\u7ea6",
+          "\u8d24\u6c5f",
+          "\u8d24\u6c5f\u516c\u56ed",
+          "\u8d24\u6c5f\u897f",
+          "\u9053\u6ed8\u7ad9",
+          "\u949f\u843d\u6f6d\u4e1c",
+          "\u94f6\u74f6\u7ad9",
+          "\u94f6\u76cf",
+          "\u9547\u5b89",
+          "\u957f\u5b89\u7ad9",
+          "\u957f\u5b89\u897f",
+          "\u957f\u5cad\u5c45\u5c0f\u5b66",
+          "\u9648\u6c5f\u5357\u7ad9",
+          "\u987a\u5fb7\u4e00\u4e2d",
+          "\u987a\u5fb7\u4eba\u6c11\u533b\u9662",
+          "\u987a\u5fb7\u5317\u7ad9",
+          "\u987a\u5fb7\u5b66\u9662\u7ad9",
+          "\u987a\u5fb7\u6b22\u4e50\u6d77\u5cb8",
+          "\u98de\u971e",
+          "\u9999\u96ea\u516c\u56ed",
+          "\u9999\u96ea\u5927\u9053\u4e1c",
+          "\u9a79\u8363\u5317\u8def",
+          "\u9ad8\u6751",
+          "\u9ebb\u6d8c\u7ad9",
+          "\u9ec4\u57d4\u56fe\u4e66\u9986",
+          "\u9f0e\u6e56\u4e1c\u7ad9",
+          "\u9f0e\u6e56\u5c71\u7ad9",
+          "\u9f99\u4e30\u7ad9",
+          "\u9f99\u5858\u9547"
+        ],
+        "status": "candidate_only_not_identity_or_topology_verified"
+      },
+      "training_ready": false
+    }
+  },
+  {
+    "city": "shenzhen",
+    "city_metadata": {
+      "cn_name": "\u6df1\u5733\u5e02",
+      "cename": "shenzhen",
+      "code": 340,
+      "cpre": "szh"
+    },
+    "source": "baidu",
+    "catalog_version": "2026112701",
+    "status": "downloaded",
+    "url": "https://map.baidu.com/fwmap/upload/subway_data/sw_shenzhen.xml?2026112701",
+    "file": "raw/baidu/shenzhen.xml",
+    "sha256": "b2136cd08f54e3ddddfc550f450b4b2fd989f748e20dd602e8ebdff2e1d58cb0",
+    "bytes": 148512,
+    "retrieved_at": "2026-11-29T16:41:12.873009+00:00",
+    "audit": {
+      "route_records": 20,
+      "station_observations": 491,
+      "unique_nonempty_station_uids": 187,
+      "missing_uids": 251,
+      "nonstation_shape_points": 343,
+      "missing_or_invalid_schematic": 0,
+      "missing_or_invalid_geographic_fields": 267,
+      "conflicting_uid_observations": [
+        {
+          "uid": "e12f6be2f91d160e6cc02cec",
+          "fields": [
+            "sid",
+            "x"
+          ]
+        },
+        {
+          "uid": "97cea31ea8a6e39141e19229",
+          "fields": [
+            "sid",
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "ea5587ff85250abeb75f1eec",
+          "fields": [
+            "sid",
+            "y"
+          ]
+        },
+        {
+          "uid": "2de588ce159f5c04b13c817b",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "c1d1853c881030859e95deec",
+          "fields": [
+            "sid",
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "c6c16117b6cba6dc4e2fdfec",
+          "fields": [
+            "sid",
+            "x",
+            "y",
+            "px"
+          ]
+        },
+        {
+          "uid": "235b33a890d0ea00b1077d75",
+          "fields": [
+            "sid",
+            "x"
+          ]
+        }
+      ],
+      "amap_overlap": {
+        "amap_city": "shenzhen",
+        "exact_name_overlap": 359,
+        "amap_names": 362,
+        "baidu_names": 395,
+        "amap_only": [
+          "\u576a\u5c71\u4e2d\u5fc3(\u4e91\u5df41\u53f7\u7ebf)",
+          "\u673a\u573a",
+          "\u767e\u65fa"
+        ],
+        "baidu_only": [
+          "",
+          "\u4e0b\u56f4",
+          "\u4e16\u7eaa\u5e7f\u573a",
+          "\u4e1c\u5eb5",
+          "\u4e1c\u839e\u6e2f",
+          "\u4e1c\u839e\u897f\u7ad9",
+          "\u4e2d\u5802",
+          "\u539a\u8857",
+          "\u5927\u548c",
+          "\u5927\u5e03\u5934",
+          "\u6587\u6f9c",
+          "\u65b0\u5858\u5357",
+          "\u65b0\u6f9c",
+          "\u671b\u725b\u58a9",
+          "\u6885\u9f99\u5317",
+          "\u6c99\u4e95\u897f",
+          "\u6cb3\u4e1c",
+          "\u6cb3\u897f",
+          "\u6d2a\u6885",
+          "\u6df1\u5733\u673a\u573a",
+          "\u6df1\u5733\u673a\u573a\u5317",
+          "\u6e05\u6e56\u5b66\u6821",
+          "\u6e05\u9f99",
+          "\u767e\u65fa\u7ad9",
+          "\u77f3\u89d2\u5934",
+          "\u78a7\u6f9c",
+          "\u864e\u95e8\u4e1c",
+          "\u864e\u95e8\u5317",
+          "\u897f\u4e3d\u9ad8\u94c1\u7ad9",
+          "\u89c2\u57ce",
+          "\u9526\u9ca4",
+          "\u957f\u5b89",
+          "\u957f\u5b89\u897f",
+          "\u9ad8\u65b0\u533a",
+          "\u9ad8\u65b0\u533a\u4e1c",
+          "\u9ad8\u65b0\u533a\u897f"
+        ],
+        "status": "candidate_only_not_identity_or_topology_verified"
+      },
+      "training_ready": false
+    }
+  },
+  {
+    "city": "chongqing",
+    "city_metadata": {
+      "cn_name": "\u91cd\u5e86\u5e02",
+      "cename": "chongqing",
+      "code": 132,
+      "cpre": "chq"
+    },
+    "source": "baidu",
+    "catalog_version": "2026112701",
+    "status": "downloaded",
+    "url": "https://map.baidu.com/fwmap/upload/subway_data/sw_chongqing.xml?2026112701",
+    "file": "raw/baidu/chongqing.xml",
+    "sha256": "1a27b0662fa71de04696ef0f0a4129e3e39ac58e7bebc8ef7e0010158a0f0292",
+    "bytes": 125348,
+    "retrieved_at": "2026-11-29T16:41:14.096324+00:00",
+    "audit": {
+      "route_records": 17,
+      "station_observations": 364,
+      "unique_nonempty_station_uids": 291,
+      "missing_uids": 0,
+      "nonstation_shape_points": 287,
+      "missing_or_invalid_schematic": 0,
+      "missing_or_invalid_geographic_fields": 202,
+      "conflicting_uid_observations": [
+        {
+          "uid": "c0e477b10813c6ee9ff77996",
+          "fields": [
+            "sid",
+            "x",
+            "y",
+            "px",
+            "py"
+          ]
+        },
+        {
+          "uid": "6ee1c6e301afe8b63b221c96",
+          "fields": [
+            "px",
+            "py"
+          ]
+        },
+        {
+          "uid": "07a2cabb24f158df3b221cd0",
+          "fields": [
+            "sid"
+          ]
+        },
+        {
+          "uid": "e914f7ee92e17dabc61b7596",
+          "fields": [
+            "px",
+            "py"
+          ]
+        },
+        {
+          "uid": "618f7e99778216b42a02e183",
+          "fields": [
+            "px",
+            "py"
+          ]
+        },
+        {
+          "uid": "d300e4a86ef8036b32f71d96",
+          "fields": [
+            "px",
+            "py"
+          ]
+        },
+        {
+          "uid": "6b65463abc8eb39234b06c62",
+          "fields": [
+            "px",
+            "py"
+          ]
+        },
+        {
+          "uid": "d993e4caa35f3ba55c0d0262",
+          "fields": [
+            "px",
+            "py"
+          ]
+        },
+        {
+          "uid": "493771ece30ad8582ab97c62",
+          "fields": [
+            "px",
+            "py"
+          ]
+        },
+        {
+          "uid": "5f223541fe5cb8bb79dbd285",
+          "fields": [
+            "sid",
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "166a086295dfdecc7dc876bf",
+          "fields": [
+            "x"
+          ]
+        }
+      ],
+      "amap_overlap": {
+        "amap_city": "chongqing",
+        "exact_name_overlap": 282,
+        "amap_names": 282,
+        "baidu_names": 301,
+        "amap_only": [],
+        "baidu_only": [
+          "1\u53f7\u5730\u94c1",
+          "\u4e1c\u5cb3\u516c\u56ed",
+          "\u513f\u7ae5\u516c\u56ed",
+          "\u51e0\u6c5f",
+          "\u5218\u5bb6\u5634",
+          "\u5343\u5c42\u5ca9",
+          "\u53cc\u9c7c",
+          "\u6210\u6e1d\u9ad8\u94c1",
+          "\u666f\u5c71\u8def",
+          "\u6c99\u5761",
+          "\u79c0\u6c34\u6e7e",
+          "\u79c0\u6e56\u516c\u56ed",
+          "\u79d1\u521b\u5c0f\u9547",
+          "\u805a\u91d1\u5927\u9053",
+          "\u83b2\u82b1\u6e56",
+          "\u9752\u9f99\u6e56",
+          "\u987a\u6c34\u5bfa\u516c\u56ed",
+          "\u9ad8\u89c2\u97f3",
+          "\u9f0e\u5c71"
+        ],
+        "status": "candidate_only_not_identity_or_topology_verified"
+      },
+      "training_ready": false
+    }
+  },
+  {
+    "city": "tianjin",
+    "city_metadata": {
+      "cn_name": "\u5929\u6d25\u5e02",
+      "cename": "tianjin",
+      "code": 332,
+      "cpre": "tj"
+    },
+    "source": "baidu",
+    "catalog_version": "2026112701",
+    "status": "downloaded",
+    "url": "https://map.baidu.com/fwmap/upload/subway_data/sw_tianjin.xml?2026112701",
+    "file": "raw/baidu/tianjin.xml",
+    "sha256": "d3a569cddba8c635ec8c16d0c960350020210ec8b5a348cb7d98e0134ee96d00",
+    "bytes": 98142,
+    "retrieved_at": "2026-11-29T16:41:14.550857+00:00",
+    "audit": {
+      "route_records": 14,
+      "station_observations": 295,
+      "unique_nonempty_station_uids": 251,
+      "missing_uids": 1,
+      "nonstation_shape_points": 155,
+      "missing_or_invalid_schematic": 0,
+      "missing_or_invalid_geographic_fields": 172,
+      "conflicting_uid_observations": [
+        {
+          "uid": "cc080101a437063c2afc4806",
+          "fields": [
+            "px",
+            "py"
+          ]
+        },
+        {
+          "uid": "7481371212957bded813180c",
+          "fields": [
+            "px",
+            "py"
+          ]
+        },
+        {
+          "uid": "58f226fe6a891a9b2b3a9fb5",
+          "fields": [
+            "px",
+            "py"
+          ]
+        },
+        {
+          "uid": "6a5908893a58093833621258",
+          "fields": [
+            "px",
+            "py"
+          ]
+        },
+        {
+          "uid": "7048fbde4ba9a605b8bd63db",
+          "fields": [
+            "px",
+            "py"
+          ]
+        },
+        {
+          "uid": "c367af67ce703fc6f90cade5",
+          "fields": [
+            "px",
+            "py"
+          ]
+        },
+        {
+          "uid": "2a2064885156a1c89f09f725",
+          "fields": [
+            "px",
+            "py"
+          ]
+        },
+        {
+          "uid": "47a7bbd4dbbeb32125d2bb94",
+          "fields": [
+            "px",
+            "py"
+          ]
+        },
+        {
+          "uid": "f3447b833d79e0eeeb12e44d",
+          "fields": [
+            "px",
+            "py"
+          ]
+        }
+      ],
+      "amap_overlap": {
+        "amap_city": "tianjin",
+        "exact_name_overlap": 251,
+        "amap_names": 253,
+        "baidu_names": 252,
+        "amap_only": [
+          "\u4e00\u4e2d\u5fc3\u533b\u9662",
+          "\u90ce\u56ed"
+        ],
+        "baidu_only": [
+          "\u6717\u56ed"
+        ],
+        "status": "candidate_only_not_identity_or_topology_verified"
+      },
+      "training_ready": false
+    }
+  },
+  {
+    "city": "shijiazhuang",
+    "city_metadata": {
+      "cn_name": "\u77f3\u5bb6\u5e84\u5e02",
+      "cename": "shijiazhuang",
+      "code": 150,
+      "cpre": "shjzh"
+    },
+    "source": "baidu",
+    "catalog_version": "2026112701",
+    "status": "downloaded",
+    "url": "https://map.baidu.com/fwmap/upload/subway_data/sw_shijiazhuang.xml?2026112701",
+    "file": "raw/baidu/shijiazhuang.xml",
+    "sha256": "0f7051a7e5de158851e63ba5a378964bd8aca2c952990e2f51790d1b7abc3654",
+    "bytes": 14436,
+    "retrieved_at": "2026-11-29T16:41:14.254660+00:00",
+    "audit": {
+      "route_records": 3,
+      "station_observations": 63,
+      "unique_nonempty_station_uids": 25,
+      "missing_uids": 37,
+      "nonstation_shape_points": 5,
+      "missing_or_invalid_schematic": 0,
+      "missing_or_invalid_geographic_fields": 37,
+      "conflicting_uid_observations": [],
+      "amap_overlap": {
+        "amap_city": "shijiazhuang",
+        "exact_name_overlap": 60,
+        "amap_names": 60,
+        "baidu_names": 60,
+        "amap_only": [],
+        "baidu_only": [],
+        "status": "candidate_only_not_identity_or_topology_verified"
+      },
+      "training_ready": false
+    }
+  },
+  {
+    "city": "nanjing",
+    "city_metadata": {
+      "cn_name": "\u5357\u4eac\u5e02",
+      "cename": "nanjing",
+      "code": 315,
+      "cpre": "nj"
+    },
+    "source": "baidu",
+    "catalog_version": "2026112701",
+    "status": "downloaded",
+    "url": "https://map.baidu.com/fwmap/upload/subway_data/sw_nanjing.xml?2026112701",
+    "file": "raw/baidu/nanjing.xml",
+    "sha256": "6ee0a222e4e0bb7866ef89f8c6d492e8bdbec6296562dbd492b0ebd054e47f71",
+    "bytes": 89301,
+    "retrieved_at": "2026-11-29T16:41:15.451665+00:00",
+    "audit": {
+      "route_records": 16,
+      "station_observations": 321,
+      "unique_nonempty_station_uids": 129,
+      "missing_uids": 160,
+      "nonstation_shape_points": 115,
+      "missing_or_invalid_schematic": 0,
+      "missing_or_invalid_geographic_fields": 161,
+      "conflicting_uid_observations": [
+        {
+          "uid": "bfedc1f0f7fb2fddbadf8fed",
+          "fields": [
+            "sid",
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "c0c245b0ad69b57cea56fa0e",
+          "fields": [
+            "sid",
+            "y"
+          ]
+        },
+        {
+          "uid": "b3aec1501b7e2ec0e6e9654f",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "3d7b6b415e1b97162efaa744",
+          "fields": [
+            "sid",
+            "y"
+          ]
+        }
+      ],
+      "amap_overlap": {
+        "amap_city": "nanjing",
+        "exact_name_overlap": 249,
+        "amap_names": 263,
+        "baidu_names": 274,
+        "amap_only": [
+          "\u4e09\u5c71\u8857",
+          "\u4e0a\u6d77\u8def",
+          "\u4e2d\u5c71\u9675\u00b7\u4e0b\u9a6c\u574a",
+          "\u4e2d\u5c71\u9675\u97f3\u4e50\u53f0\u00b7\u5b5d\u9675\u536b",
+          "\u5143\u901a",
+          "\u5170\u82b1\u5858",
+          "\u5174\u667a\u8857",
+          "\u5218\u6751",
+          "\u5357\u6e56\u00b7\u7701\u7b2c\u4e8c\u4e2d\u533b\u9662",
+          "\u7075\u8c37\u5bfa\u00b7\u949f\u7075\u8857",
+          "\u7ea2\u5c71\u65b0\u57ce\u00b7\u7384\u6b66\u82b1\u56ed\u57ce",
+          "\u7fa4\u529b\u00b7\u9f13\u697c\u533b\u9662\u5357\u90e8\u9662\u533a",
+          "\u8349\u573a\u95e8",
+          "\u949f\u961c\u8def\u00b7\u5e02\u7b2c\u4e8c\u533b\u9662"
+        ],
+        "baidu_only": [
+          "",
+          "\u4e09\u5c71\u8857\u00b7\u5de5\u5546\u94f6\u884c",
+          "\u4e0a\u6d77\u8def\u00b7\u7701\u4e2d\u533b\u9662",
+          "\u4e0b\u9a6c\u574a",
+          "\u5143\u901a\u00b7\u534e\u590f\u94f6\u884c",
+          "\u5170\u82b1\u5858\u00b7\u6d66\u53e3\u5f00\u53d1\u533a",
+          "\u5174\u667a\u8def",
+          "\u5218\u6751\u00b7\u5f18\u9633\u5bb6\u5c45\u535a\u89c8\u4e2d\u5fc3",
+          "\u5341\u4e8c\u91cc\u534a",
+          "\u5357\u6e56",
+          "\u5927\u738b\u90e2",
+          "\u5b5d\u9675\u536b",
+          "\u6797\u697c",
+          "\u6c4a\u6cb3",
+          "\u6c4a\u6cb3\u65b0\u57ce",
+          "\u6ec1\u5dde\u653f\u52a1\u4e2d\u5fc3",
+          "\u6ec1\u5dde\u9ad8\u94c1\u7ad9",
+          "\u7405\u740a\u5c71",
+          "\u7ea2\u5c71\u65b0\u57ce",
+          "\u7fa4\u529b",
+          "\u82b1\u535a\u56ed",
+          "\u82cf\u6ec1\u5546\u52a1\u4e2d\u5fc3",
+          "\u8349\u573a\u95e8\u00b7\u5357\u827a\u00b7\u4e8c\u5e08",
+          "\u949f\u7075\u8857",
+          "\u949f\u961c\u8def"
+        ],
+        "status": "candidate_only_not_identity_or_topology_verified"
+      },
+      "training_ready": false
+    }
+  },
+  {
+    "city": "nantong",
+    "city_metadata": {
+      "cn_name": "\u5357\u901a\u5e02",
+      "cename": "nantong",
+      "code": 161,
+      "cpre": "nantong"
+    },
+    "source": "baidu",
+    "catalog_version": "2026112701",
+    "status": "downloaded",
+    "url": "https://map.baidu.com/fwmap/upload/subway_data/sw_nantong.xml?2026112701",
+    "file": "raw/baidu/nantong.xml",
+    "sha256": "574e75b15a6a738f1d5bd3123f8abe3ee94aa17016730224191b854db2aec8bb",
+    "bytes": 11877,
+    "retrieved_at": "2026-11-29T16:41:15.315734+00:00",
+    "audit": {
+      "route_records": 2,
+      "station_observations": 45,
+      "unique_nonempty_station_uids": 43,
+      "missing_uids": 0,
+      "nonstation_shape_points": 19,
+      "missing_or_invalid_schematic": 0,
+      "missing_or_invalid_geographic_fields": 45,
+      "conflicting_uid_observations": [],
+      "amap_overlap": {
+        "amap_city": "nantong",
+        "exact_name_overlap": 43,
+        "amap_names": 43,
+        "baidu_names": 43,
+        "amap_only": [],
+        "baidu_only": [],
+        "status": "candidate_only_not_identity_or_topology_verified"
+      },
+      "training_ready": false
+    }
+  },
+  {
+    "city": "chengdu",
+    "city_metadata": {
+      "cn_name": "\u6210\u90fd\u5e02",
+      "cename": "chengdu",
+      "code": 75,
+      "cpre": "chd"
+    },
+    "source": "baidu",
+    "catalog_version": "2026112701",
+    "status": "downloaded",
+    "url": "https://map.baidu.com/fwmap/upload/subway_data/sw_chengdu.xml?2026112701",
+    "file": "raw/baidu/chengdu.xml",
+    "sha256": "38be5cad331f658873ef629baad9fb920707ff4e1757102543eff1a3654f76c0",
+    "bytes": 133366,
+    "retrieved_at": "2026-11-29T16:41:16.230891+00:00",
+    "audit": {
+      "route_records": 20,
+      "station_observations": 506,
+      "unique_nonempty_station_uids": 82,
+      "missing_uids": 376,
+      "nonstation_shape_points": 263,
+      "missing_or_invalid_schematic": 0,
+      "missing_or_invalid_geographic_fields": 372,
+      "conflicting_uid_observations": [
+        {
+          "uid": "18e49d74a2fe5c5717b54b00",
+          "fields": [
+            "sid",
+            "x"
+          ]
+        },
+        {
+          "uid": "2e5b9aba6d556a95e607389d",
+          "fields": [
+            "sid",
+            "y"
+          ]
+        }
+      ],
+      "amap_overlap": {
+        "amap_city": "chengdu",
+        "exact_name_overlap": 362,
+        "amap_names": 365,
+        "baidu_names": 396,
+        "amap_only": [
+          "\u4e2d\u533b\u5927\u00b7\u7701\u533b\u9662",
+          "\u65b0\u5e73(\u5b9d\u58a9)",
+          "\u82a6\u846d"
+        ],
+        "baidu_only": [
+          "\u4e2d\u533b\u5927\u7701\u533b\u9662",
+          "\u4ea4\u5927\u7280\u6d66\u6821\u533a",
+          "\u4ec1\u548c",
+          "\u4f55\u516c\u8def",
+          "\u53cc\u6797\u6751",
+          "\u5408\u4f5c\u8def",
+          "\u5408\u4fe1\u8def",
+          "\u56fd\u5b81",
+          "\u571f\u9f99\u8def",
+          "\u5927\u7530",
+          "\u5927\u79b9\u4e1c\u8def",
+          "\u5929\u6620\u8def",
+          "\u5929\u6b23\u8def",
+          "\u5929\u6e90\u8def",
+          "\u5b89\u57e0",
+          "\u5fb7\u5bcc\u5927\u9053",
+          "\u6280\u5e08\u5b66\u9662",
+          "\u65b0\u4e1a\u8def",
+          "\u65b0\u5e73",
+          "\u6668\u5149",
+          "\u6668\u98ce",
+          "\u68a8\u56ed\u8def",
+          "\u7280\u65b9\u8def",
+          "\u7535\u5b50\u79d1\u5927",
+          "\u767e\u53f6\u8def",
+          "\u7ea2\u5c55\u4e1c\u8def",
+          "\u7ea2\u65d7\u5927\u9053",
+          "\u8054\u5de5",
+          "\u82b1\u77f3",
+          "\u897f\u534e\u5927\u5b66",
+          "\u90eb\u53bf\u897f\u7ad9",
+          "\u91d1\u571f",
+          "\u9526\u57ce\u5b66\u9662",
+          "\u9f99\u541f"
+        ],
+        "status": "candidate_only_not_identity_or_topology_verified"
+      },
+      "training_ready": false
+    }
+  },
+  {
+    "city": "ziyang",
+    "city_metadata": {
+      "cn_name": "\u8d44\u9633\u5e02",
+      "cename": "ziyang",
+      "code": 242,
+      "cpre": "ziyang"
+    },
+    "source": "baidu",
+    "catalog_version": "2026112701",
+    "status": "downloaded",
+    "url": "https://map.baidu.com/fwmap/upload/subway_data/sw_ziyang.xml?2026112701",
+    "file": "raw/baidu/ziyang.xml",
+    "sha256": "9a26d05c111f8c647507d3577f4b5164d73cf0ebfe123c72a7a50726bd5ee731",
+    "bytes": 1472,
+    "retrieved_at": "2026-11-29T16:41:16.677427+00:00",
+    "audit": {
+      "route_records": 1,
+      "station_observations": 6,
+      "unique_nonempty_station_uids": 0,
+      "missing_uids": 6,
+      "nonstation_shape_points": 0,
+      "missing_or_invalid_schematic": 0,
+      "missing_or_invalid_geographic_fields": 6,
+      "conflicting_uid_observations": [],
+      "amap_overlap": {
+        "amap_city": "ziyang",
+        "exact_name_overlap": 6,
+        "amap_names": 7,
+        "baidu_names": 6,
+        "amap_only": [
+          "\u82a6\u846d"
+        ],
+        "baidu_only": [],
+        "status": "candidate_only_not_identity_or_topology_verified"
+      },
+      "training_ready": false
+    }
+  },
+  {
+    "city": "shenyang",
+    "city_metadata": {
+      "cn_name": "\u6c88\u9633\u5e02",
+      "cename": "shenyang",
+      "code": 58,
+      "cpre": "shy"
+    },
+    "source": "baidu",
+    "catalog_version": "2026112701",
+    "status": "downloaded",
+    "url": "https://map.baidu.com/fwmap/upload/subway_data/sw_shenyang.xml?2026112701",
+    "file": "raw/baidu/shenyang.xml",
+    "sha256": "d58ae62dbf5ad8d0e7ba656876f681e38cc4300d8bb71199707b0d731707318f",
+    "bytes": 37151,
+    "retrieved_at": "2026-11-29T16:41:16.466396+00:00",
+    "audit": {
+      "route_records": 6,
+      "station_observations": 159,
+      "unique_nonempty_station_uids": 79,
+      "missing_uids": 76,
+      "nonstation_shape_points": 29,
+      "missing_or_invalid_schematic": 0,
+      "missing_or_invalid_geographic_fields": 102,
+      "conflicting_uid_observations": [],
+      "amap_overlap": {
+        "amap_city": "shenyang",
+        "exact_name_overlap": 144,
+        "amap_names": 144,
+        "baidu_names": 144,
+        "amap_only": [],
+        "baidu_only": [],
+        "status": "candidate_only_not_identity_or_topology_verified"
+      },
+      "training_ready": false
+    }
+  },
+  {
+    "city": "hangzhou",
+    "city_metadata": {
+      "cn_name": "\u676d\u5dde\u5e02",
+      "cename": "hangzhou",
+      "code": 179,
+      "cpre": "hzh"
+    },
+    "source": "baidu",
+    "catalog_version": "2026112701",
+    "status": "downloaded",
+    "url": "https://map.baidu.com/fwmap/upload/subway_data/sw_hangzhou.xml?2026112701",
+    "file": "raw/baidu/hangzhou.xml",
+    "sha256": "7b0086d4f54712d2468a0169b9a5799e867f00bf4c0fdecf5a3d2e433fffed89",
+    "bytes": 131058,
+    "retrieved_at": "2026-11-29T16:41:17.551546+00:00",
+    "audit": {
+      "route_records": 16,
+      "station_observations": 391,
+      "unique_nonempty_station_uids": 290,
+      "missing_uids": 0,
+      "nonstation_shape_points": 323,
+      "missing_or_invalid_schematic": 0,
+      "missing_or_invalid_geographic_fields": 302,
+      "conflicting_uid_observations": [
+        {
+          "uid": "b3ab4a55ec7fe1738605bf0a",
+          "fields": [
+            "sid",
+            "y"
+          ]
+        },
+        {
+          "uid": "8e39d8d310cf0434a90dd866",
+          "fields": [
+            "px",
+            "py"
+          ]
+        },
+        {
+          "uid": "f42d51ef0688b6ae774ff186",
+          "fields": [
+            "sid",
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "7c3436e8051435722ce67b52",
+          "fields": [
+            "sid",
+            "y"
+          ]
+        },
+        {
+          "uid": "200e0c469b6be8916140a99e",
+          "fields": [
+            "px",
+            "py"
+          ]
+        },
+        {
+          "uid": "bc9bdc63b6b6a53ed23ce336",
+          "fields": [
+            "sid",
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "d3b40b2b07249296f33cbaf2",
+          "fields": [
+            "sid",
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "d1d6b8123ee8155cee74f8ff",
+          "fields": [
+            "px",
+            "py"
+          ]
+        },
+        {
+          "uid": "2f37e1d25e81a59a04026fd7",
+          "fields": [
+            "sid",
+            "x",
+            "y",
+            "px",
+            "py"
+          ]
+        }
+      ],
+      "amap_overlap": {
+        "amap_city": "hangzhou",
+        "exact_name_overlap": 295,
+        "amap_names": 297,
+        "baidu_names": 297,
+        "amap_only": [
+          "\u4e4b\u6c5f\u6587\u5316\u4e2d\u5fc3",
+          "\u5f20\u5885"
+        ],
+        "baidu_only": [
+          "\u4e4b\u6c5f\u6587\u5316\u4e2d\u5fc3\u7ad9",
+          "\u5965\u4f53\u4e2d\u5fc3-\u7ecd\u5174"
+        ],
+        "status": "candidate_only_not_identity_or_topology_verified"
+      },
+      "training_ready": false
+    }
+  },
+  {
+    "city": "wuhan",
+    "city_metadata": {
+      "cn_name": "\u6b66\u6c49\u5e02",
+      "cename": "wuhan",
+      "code": 218,
+      "cpre": "wh"
+    },
+    "source": "baidu",
+    "catalog_version": "2026112701",
+    "status": "downloaded",
+    "url": "https://map.baidu.com/fwmap/upload/subway_data/sw_wuhan.xml?2026112701",
+    "file": "raw/baidu/wuhan.xml",
+    "sha256": "2dc30f860b6237ac886f4ca51cec9f6099c22caf864bfcf90d6abc82b89c4c91",
+    "bytes": 94772,
+    "retrieved_at": "2026-11-29T16:41:17.783093+00:00",
+    "audit": {
+      "route_records": 14,
+      "station_observations": 357,
+      "unique_nonempty_station_uids": 148,
+      "missing_uids": 173,
+      "nonstation_shape_points": 164,
+      "missing_or_invalid_schematic": 0,
+      "missing_or_invalid_geographic_fields": 198,
+      "conflicting_uid_observations": [
+        {
+          "uid": "2112d82c48c2934cd3f49e63",
+          "fields": [
+            "sid",
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "7ed6c41a3f2fe5a796ec8463",
+          "fields": [
+            "sid",
+            "y"
+          ]
+        },
+        {
+          "uid": "795f935c7d51c145374aaecd",
+          "fields": [
+            "sid",
+            "y"
+          ]
+        },
+        {
+          "uid": "dc121e6dfeb2adbf2cb90850",
+          "fields": [
+            "sid",
+            "x"
+          ]
+        },
+        {
+          "uid": "e1c3f6082dbc67fceb12e4bf",
+          "fields": [
+            "sid",
+            "x",
+            "y",
+            "px",
+            "py"
+          ]
+        },
+        {
+          "uid": "a1c46d69c8ff7e289e9d6855",
+          "fields": [
+            "sid",
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "94a3659f848ce4b6aeb22af0",
+          "fields": [
+            "sid",
+            "x",
+            "y"
+          ]
+        }
+      ],
+      "amap_overlap": {
+        "amap_city": "wuhan",
+        "exact_name_overlap": 297,
+        "amap_names": 297,
+        "baidu_names": 305,
+        "amap_only": [],
+        "baidu_only": [
+          "\u4e39\u6c34\u6c60\uff08\u5730\u94c112\u53f7\u7ebf\uff09",
+          "\u4e5d\u5cf0\u5c71",
+          "\u5174\u4e1a\u8def\uff08\u5730\u94c112\u53f7\u7ebf\uff09",
+          "\u7efc\u4fdd\u533a",
+          "\u9ad8\u65b0\u4e8c\u8def",
+          "\u9ad8\u65b0\u56db\u8def",
+          "\u9ad8\u65b0\u5927\u9053",
+          "\u9f99\u6cc9\u5c71"
+        ],
+        "status": "candidate_only_not_identity_or_topology_verified"
+      },
+      "training_ready": false
+    }
+  },
+  {
+    "city": "ezhou",
+    "city_metadata": {
+      "cn_name": "\u9102\u5dde\u5e02",
+      "cename": "ezhou",
+      "code": 122,
+      "cpre": "ez"
+    },
+    "source": "baidu",
+    "catalog_version": "2026112701",
+    "status": "downloaded",
+    "url": "https://map.baidu.com/fwmap/upload/subway_data/sw_ezhou.xml?2026112701",
+    "file": "raw/baidu/ezhou.xml",
+    "sha256": "b9d33273a7dde58d8f0cc49eaf88c60739d347521e86e27c9eafb203d6b56a24",
+    "bytes": 4608,
+    "retrieved_at": "2026-11-29T16:41:17.729053+00:00",
+    "audit": {
+      "route_records": 1,
+      "station_observations": 23,
+      "unique_nonempty_station_uids": 0,
+      "missing_uids": 23,
+      "nonstation_shape_points": 2,
+      "missing_or_invalid_schematic": 0,
+      "missing_or_invalid_geographic_fields": 23,
+      "conflicting_uid_observations": [],
+      "amap_overlap": {
+        "amap_city": "ezhou",
+        "exact_name_overlap": 23,
+        "amap_names": 23,
+        "baidu_names": 23,
+        "amap_only": [],
+        "baidu_only": [],
+        "status": "candidate_only_not_identity_or_topology_verified"
+      },
+      "training_ready": false
+    }
+  },
+  {
+    "city": "changsha",
+    "city_metadata": {
+      "cn_name": "\u957f\u6c99\u5e02",
+      "cename": "changsha",
+      "code": 158,
+      "cpre": "cs"
+    },
+    "source": "baidu",
+    "catalog_version": "2026112701",
+    "status": "downloaded",
+    "url": "https://map.baidu.com/fwmap/upload/subway_data/sw_changsha.xml?2026112701",
+    "file": "raw/baidu/changsha.xml",
+    "sha256": "7fb0cef65838da68cf3b017b77d123f3dce375a7cff0f23bd7fbc4ca19e6eba3",
+    "bytes": 58350,
+    "retrieved_at": "2026-11-29T16:41:20.230546+00:00",
+    "audit": {
+      "route_records": 10,
+      "station_observations": 204,
+      "unique_nonempty_station_uids": 65,
+      "missing_uids": 132,
+      "nonstation_shape_points": 118,
+      "missing_or_invalid_schematic": 0,
+      "missing_or_invalid_geographic_fields": 154,
+      "conflicting_uid_observations": [],
+      "amap_overlap": {
+        "amap_city": "changsha",
+        "exact_name_overlap": 138,
+        "amap_names": 151,
+        "baidu_names": 180,
+        "amap_only": [
+          "\u4e00\u5e08\u8303\u897f\u6821\u533a",
+          "\u4e1c\u6e56",
+          "\u4e2d\u4fe1\u5e7f\u573a",
+          "\u5149\u8fbe",
+          "\u5c1a\u53cc\u5858",
+          "\u6708\u6e56\u516c\u56ed\u5317",
+          "\u6e56\u5357\u5927\u5b66",
+          "\u7075\u5b98\u6e21",
+          "\u70c8\u58eb\u516c\u56ed\u5357(\u6e56\u5357\u7701\u535a\u7269\u9986)",
+          "\u767d\u9e3d\u5480",
+          "\u78a7\u6c99\u6e56(\u6070\u540c\u5b66\u5c11\u5e74\u5e7f\u573a)",
+          "\u94c1\u9053\u5b66\u9662",
+          "\u9e2d\u5b50\u94fa"
+        ],
+        "baidu_only": [
+          "\u4e00\u5e08\u8303\u897f\u6821\u533a(\u5e02\u53e3\u8154\u533b\u9662)",
+          "\u4e1c\u6e56(\u9686\u5e73\u82af\u8c37)",
+          "\u4e2d\u4fe1\u5e7f\u573a(\u57ce\u9645\u5148\u950b\u7ad9)",
+          "\u4e5d\u90ce\u5c71",
+          "\u5148\u950b",
+          "\u5149\u8fbe(\u4f1a\u5c55\u4e2d\u5fc3)",
+          "\u516b\u65b9\u5c71",
+          "\u534e\u8c0a\u7535\u5f71\u5c0f\u9547",
+          "\u5927\u4e30",
+          "\u5b66\u58eb\u8def",
+          "\u5c16\u5c71",
+          "\u5c1a\u53cc\u5858(\u52a8\u7269\u56ed\u5df4\u58eb\u7ad9)",
+          "\u5c71\u5858(\u4e91\u5df4)",
+          "\u662d\u5c71",
+          "\u66ae\u4e91",
+          "\u6708\u6e56\u516c\u56ed\u5317(\u6e56\u5357\u5e7f\u7535)",
+          "\u677f\u5858",
+          "\u682a\u6d32\u5357\u7ad9",
+          "\u682a\u6d32\u7ad9",
+          "\u6850\u6eaa\u516c\u56ed",
+          "\u690d\u7269\u516c\u56ed",
+          "\u6b22\u4e50\u57ce",
+          "\u6b22\u4e50\u6d77\u6d0b\u516c\u56ed",
+          "\u6b22\u4e50\u96ea\u57df",
+          "\u6d1e\u4e95",
+          "\u6e56\u5357\u5927\u5b66(\u5cb3\u9e93\u4e66\u9662)",
+          "\u6e58\u5e9c\u8def",
+          "\u6e58\u6f6d\u706b\u8f66\u7ad9",
+          "\u7075\u5b98\u6e21(\u7b2c\u4e00\u5e08\u8303)",
+          "\u70c8\u58eb\u516c\u56ed\u5357(\u6e56\u5357\u535a\u7269\u9662)",
+          "\u7530\u5fc3\u4e1c",
+          "\u767d\u9e3d\u5480(\u7701\u80bf\u7624\u533b\u9662)",
+          "\u78a7\u6c99\u6e56\u7ad9(\u6070\u540c\u5b66\u5c11\u5e74\u5e7f\u573a)",
+          "\u8299\u84c9\u5357\uff08\u751f\u6001\u52a8\u7269\u56ed\uff09",
+          "\u8377\u5858",
+          "\u89c2\u97f3\u6e2f",
+          "\u8c37\u5c71",
+          "\u94c1\u9053\u5b66\u9662(\u7231\u5c14\u773c\u79d1)",
+          "\u957f\u6c99\u897f\u7ad9",
+          "\u9999\u6a1f\u8def",
+          "\u9e2d\u5b50\u94fa(\u9a6c\u680f\u5c71\u6587\u521b\u56ed)",
+          "\u9e93\u8c37"
+        ],
+        "status": "candidate_only_not_identity_or_topology_verified"
+      },
+      "training_ready": false
+    }
+  },
+  {
+    "city": "xiangtan",
+    "city_metadata": {
+      "cn_name": "\u6e58\u6f6d\u5e02",
+      "cename": "xiangtan",
+      "code": 313,
+      "cpre": "xt"
+    },
+    "source": "baidu",
+    "catalog_version": "2026112701",
+    "status": "downloaded",
+    "url": "https://map.baidu.com/fwmap/upload/subway_data/sw_xiangtan.xml?2026112701",
+    "file": "raw/baidu/xiangtan.xml",
+    "sha256": "526ff410882b990471f971244861334f779ce1c624d6f98a4e03ef9902b51550",
+    "bytes": 6328,
+    "retrieved_at": "2026-11-29T16:41:19.228158+00:00",
+    "audit": {
+      "route_records": 1,
+      "station_observations": 33,
+      "unique_nonempty_station_uids": 0,
+      "missing_uids": 33,
+      "nonstation_shape_points": 1,
+      "missing_or_invalid_schematic": 0,
+      "missing_or_invalid_geographic_fields": 33,
+      "conflicting_uid_observations": [],
+      "amap_overlap": {
+        "amap_city": "xiangtan",
+        "exact_name_overlap": 31,
+        "amap_names": 33,
+        "baidu_names": 33,
+        "amap_only": [
+          "\u6708\u6e56\u516c\u56ed\u5317",
+          "\u7075\u5b98\u6e21"
+        ],
+        "baidu_only": [
+          "\u6708\u6e56\u516c\u56ed\u5317(\u6e56\u5357\u5e7f\u7535)",
+          "\u7075\u5b98\u6e21(\u7b2c\u4e00\u5e08\u8303)"
+        ],
+        "status": "candidate_only_not_identity_or_topology_verified"
+      },
+      "training_ready": false
+    }
+  },
+  {
+    "city": "suzhou",
+    "city_metadata": {
+      "cn_name": "\u82cf\u5dde\u5e02",
+      "cename": "suzhou",
+      "code": 224,
+      "cpre": "suz"
+    },
+    "source": "baidu",
+    "catalog_version": "2026112701",
+    "status": "downloaded",
+    "url": "https://map.baidu.com/fwmap/upload/subway_data/sw_suzhou.xml?2026112701",
+    "file": "raw/baidu/suzhou.xml",
+    "sha256": "3a6a08c792f5ef3d082723844175c0e00ac220ca9d14105896f1dfd209bb0e1c",
+    "bytes": 78504,
+    "retrieved_at": "2026-11-29T16:41:19.166739+00:00",
+    "audit": {
+      "route_records": 9,
+      "station_observations": 276,
+      "unique_nonempty_station_uids": 98,
+      "missing_uids": 170,
+      "nonstation_shape_points": 121,
+      "missing_or_invalid_schematic": 0,
+      "missing_or_invalid_geographic_fields": 173,
+      "conflicting_uid_observations": [
+        {
+          "uid": "cf9c2b3a2e18d696f9f0cb1c",
+          "fields": [
+            "sid",
+            "y",
+            "px",
+            "py"
+          ]
+        }
+      ],
+      "amap_overlap": {
+        "amap_city": "suzhou",
+        "exact_name_overlap": 233,
+        "amap_names": 236,
+        "baidu_names": 236,
+        "amap_only": [
+          "\u502a\u6d5c",
+          "\u552f\u4ead(\u82b1\u6865)",
+          "\u552f\u4ead(\u82cf\u5dde\u65b0\u533a\u706b\u8f66\u7ad9)"
+        ],
+        "baidu_only": [
+          "\u502a\u6d5c\u00b7\u9633\u6f84\u6570\u8c37",
+          "\u534e\u4e91",
+          "\u552f\u4ead"
+        ],
+        "status": "candidate_only_not_identity_or_topology_verified"
+      },
+      "training_ready": false
+    }
+  },
+  {
+    "city": "dalian",
+    "city_metadata": {
+      "cn_name": "\u5927\u8fde\u5e02",
+      "cename": "dalian",
+      "code": 167,
+      "cpre": "dl"
+    },
+    "source": "baidu",
+    "catalog_version": "2026112701",
+    "status": "downloaded",
+    "url": "https://map.baidu.com/fwmap/upload/subway_data/sw_dalian.xml?2026112701",
+    "file": "raw/baidu/dalian.xml",
+    "sha256": "3bf04749355523e3a1589bf6f325179af9bc13fd0f8b0394c78f3888e4a471bc",
+    "bytes": 29500,
+    "retrieved_at": "2026-11-29T16:41:20.191796+00:00",
+    "audit": {
+      "route_records": 7,
+      "station_observations": 108,
+      "unique_nonempty_station_uids": 65,
+      "missing_uids": 32,
+      "nonstation_shape_points": 42,
+      "missing_or_invalid_schematic": 0,
+      "missing_or_invalid_geographic_fields": 32,
+      "conflicting_uid_observations": [
+        {
+          "uid": "4bb75e2b2e80d7498936eecb",
+          "fields": [
+            "sid",
+            "x",
+            "y"
+          ]
+        }
+      ],
+      "amap_overlap": {
+        "amap_city": "dalian",
+        "exact_name_overlap": 100,
+        "amap_names": 100,
+        "baidu_names": 100,
+        "amap_only": [],
+        "baidu_only": [],
+        "status": "candidate_only_not_identity_or_topology_verified"
+      },
+      "training_ready": false
+    }
+  },
+  {
+    "city": "changchun",
+    "city_metadata": {
+      "cn_name": "\u957f\u6625\u5e02",
+      "cename": "changchun",
+      "code": 53,
+      "cpre": "chc"
+    },
+    "source": "baidu",
+    "catalog_version": "2026112701",
+    "status": "downloaded",
+    "url": "https://map.baidu.com/fwmap/upload/subway_data/sw_changchun.xml?2026112701",
+    "file": "raw/baidu/changchun.xml",
+    "sha256": "fe7d5d4ec8e3508c44e901c29ae192a32df6bdfad3937e3b50f3c3d51e786f2d",
+    "bytes": 62479,
+    "retrieved_at": "2026-11-29T16:41:20.954002+00:00",
+    "audit": {
+      "route_records": 8,
+      "station_observations": 168,
+      "unique_nonempty_station_uids": 64,
+      "missing_uids": 83,
+      "nonstation_shape_points": 58,
+      "missing_or_invalid_schematic": 0,
+      "missing_or_invalid_geographic_fields": 89,
+      "conflicting_uid_observations": [
+        {
+          "uid": "15e5e52619c0964d9b005059",
+          "fields": [
+            "sid",
+            "x"
+          ]
+        },
+        {
+          "uid": "05ab5c710ef43a6d102935b0",
+          "fields": [
+            "sid",
+            "y"
+          ]
+        },
+        {
+          "uid": "8656e24cf5cb2cfcc2364459",
+          "fields": [
+            "sid",
+            "x",
+            "y"
+          ]
+        }
+      ],
+      "amap_overlap": {
+        "amap_city": "changchun",
+        "exact_name_overlap": 138,
+        "amap_names": 142,
+        "baidu_names": 142,
+        "amap_only": [
+          "\u5353\u8d8a\u5927\u8857",
+          "\u5e02\u59d4\u515a\u6821",
+          "\u7701\u535a\u7269\u9662",
+          "\u804c\u4e1a\u6280\u672f\u5927\u5b66"
+        ],
+        "baidu_only": [
+          "\u7701\u535a\u7269\u9986",
+          "\u804c\u4e1a\u5b66\u9662",
+          "\u897f\u5357\u67a2\u7ebd",
+          "\u8d85\u5f3a\u8857"
+        ],
+        "status": "candidate_only_not_identity_or_topology_verified"
+      },
+      "training_ready": false
+    }
+  },
+  {
+    "city": "xian",
+    "city_metadata": {
+      "cn_name": "\u897f\u5b89\u5e02",
+      "cename": "xian",
+      "code": 233,
+      "cpre": "xian"
+    },
+    "source": "baidu",
+    "catalog_version": "2026112701",
+    "status": "excluded_test_or_related_city"
+  },
+  {
+    "city": "xianyang",
+    "city_metadata": {
+      "cn_name": "\u54b8\u9633\u5e02",
+      "cename": "xianyang",
+      "code": 323,
+      "cpre": "xy"
+    },
+    "source": "baidu",
+    "catalog_version": "2026112701",
+    "status": "excluded_test_or_related_city"
+  },
+  {
+    "city": "kunming",
+    "city_metadata": {
+      "cn_name": "\u6606\u660e\u5e02",
+      "cename": "kunming",
+      "code": 104,
+      "cpre": "km"
+    },
+    "source": "baidu",
+    "catalog_version": "2026112701",
+    "status": "downloaded",
+    "url": "https://map.baidu.com/fwmap/upload/subway_data/sw_kunming.xml?2026112701",
+    "file": "raw/baidu/kunming.xml",
+    "sha256": "1563468646dfe7d8a8d456cd4a0b13043ff8dcf51943d9e1509039138d0235b4",
+    "bytes": 33353,
+    "retrieved_at": "2026-11-29T16:41:21.217906+00:00",
+    "audit": {
+      "route_records": 7,
+      "station_observations": 116,
+      "unique_nonempty_station_uids": 39,
+      "missing_uids": 49,
+      "nonstation_shape_points": 61,
+      "missing_or_invalid_schematic": 0,
+      "missing_or_invalid_geographic_fields": 23,
+      "conflicting_uid_observations": [
+        {
+          "uid": "a8ccc4f4642893beafb22a1c",
+          "fields": [
+            "sid",
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "072a1ec0bdf8bae8b7f42f1c",
+          "fields": [
+            "sid",
+            "x",
+            "y"
+          ]
+        }
+      ],
+      "amap_overlap": {
+        "amap_city": "kunming",
+        "exact_name_overlap": 100,
+        "amap_names": 104,
+        "baidu_names": 103,
+        "amap_only": [
+          "\u5927\u5b66\u57ce\u5357\u00b7\u4e91\u5357\u5f00\u653e\u5927\u5b66",
+          "\u73af\u57ce\u5357\u8def(\u5317\u90e8\u6c7d\u8f66\u7ad9)",
+          "\u73af\u57ce\u5357\u8def(\u6606\u660e\u5357\u706b\u8f66\u7ad9/\u5927\u5b66\u57ce\u5357\u00b7\u4e91\u5357\u5f00\u653e\u5927\u5b66)",
+          "\u91d1\u6842\u8857\u00b7\u6597\u5357\u82b1\u5e02"
+        ],
+        "baidu_only": [
+          "\u5927\u5b66\u57ce\u5357",
+          "\u73af\u57ce\u5357\u8def",
+          "\u91d1\u6842\u8857"
+        ],
+        "status": "candidate_only_not_identity_or_topology_verified"
+      },
+      "training_ready": false
+    }
+  },
+  {
+    "city": "foshan",
+    "city_metadata": {
+      "cn_name": "\u4f5b\u5c71\u5e02",
+      "cename": "foshan",
+      "code": 138,
+      "cpre": "fsh"
+    },
+    "source": "baidu",
+    "catalog_version": "2026112701",
+    "status": "downloaded",
+    "url": "https://map.baidu.com/fwmap/upload/subway_data/sw_foshan.xml?2026112701",
+    "file": "raw/baidu/foshan.xml",
+    "sha256": "d276b68785877360105cd37b06562e2cf9954268808a3c73370573141b6f1d71",
+    "bytes": 46022,
+    "retrieved_at": "2026-11-29T16:41:21.542507+00:00",
+    "audit": {
+      "route_records": 6,
+      "station_observations": 161,
+      "unique_nonempty_station_uids": 86,
+      "missing_uids": 48,
+      "nonstation_shape_points": 79,
+      "missing_or_invalid_schematic": 0,
+      "missing_or_invalid_geographic_fields": 101,
+      "conflicting_uid_observations": [
+        {
+          "uid": "d33132f710b5a7a5108824cd",
+          "fields": [
+            "sid",
+            "x",
+            "y",
+            "px",
+            "py"
+          ]
+        },
+        {
+          "uid": "dcb8e4ec781e5cb8f8f0cb2b",
+          "fields": [
+            "sid",
+            "x",
+            "y"
+          ]
+        }
+      ],
+      "amap_overlap": {
+        "amap_city": "foshan",
+        "exact_name_overlap": 112,
+        "amap_names": 113,
+        "baidu_names": 150,
+        "amap_only": [
+          "\u6797\u5cb3\u4e1c(2\u53f7\u7ebf)"
+        ],
+        "baidu_only": [
+          "\u4e09\u6c34\u5317\u7ad9",
+          "\u4e1c\u57ce\u5357\u7ad9",
+          "\u4e1c\u73af\u7ad9",
+          "\u4e1c\u839e\u897f\u7ad9",
+          "\u4e91\u4e1c\u6d77\u7ad9",
+          "\u4e91\u5c71\u7ad9",
+          "\u4f5b\u5c71\u897f",
+          "\u56db\u4f1a\u7ad9",
+          "\u5927\u65fa\u7ad9",
+          "\u5927\u6717\u9547\u7ad9",
+          "\u5b98\u6865\u5317\u7ad9",
+          "\u5bee\u6b65\u7ad9",
+          "\u5c0f\u91d1\u53e3\u7ad9",
+          "\u5e38\u5e73\u4e1c\u7ad9",
+          "\u5e38\u5e73\u5357\u7ad9",
+          "\u5e7f\u5dde\u83b2\u82b1\u5c71\u7ad9",
+          "\u5e7f\u5dde\u957f\u9686\u7ad9",
+          "\u60e0\u5dde\u5317\u7ad9",
+          "\u60e0\u73af\u7ad9",
+          "\u677e\u5c71\u6e56\u5317\u7ad9",
+          "\u6797\u5cb3\u4e1c\uff08\u5357\u6d77\u6709\u8f68\u7535\u8f661\u53f7\u7ebf\uff09",
+          "\u6a1f\u6728\u5934\u4e1c\u7ad9",
+          "\u6ca5\u6797\u5317\u7ad9",
+          "\u72ee\u5c71\u5317\u7ad9",
+          "\u72ee\u5c71\u7ad9",
+          "\u756a\u79ba\u7ad9",
+          "\u7aef\u5dde\u7ad9",
+          "\u8087\u5e86\u7ad9",
+          "\u897f\u5e73\u897f\u7ad9",
+          "\u897f\u6e56\u4e1c\u7ad9",
+          "\u9053\u6ed8\u7ad9",
+          "\u94f6\u74f6\u7ad9",
+          "\u9648\u6c5f\u5357\u7ad9",
+          "\u987a\u5fb7\u5317\u7ad9",
+          "\u9ebb\u6d8c\u7ad9",
+          "\u9f0e\u6e56\u4e1c\u7ad9",
+          "\u9f0e\u6e56\u5c71\u7ad9",
+          "\u9f99\u4e30\u7ad9"
+        ],
+        "status": "candidate_only_not_identity_or_topology_verified"
+      },
+      "training_ready": false
+    }
+  },
+  {
+    "city": "haerbin",
+    "city_metadata": {
+      "cn_name": "\u54c8\u5c14\u6ee8\u5e02",
+      "cename": "haerbin",
+      "code": 48,
+      "cpre": "hrb"
+    },
+    "source": "baidu",
+    "catalog_version": "2026112701",
+    "status": "downloaded",
+    "url": "https://map.baidu.com/fwmap/upload/subway_data/sw_haerbin.xml?2026112701",
+    "file": "raw/baidu/haerbin.xml",
+    "sha256": "6a0cac99ab49e20a809f3f8fffb14bb99404c66214dd33dcbc5d17f845a238ea",
+    "bytes": 20699,
+    "retrieved_at": "2026-11-29T16:41:22.341026+00:00",
+    "audit": {
+      "route_records": 3,
+      "station_observations": 78,
+      "unique_nonempty_station_uids": 53,
+      "missing_uids": 20,
+      "nonstation_shape_points": 32,
+      "missing_or_invalid_schematic": 0,
+      "missing_or_invalid_geographic_fields": 56,
+      "conflicting_uid_observations": [
+        {
+          "uid": "6ae4e7d859bb496f0af5ebb8",
+          "fields": [
+            "px",
+            "py"
+          ]
+        }
+      ],
+      "amap_overlap": {
+        "amap_city": "haerbin",
+        "exact_name_overlap": 73,
+        "amap_names": 73,
+        "baidu_names": 73,
+        "amap_only": [],
+        "baidu_only": [],
+        "status": "candidate_only_not_identity_or_topology_verified"
+      },
+      "training_ready": false
+    }
+  },
+  {
+    "city": "zhengzhou",
+    "city_metadata": {
+      "cn_name": "\u90d1\u5dde\u5e02",
+      "cename": "zhengzhou",
+      "code": 268,
+      "cpre": "zhzh"
+    },
+    "source": "baidu",
+    "catalog_version": "2026112701",
+    "status": "downloaded",
+    "url": "https://map.baidu.com/fwmap/upload/subway_data/sw_zhengzhou.xml?2026112701",
+    "file": "raw/baidu/zhengzhou.xml",
+    "sha256": "7b850352640ad18008506e69be40c2c35c451383d8669e87e79b6771b0fbf49a",
+    "bytes": 67059,
+    "retrieved_at": "2026-11-29T16:41:22.799078+00:00",
+    "audit": {
+      "route_records": 13,
+      "station_observations": 286,
+      "unique_nonempty_station_uids": 56,
+      "missing_uids": 221,
+      "nonstation_shape_points": 78,
+      "missing_or_invalid_schematic": 0,
+      "missing_or_invalid_geographic_fields": 220,
+      "conflicting_uid_observations": [
+        {
+          "uid": "08ccc2bba620856c3310af72",
+          "fields": [
+            "sid",
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "d4bb05b00cd52b258605bf0b",
+          "fields": [
+            "sid",
+            "x",
+            "y"
+          ]
+        }
+      ],
+      "amap_overlap": {
+        "amap_city": "zhengzhou",
+        "exact_name_overlap": 227,
+        "amap_names": 235,
+        "baidu_names": 235,
+        "amap_only": [
+          "\u4e8c\u7802",
+          "\u5357\u56db\u73af(\u8d3e\u6cb3)",
+          "\u5357\u56db\u73af(\u90d1\u5dde\u822a\u7a7a\u6e2f\u7ad9)",
+          "\u59da\u7826\u00b7\u8042\u5e84",
+          "\u5e02\u7b2c\u4e8c\u4eba\u6c11\u533b\u9662",
+          "\u6587\u4f53\u4e2d\u5fc3",
+          "\u65b0\u90d1\u673a\u573a(\u90d1\u8bb8\u7ebf)",
+          "\u988d\u5ddd\u8def"
+        ],
+        "baidu_only": [
+          "\u4e8c\u7802\u00b7\u7f57\u5e84",
+          "\u5357\u56db\u73af",
+          "\u59da\u7826",
+          "\u5e02\u7b2c\u4e8c\u4eba\u6c11\u533b\u9662\u00b7\u513f\u7ae5\u533b\u9662\u5357\u9662\u533a",
+          "\u6587\u5316\u4e2d\u5fc3",
+          "\u65b0\u90d1\u673a\u573a(\u57ce\u90ca\u7ebf)",
+          "\u987b\u6c34",
+          "\u9896\u5ddd\u8def"
+        ],
+        "status": "candidate_only_not_identity_or_topology_verified"
+      },
+      "training_ready": false
+    }
+  },
+  {
+    "city": "xuchang",
+    "city_metadata": {
+      "cn_name": "\u8bb8\u660c\u5e02",
+      "cename": "xuchang",
+      "code": 155,
+      "cpre": "xc"
+    },
+    "source": "baidu",
+    "catalog_version": "2026112701",
+    "status": "downloaded",
+    "url": "https://map.baidu.com/fwmap/upload/subway_data/sw_xuchang.xml?2026112701",
+    "file": "raw/baidu/xuchang.xml",
+    "sha256": "fda4ac17c0ac4ccd79a4ad2eb4fc3890488d143d13ad4c5aa4ecc996eb5d2da3",
+    "bytes": 5214,
+    "retrieved_at": "2026-11-29T16:41:22.526210+00:00",
+    "audit": {
+      "route_records": 1,
+      "station_observations": 27,
+      "unique_nonempty_station_uids": 0,
+      "missing_uids": 27,
+      "nonstation_shape_points": 0,
+      "missing_or_invalid_schematic": 0,
+      "missing_or_invalid_geographic_fields": 27,
+      "conflicting_uid_observations": [],
+      "amap_overlap": {
+        "amap_city": "xuchang",
+        "exact_name_overlap": 23,
+        "amap_names": 27,
+        "baidu_names": 27,
+        "amap_only": [
+          "\u6587\u4f53\u4e2d\u5fc3",
+          "\u65b0\u90d1\u673a\u573a(\u90d1\u8bb8\u7ebf)",
+          "\u9075\u5927\u8def\u00b7\u5e02\u4e00\u9662\u822a\u7a7a\u6e2f\u9662\u533a",
+          "\u988d\u5ddd\u8def"
+        ],
+        "baidu_only": [
+          "\u6587\u5316\u4e2d\u5fc3",
+          "\u65b0\u90d1\u673a\u573a",
+          "\u9075\u5927\u8def",
+          "\u9896\u5ddd\u8def"
+        ],
+        "status": "candidate_only_not_identity_or_topology_verified"
+      },
+      "training_ready": false
+    }
+  },
+  {
+    "city": "ningbo",
+    "city_metadata": {
+      "cn_name": "\u5b81\u6ce2\u5e02",
+      "cename": "ningbo",
+      "code": 180,
+      "cpre": "nbo"
+    },
+    "source": "baidu",
+    "catalog_version": "2026112701",
+    "status": "downloaded",
+    "url": "https://map.baidu.com/fwmap/upload/subway_data/sw_ningbo.xml?2026112701",
+    "file": "raw/baidu/ningbo.xml",
+    "sha256": "5c1f22381bceabe03e9d4e5cfc1e24814e5eba00d45bdc1632cbba8c74626706",
+    "bytes": 60903,
+    "retrieved_at": "2026-11-29T16:41:23.726459+00:00",
+    "audit": {
+      "route_records": 9,
+      "station_observations": 211,
+      "unique_nonempty_station_uids": 66,
+      "missing_uids": 136,
+      "nonstation_shape_points": 91,
+      "missing_or_invalid_schematic": 0,
+      "missing_or_invalid_geographic_fields": 154,
+      "conflicting_uid_observations": [],
+      "amap_overlap": {
+        "amap_city": "ningbo",
+        "exact_name_overlap": 176,
+        "amap_names": 179,
+        "baidu_names": 181,
+        "amap_only": [
+          "\u4e1c\u95e8\u53e3(\u5929\u4e00\u5e7f\u573a)",
+          "\u660e\u73e0\u8def",
+          "\u6c47\u58eb\u8def"
+        ],
+        "baidu_only": [
+          "\u4e0b\u5e94\u5357",
+          "\u4e1c\u95e8\u53e3",
+          "\u5c0f\u6d0b\u6c5f(\u8f68\u9053\u4ea4\u901a12\u53f7\u7ebf)",
+          "\u660e\u73e0\u5854",
+          "\u6c47\u571f\u8def"
+        ],
+        "status": "candidate_only_not_identity_or_topology_verified"
+      },
+      "training_ready": false
+    }
+  },
+  {
+    "city": "wuxi",
+    "city_metadata": {
+      "cn_name": "\u65e0\u9521\u5e02",
+      "cename": "wuxi",
+      "code": 317,
+      "cpre": "wuxi"
+    },
+    "source": "baidu",
+    "catalog_version": "2026112701",
+    "status": "excluded_test_or_related_city"
+  },
+  {
+    "city": "wenzhou",
+    "city_metadata": {
+      "cn_name": "\u6e29\u5dde\u5e02",
+      "cename": "wenzhou",
+      "code": 178,
+      "cpre": "wenzhou"
+    },
+    "source": "baidu",
+    "catalog_version": "2026112701",
+    "status": "downloaded",
+    "url": "https://map.baidu.com/fwmap/upload/subway_data/sw_wenzhou.xml?2026112701",
+    "file": "raw/baidu/wenzhou.xml",
+    "sha256": "9dfcadd0b4dd9b8bc4d2b82581e738df4cbbb596b3e27bc2383980e28a3409ff",
+    "bytes": 7098,
+    "retrieved_at": "2026-11-29T16:41:23.613122+00:00",
+    "audit": {
+      "route_records": 2,
+      "station_observations": 38,
+      "unique_nonempty_station_uids": 0,
+      "missing_uids": 38,
+      "nonstation_shape_points": 0,
+      "missing_or_invalid_schematic": 0,
+      "missing_or_invalid_geographic_fields": 38,
+      "conflicting_uid_observations": [],
+      "amap_overlap": {
+        "amap_city": "wenzhou",
+        "exact_name_overlap": 36,
+        "amap_names": 36,
+        "baidu_names": 36,
+        "amap_only": [],
+        "baidu_only": [],
+        "status": "candidate_only_not_identity_or_topology_verified"
+      },
+      "training_ready": false
+    }
+  },
+  {
+    "city": "changzhou",
+    "city_metadata": {
+      "cn_name": "\u5e38\u5dde\u5e02",
+      "cename": "changzhou",
+      "code": 348,
+      "cpre": "changzhou"
+    },
+    "source": "baidu",
+    "catalog_version": "2026112701",
+    "status": "downloaded",
+    "url": "https://map.baidu.com/fwmap/upload/subway_data/sw_changzhou.xml?2026112701",
+    "file": "raw/baidu/changzhou.xml",
+    "sha256": "da5ae1eb0063b3cc37ed9c12355779db2609b218d3fdee39059ff2ab19fb3a9e",
+    "bytes": 8930,
+    "retrieved_at": "2026-11-29T16:41:23.906894+00:00",
+    "audit": {
+      "route_records": 2,
+      "station_observations": 44,
+      "unique_nonempty_station_uids": 0,
+      "missing_uids": 44,
+      "nonstation_shape_points": 1,
+      "missing_or_invalid_schematic": 0,
+      "missing_or_invalid_geographic_fields": 44,
+      "conflicting_uid_observations": [],
+      "amap_overlap": {
+        "amap_city": "changzhou",
+        "exact_name_overlap": 43,
+        "amap_names": 43,
+        "baidu_names": 43,
+        "amap_only": [],
+        "baidu_only": [],
+        "status": "candidate_only_not_identity_or_topology_verified"
+      },
+      "training_ready": false
+    }
+  },
+  {
+    "city": "qingdao",
+    "city_metadata": {
+      "cn_name": "\u9752\u5c9b\u5e02",
+      "cename": "qingdao",
+      "code": 236,
+      "cpre": "qd"
+    },
+    "source": "baidu",
+    "catalog_version": "2026112701",
+    "status": "downloaded",
+    "url": "https://map.baidu.com/fwmap/upload/subway_data/sw_qingdao.xml?2026112701",
+    "file": "raw/baidu/qingdao.xml",
+    "sha256": "b38168593800c1197476d7ca42b3d8d7066920c6d1a77fcc7dff1f02b52e71b7",
+    "bytes": 47022,
+    "retrieved_at": "2026-11-29T16:41:24.818969+00:00",
+    "audit": {
+      "route_records": 8,
+      "station_observations": 195,
+      "unique_nonempty_station_uids": 20,
+      "missing_uids": 170,
+      "nonstation_shape_points": 87,
+      "missing_or_invalid_schematic": 0,
+      "missing_or_invalid_geographic_fields": 170,
+      "conflicting_uid_observations": [],
+      "amap_overlap": {
+        "amap_city": "qingdao",
+        "exact_name_overlap": 175,
+        "amap_names": 176,
+        "baidu_names": 176,
+        "amap_only": [
+          "\u96c4\u5b89\u8def"
+        ],
+        "baidu_only": [
+          "\u79d1\u82d1\u7ecf\u4e03\u8def"
+        ],
+        "status": "candidate_only_not_identity_or_topology_verified"
+      },
+      "training_ready": false
+    }
+  },
+  {
+    "city": "qingyuan",
+    "city_metadata": {
+      "cn_name": "\u6e05\u8fdc\u5e02",
+      "cename": "qingyuan",
+      "code": 197,
+      "cpre": "qy"
+    },
+    "source": "baidu",
+    "catalog_version": "2026112701",
+    "status": "downloaded",
+    "url": "https://map.baidu.com/fwmap/upload/subway_data/sw_qingyuan.xml?2026112701",
+    "file": "raw/baidu/qingyuan.xml",
+    "sha256": "a6fc582e181bbac4b3769dd8bb0a115d07f7583672e6ba57141651686e0d18d0",
+    "bytes": 2520,
+    "retrieved_at": "2026-11-29T16:41:24.667372+00:00",
+    "audit": {
+      "route_records": 2,
+      "station_observations": 12,
+      "unique_nonempty_station_uids": 0,
+      "missing_uids": 12,
+      "nonstation_shape_points": 1,
+      "missing_or_invalid_schematic": 0,
+      "missing_or_invalid_geographic_fields": 12,
+      "conflicting_uid_observations": [],
+      "amap_overlap": {
+        "amap_city": "qingyuan",
+        "exact_name_overlap": 0,
+        "amap_names": 3,
+        "baidu_names": 11,
+        "amap_only": [
+          "\u6e05\u8fdc\u957f\u9686",
+          "\u6e56\u8776\u6e7e",
+          "\u957f\u9686\u68ee\u6797\u738b\u56fd"
+        ],
+        "baidu_only": [
+          "\u4e50\u540c",
+          "\u6d32\u5fc3",
+          "\u6e05\u57ce",
+          "\u71d5\u6e56",
+          "\u72ee\u5cad",
+          "\u78c1\u6d6e\u957f\u9686",
+          "\u82b1\u90fd",
+          "\u8774\u8776\u6e7e",
+          "\u94f6\u76cf",
+          "\u98de\u971e",
+          "\u9f99\u5858\u9547"
+        ],
+        "status": "candidate_only_not_identity_or_topology_verified"
+      },
+      "training_ready": false
+    }
+  },
+  {
+    "city": "jinan",
+    "city_metadata": {
+      "cn_name": "\u6d4e\u5357\u5e02",
+      "cename": "jinan",
+      "code": 288,
+      "cpre": "jn"
+    },
+    "source": "baidu",
+    "catalog_version": "2026112701",
+    "status": "downloaded",
+    "url": "https://map.baidu.com/fwmap/upload/subway_data/sw_jinan.xml?2026112701",
+    "file": "raw/baidu/jinan.xml",
+    "sha256": "3bf53b67c0af96588a7bddec154b05b277019d4ae2800908a21cc50b2d00a61a",
+    "bytes": 43050,
+    "retrieved_at": "2026-11-29T16:41:25.217586+00:00",
+    "audit": {
+      "route_records": 8,
+      "station_observations": 156,
+      "unique_nonempty_station_uids": 77,
+      "missing_uids": 71,
+      "nonstation_shape_points": 94,
+      "missing_or_invalid_schematic": 0,
+      "missing_or_invalid_geographic_fields": 156,
+      "conflicting_uid_observations": [
+        {
+          "uid": "35d150e93e1414d75c0d027a",
+          "fields": [
+            "sid",
+            "y"
+          ]
+        },
+        {
+          "uid": "ee4f6f770653b5f197ec845d",
+          "fields": [
+            "sid",
+            "x",
+            "y"
+          ]
+        }
+      ],
+      "amap_overlap": {
+        "amap_city": "jinan",
+        "exact_name_overlap": 136,
+        "amap_names": 145,
+        "baidu_names": 141,
+        "amap_only": [
+          "\u4e16\u7eaa\u5927\u9053\u6625\u55a7\u8def",
+          "\u5386\u57ce\u4e8c\u4e2d\u5510\u51b6\u6821\u533a(\u4e91\u5df4)",
+          "\u5510\u51b6(\u4e91\u5df4)",
+          "\u5c71\u4e1c\u535a\u7269\u9986",
+          "\u5c71\u4e1c\u804c\u4e1a\u5b66\u9662(\u4e91\u5df4)",
+          "\u5f6d\u5bb6\u5e84(\u4e91\u5df4)",
+          "\u6625\u535a\u8def(\u4e91\u5df4)",
+          "\u6625\u55a7\u8def",
+          "\u6b66\u5c06\u5c71\u4e1c"
+        ],
+        "baidu_only": [
+          "\u4e16\u7eaa\u5927\u9053\u6625\u6684\u8def",
+          "\u5c71\u4e1c\u7701\u535a\u7269\u9986",
+          "\u5de5\u4e1a\u5317\u8def",
+          "\u6625\u6684\u8def",
+          "\u6b66\u5c06\u5c71"
+        ],
+        "status": "candidate_only_not_identity_or_topology_verified"
+      },
+      "training_ready": false
+    }
+  },
+  {
+    "city": "nanchang",
+    "city_metadata": {
+      "cn_name": "\u5357\u660c\u5e02",
+      "cename": "nanchang",
+      "code": 163,
+      "cpre": "nanchang"
+    },
+    "source": "baidu",
+    "catalog_version": "2026112701",
+    "status": "downloaded",
+    "url": "https://map.baidu.com/fwmap/upload/subway_data/sw_nanchang.xml?2026112701",
+    "file": "raw/baidu/nanchang.xml",
+    "sha256": "2142cecbbf5d9e950d2c1992ca44fb3941972bc12475b1477a1c5de2d312d306",
+    "bytes": 27633,
+    "retrieved_at": "2026-11-29T16:41:26.143905+00:00",
+    "audit": {
+      "route_records": 4,
+      "station_observations": 122,
+      "unique_nonempty_station_uids": 24,
+      "missing_uids": 87,
+      "nonstation_shape_points": 35,
+      "missing_or_invalid_schematic": 0,
+      "missing_or_invalid_geographic_fields": 87,
+      "conflicting_uid_observations": [
+        {
+          "uid": "49c90456f93ce9a1a6da3972",
+          "fields": [
+            "sid",
+            "x"
+          ]
+        },
+        {
+          "uid": "207faf2e946f69fef503b8c0",
+          "fields": [
+            "sid",
+            "y"
+          ]
+        }
+      ],
+      "amap_overlap": {
+        "amap_city": "nanchang",
+        "exact_name_overlap": 113,
+        "amap_names": 113,
+        "baidu_names": 113,
+        "amap_only": [],
+        "baidu_only": [],
+        "status": "candidate_only_not_identity_or_topology_verified"
+      },
+      "training_ready": false
+    }
+  },
+  {
+    "city": "fuzhou",
+    "city_metadata": {
+      "cn_name": "\u798f\u5dde\u5e02",
+      "cename": "fuzhou",
+      "code": 300,
+      "cpre": "fuzhou"
+    },
+    "source": "baidu",
+    "catalog_version": "2026112701",
+    "status": "downloaded",
+    "url": "https://map.baidu.com/fwmap/upload/subway_data/sw_fuzhou.xml?2026112701",
+    "file": "raw/baidu/fuzhou.xml",
+    "sha256": "abd2ccd93bcc8acd9c58b688afab7903702928afdf1cce48b9473d47d144ded5",
+    "bytes": 31726,
+    "retrieved_at": "2026-11-29T16:41:25.968401+00:00",
+    "audit": {
+      "route_records": 6,
+      "station_observations": 114,
+      "unique_nonempty_station_uids": 20,
+      "missing_uids": 91,
+      "nonstation_shape_points": 74,
+      "missing_or_invalid_schematic": 0,
+      "missing_or_invalid_geographic_fields": 91,
+      "conflicting_uid_observations": [
+        {
+          "uid": "296cd101700b1ca2c9c3dbf3",
+          "fields": [
+            "sid",
+            "x",
+            "y"
+          ]
+        }
+      ],
+      "amap_overlap": {
+        "amap_city": "fuzhou",
+        "exact_name_overlap": 102,
+        "amap_names": 105,
+        "baidu_names": 102,
+        "amap_only": [
+          "\u58f6\u4e95",
+          "\u6ee8\u6d77\u897f",
+          "\u83b2\u82b1"
+        ],
+        "baidu_only": [],
+        "status": "candidate_only_not_identity_or_topology_verified"
+      },
+      "training_ready": false
+    }
+  },
+  {
+    "city": "dongguan",
+    "city_metadata": {
+      "cn_name": "\u4e1c\u839e\u5e02",
+      "cename": "dongguan",
+      "code": 119,
+      "cpre": "dongguan"
+    },
+    "source": "baidu",
+    "catalog_version": "2026112701",
+    "status": "downloaded",
+    "url": "https://map.baidu.com/fwmap/upload/subway_data/sw_dongguan.xml?2026112701",
+    "file": "raw/baidu/dongguan.xml",
+    "sha256": "c177f591431dede9b47eb274e3627432974172fc063c4b3350de9e28b758b7ed",
+    "bytes": 16017,
+    "retrieved_at": "2026-11-29T16:41:26.413707+00:00",
+    "audit": {
+      "route_records": 4,
+      "station_observations": 68,
+      "unique_nonempty_station_uids": 27,
+      "missing_uids": 39,
+      "nonstation_shape_points": 15,
+      "missing_or_invalid_schematic": 0,
+      "missing_or_invalid_geographic_fields": 52,
+      "conflicting_uid_observations": [
+        {
+          "uid": "f6ff1c359d83f87240e192a3",
+          "fields": [
+            "sid",
+            "x",
+            "y"
+          ]
+        }
+      ],
+      "amap_overlap": {
+        "amap_city": "dongguan",
+        "exact_name_overlap": 39,
+        "amap_names": 39,
+        "baidu_names": 63,
+        "amap_only": [],
+        "baidu_only": [
+          "\u4e1c\u839e\u6e2f",
+          "\u4e2d\u5802",
+          "\u539a\u8857",
+          "\u5927\u6717\u9547\u7ad9",
+          "\u5bee\u6b65\u7ad9",
+          "\u5e38\u5e73\u4e1c\u7ad9",
+          "\u5e38\u5e73\u5357\u7ad9",
+          "\u5e7f\u5dde\u83b2\u82b1\u5c71\u7ad9",
+          "\u65b0\u5858\u5357",
+          "\u671b\u725b\u58a9",
+          "\u677e\u5c71\u6e56\u5317\u7ad9",
+          "\u6a1f\u6728\u5934\u4e1c\u7ad9",
+          "\u6c99\u4e95\u897f",
+          "\u6d2a\u6885",
+          "\u6df1\u5733\u673a\u573a(3\u53f7\u822a\u7ad9\u697c)",
+          "\u6df1\u5733\u673a\u573a\u5317",
+          "\u798f\u6d77\u897f",
+          "\u864e\u95e8\u4e1c",
+          "\u897f\u5e73\u897f\u7ad9",
+          "\u9053\u6ed8\u7ad9",
+          "\u94f6\u74f6\u7ad9",
+          "\u957f\u5b89\u7ad9",
+          "\u957f\u5b89\u897f",
+          "\u9ebb\u6d8c\u7ad9"
+        ],
+        "status": "candidate_only_not_identity_or_topology_verified"
+      },
+      "training_ready": false
+    }
+  },
+  {
+    "city": "nanning",
+    "city_metadata": {
+      "cn_name": "\u5357\u5b81\u5e02",
+      "cename": "nanning",
+      "code": 261,
+      "cpre": "nanning"
+    },
+    "source": "baidu",
+    "catalog_version": "2026112701",
+    "status": "downloaded",
+    "url": "https://map.baidu.com/fwmap/upload/subway_data/sw_nanning.xml?2026112701",
+    "file": "raw/baidu/nanning.xml",
+    "sha256": "8fbf4391e12d69e55a0a8ff7619cb051241d37c91d5f3c9e16a14dc0d15251e8",
+    "bytes": 29159,
+    "retrieved_at": "2026-11-29T16:41:28.723907+00:00",
+    "audit": {
+      "route_records": 5,
+      "station_observations": 106,
+      "unique_nonempty_station_uids": 25,
+      "missing_uids": 78,
+      "nonstation_shape_points": 63,
+      "missing_or_invalid_schematic": 0,
+      "missing_or_invalid_geographic_fields": 78,
+      "conflicting_uid_observations": [],
+      "amap_overlap": {
+        "amap_city": "nanning",
+        "exact_name_overlap": 94,
+        "amap_names": 95,
+        "baidu_names": 95,
+        "amap_only": [
+          "\u695e\u5858\u6751"
+        ],
+        "baidu_only": [
+          "\u695e\u5858\u6751(\u4e07\u8fbe\u8302\u666f\u533a)"
+        ],
+        "status": "candidate_only_not_identity_or_topology_verified"
+      },
+      "training_ready": false
+    }
+  },
+  {
+    "city": "hefei",
+    "city_metadata": {
+      "cn_name": "\u5408\u80a5\u5e02",
+      "cename": "hefei",
+      "code": 127,
+      "cpre": "hefei"
+    },
+    "source": "baidu",
+    "catalog_version": "2026112701",
+    "status": "downloaded",
+    "url": "https://map.baidu.com/fwmap/upload/subway_data/sw_hefei.xml?2026112701",
+    "file": "raw/baidu/hefei.xml",
+    "sha256": "adf60cc7db208708afb9e0f4bdba805f364850d00d2a35c926b13678be4576ff",
+    "bytes": 63752,
+    "retrieved_at": "2026-11-29T16:41:28.190691+00:00",
+    "audit": {
+      "route_records": 9,
+      "station_observations": 226,
+      "unique_nonempty_station_uids": 205,
+      "missing_uids": 0,
+      "nonstation_shape_points": 99,
+      "missing_or_invalid_schematic": 0,
+      "missing_or_invalid_geographic_fields": 177,
+      "conflicting_uid_observations": [
+        {
+          "uid": "30768befe02e46e37f29bd1e",
+          "fields": [
+            "px",
+            "py"
+          ]
+        },
+        {
+          "uid": "caa2c8a04a41c9cb0c0e6b1a",
+          "fields": [
+            "px",
+            "py"
+          ]
+        },
+        {
+          "uid": "d158221c0e236b583c9a5e9e",
+          "fields": [
+            "px",
+            "py"
+          ]
+        },
+        {
+          "uid": "d222a7d9c21a68f39e82eae5",
+          "fields": [
+            "px",
+            "py"
+          ]
+        },
+        {
+          "uid": "2d7bd6c5d052be982fb96d9d",
+          "fields": [
+            "px",
+            "py"
+          ]
+        },
+        {
+          "uid": "e89837b13c4a8f6e2902e1d3",
+          "fields": [
+            "px",
+            "py"
+          ]
+        },
+        {
+          "uid": "cc937592c35cebd159f6be02",
+          "fields": [
+            "px",
+            "py"
+          ]
+        },
+        {
+          "uid": "65be93eda2371066b9df8f2b",
+          "fields": [
+            "px",
+            "py"
+          ]
+        },
+        {
+          "uid": "34e45774a7918a11d518b7a4",
+          "fields": [
+            "px",
+            "py"
+          ]
+        }
+      ],
+      "amap_overlap": {
+        "amap_city": "hefei",
+        "exact_name_overlap": 204,
+        "amap_names": 204,
+        "baidu_names": 205,
+        "amap_only": [],
+        "baidu_only": [
+          "\u5e02\u535a\u7269\u9986"
+        ],
+        "status": "candidate_only_not_identity_or_topology_verified"
+      },
+      "training_ready": false
+    }
+  },
+  {
+    "city": "xiamen",
+    "city_metadata": {
+      "cn_name": "\u53a6\u95e8\u5e02",
+      "cename": "xiamen",
+      "code": 194,
+      "cpre": "xiamen"
+    },
+    "source": "baidu",
+    "catalog_version": "2026112701",
+    "status": "downloaded",
+    "url": "https://map.baidu.com/fwmap/upload/subway_data/sw_xiamen.xml?2026112701",
+    "file": "raw/baidu/xiamen.xml",
+    "sha256": "7d4a3bdbfb66cd307133cc9482a657d29e3c75b76b01a014e92ce811859362bd",
+    "bytes": 30079,
+    "retrieved_at": "2026-11-29T16:41:28.040778+00:00",
+    "audit": {
+      "route_records": 5,
+      "station_observations": 102,
+      "unique_nonempty_station_uids": 16,
+      "missing_uids": 86,
+      "nonstation_shape_points": 66,
+      "missing_or_invalid_schematic": 0,
+      "missing_or_invalid_geographic_fields": 102,
+      "conflicting_uid_observations": [],
+      "amap_overlap": {
+        "amap_city": "xiamen",
+        "exact_name_overlap": 92,
+        "amap_names": 92,
+        "baidu_names": 92,
+        "amap_only": [],
+        "baidu_only": [],
+        "status": "candidate_only_not_identity_or_topology_verified"
+      },
+      "training_ready": false
+    }
+  },
+  {
+    "city": "wulumuqi",
+    "city_metadata": {
+      "cn_name": "\u4e4c\u9c81\u6728\u9f50\u5e02",
+      "cename": "wulumuqi",
+      "code": 92,
+      "cpre": "wulumuqi"
+    },
+    "source": "baidu",
+    "catalog_version": "2026112701",
+    "status": "downloaded",
+    "url": "https://map.baidu.com/fwmap/upload/subway_data/sw_wulumuqi.xml?2026112701",
+    "file": "raw/baidu/wulumuqi.xml",
+    "sha256": "4f4bc875a7f1d795ac719eb1ffe0b63ceccfdbe831bfee51dfbb5ced5752aebe",
+    "bytes": 13339,
+    "retrieved_at": "2026-11-29T16:41:29.574048+00:00",
+    "audit": {
+      "route_records": 3,
+      "station_observations": 34,
+      "unique_nonempty_station_uids": 32,
+      "missing_uids": 0,
+      "nonstation_shape_points": 33,
+      "missing_or_invalid_schematic": 0,
+      "missing_or_invalid_geographic_fields": 34,
+      "conflicting_uid_observations": [
+        {
+          "uid": "c208209a69f5161b9d82eacf",
+          "fields": [
+            "x"
+          ]
+        }
+      ],
+      "amap_overlap": {
+        "amap_city": "wulumuqi",
+        "exact_name_overlap": 31,
+        "amap_names": 31,
+        "baidu_names": 32,
+        "amap_only": [],
+        "baidu_only": [
+          "\u56fd\u9645\u673a\u573a\u4e1c"
+        ],
+        "status": "candidate_only_not_identity_or_topology_verified"
+      },
+      "training_ready": false
+    }
+  },
+  {
+    "city": "guiyang",
+    "city_metadata": {
+      "cn_name": "\u8d35\u9633\u5e02",
+      "cename": "guiyang",
+      "code": 146,
+      "cpre": "guiyang"
+    },
+    "source": "baidu",
+    "catalog_version": "2026112701",
+    "status": "downloaded",
+    "url": "https://map.baidu.com/fwmap/upload/subway_data/sw_guiyang.xml?2026112701",
+    "file": "raw/baidu/guiyang.xml",
+    "sha256": "eec28dd4dceb26fc7254e67410829831f0b59d4142661925ce1c215f4c8524e2",
+    "bytes": 19099,
+    "retrieved_at": "2026-11-29T16:41:29.708159+00:00",
+    "audit": {
+      "route_records": 4,
+      "station_observations": 99,
+      "unique_nonempty_station_uids": 0,
+      "missing_uids": 99,
+      "nonstation_shape_points": 4,
+      "missing_or_invalid_schematic": 0,
+      "missing_or_invalid_geographic_fields": 99,
+      "conflicting_uid_observations": [],
+      "amap_overlap": {
+        "amap_city": "guiyang",
+        "exact_name_overlap": 91,
+        "amap_names": 93,
+        "baidu_names": 93,
+        "amap_only": [
+          "\u82b1\u6eaa\u5357\u7ad9",
+          "\u8d35\u5b89\u7ad9"
+        ],
+        "baidu_only": [
+          "\u82b1\u6eaa\u5357",
+          "\u8d35\u5b89"
+        ],
+        "status": "candidate_only_not_identity_or_topology_verified"
+      },
+      "training_ready": false
+    }
+  },
+  {
+    "city": "lanzhou",
+    "city_metadata": {
+      "cn_name": "\u5170\u5dde\u5e02",
+      "cename": "lanzhou",
+      "code": 36,
+      "cpre": "lanzhou"
+    },
+    "source": "baidu",
+    "catalog_version": "2026112701",
+    "status": "downloaded",
+    "url": "https://map.baidu.com/fwmap/upload/subway_data/sw_lanzhou.xml?2026112701",
+    "file": "raw/baidu/lanzhou.xml",
+    "sha256": "27de91da9ed481e85304c0862e4abf588817cc88e2725fbd55126767b4f7d2a6",
+    "bytes": 6673,
+    "retrieved_at": "2026-11-29T16:41:29.885477+00:00",
+    "audit": {
+      "route_records": 2,
+      "station_observations": 29,
+      "unique_nonempty_station_uids": 0,
+      "missing_uids": 29,
+      "nonstation_shape_points": 4,
+      "missing_or_invalid_schematic": 0,
+      "missing_or_invalid_geographic_fields": 29,
+      "conflicting_uid_observations": [],
+      "amap_overlap": {
+        "amap_city": "lanzhou",
+        "exact_name_overlap": 27,
+        "amap_names": 27,
+        "baidu_names": 27,
+        "amap_only": [],
+        "baidu_only": [],
+        "status": "candidate_only_not_identity_or_topology_verified"
+      },
+      "training_ready": false
+    }
+  },
+  {
+    "city": "xuzhou",
+    "city_metadata": {
+      "cn_name": "\u5f90\u5dde\u5e02",
+      "cename": "xuzhou",
+      "code": 316,
+      "cpre": "xuzhou"
+    },
+    "source": "baidu",
+    "catalog_version": "2026112701",
+    "status": "downloaded",
+    "url": "https://map.baidu.com/fwmap/upload/subway_data/sw_xuzhou.xml?2026112701",
+    "file": "raw/baidu/xuzhou.xml",
+    "sha256": "26febc03287c2e06006924f59c83b111706348c5c190263c115b88bfe1f4c706",
+    "bytes": 19626,
+    "retrieved_at": "2026-11-29T16:41:30.644200+00:00",
+    "audit": {
+      "route_records": 4,
+      "station_observations": 76,
+      "unique_nonempty_station_uids": 0,
+      "missing_uids": 76,
+      "nonstation_shape_points": 42,
+      "missing_or_invalid_schematic": 0,
+      "missing_or_invalid_geographic_fields": 76,
+      "conflicting_uid_observations": [],
+      "amap_overlap": {
+        "amap_city": "xuzhou",
+        "exact_name_overlap": 70,
+        "amap_names": 70,
+        "baidu_names": 70,
+        "amap_only": [],
+        "baidu_only": [],
+        "status": "candidate_only_not_identity_or_topology_verified"
+      },
+      "training_ready": false
+    }
+  },
+  {
+    "city": "huhehaote",
+    "city_metadata": {
+      "cn_name": "\u547c\u548c\u6d69\u7279\u5e02",
+      "cename": "huhehaote",
+      "code": 321,
+      "cpre": "huhehaote"
+    },
+    "source": "baidu",
+    "catalog_version": "2026112701",
+    "status": "downloaded",
+    "url": "https://map.baidu.com/fwmap/upload/subway_data/sw_huhehaote.xml?2026112701",
+    "file": "raw/baidu/huhehaote.xml",
+    "sha256": "dc8086ab71bccb3d1437bb6b478c208d06b21a894c1b4268d5c53fcf828c6f21",
+    "bytes": 10024,
+    "retrieved_at": "2026-11-29T16:41:31.205785+00:00",
+    "audit": {
+      "route_records": 2,
+      "station_observations": 44,
+      "unique_nonempty_station_uids": 43,
+      "missing_uids": 0,
+      "nonstation_shape_points": 2,
+      "missing_or_invalid_schematic": 0,
+      "missing_or_invalid_geographic_fields": 44,
+      "conflicting_uid_observations": [],
+      "amap_overlap": {
+        "amap_city": "huhehaote",
+        "exact_name_overlap": 42,
+        "amap_names": 43,
+        "baidu_names": 43,
+        "amap_only": [
+          "\u767d\u5854\u897f"
+        ],
+        "baidu_only": [
+          "\u767d\u5854\u897f(\u56fd\u9645\u822a\u7ad9\u697c)"
+        ],
+        "status": "candidate_only_not_identity_or_topology_verified"
+      },
+      "training_ready": false
+    }
+  },
+  {
+    "city": "taiyuan",
+    "city_metadata": {
+      "cn_name": "\u592a\u539f\u5e02",
+      "cename": "taiyuan",
+      "code": 176,
+      "cpre": "taiyuan"
+    },
+    "source": "baidu",
+    "catalog_version": "2026112701",
+    "status": "downloaded",
+    "url": "https://map.baidu.com/fwmap/upload/subway_data/sw_taiyuan.xml?2026112701",
+    "file": "raw/baidu/taiyuan.xml",
+    "sha256": "b9fc8d207f21aeea45a646373dcaaeb43888649a258f12a50e4ed915eb816987",
+    "bytes": 8944,
+    "retrieved_at": "2026-11-29T16:41:30.961963+00:00",
+    "audit": {
+      "route_records": 2,
+      "station_observations": 47,
+      "unique_nonempty_station_uids": 1,
+      "missing_uids": 46,
+      "nonstation_shape_points": 5,
+      "missing_or_invalid_schematic": 0,
+      "missing_or_invalid_geographic_fields": 47,
+      "conflicting_uid_observations": [],
+      "amap_overlap": {
+        "amap_city": "taiyuan",
+        "exact_name_overlap": 46,
+        "amap_names": 46,
+        "baidu_names": 46,
+        "amap_only": [],
+        "baidu_only": [],
+        "status": "candidate_only_not_identity_or_topology_verified"
+      },
+      "training_ready": false
+    }
+  },
+  {
+    "city": "jinhua",
+    "city_metadata": {
+      "cn_name": "\u91d1\u534e\u5e02",
+      "cename": "jinhua",
+      "code": 333,
+      "cpre": "jinhua"
+    },
+    "source": "baidu",
+    "catalog_version": "2026112701",
+    "status": "downloaded",
+    "url": "https://map.baidu.com/fwmap/upload/subway_data/sw_jinhua.xml?2026112701",
+    "file": "raw/baidu/jinhua.xml",
+    "sha256": "56fec0f445695064e86d8d1efa2d0577a56fa02900661867f7b27fb7b7c798df",
+    "bytes": 6827,
+    "retrieved_at": "2026-11-29T16:41:31.711654+00:00",
+    "audit": {
+      "route_records": 2,
+      "station_observations": 30,
+      "unique_nonempty_station_uids": 0,
+      "missing_uids": 30,
+      "nonstation_shape_points": 12,
+      "missing_or_invalid_schematic": 0,
+      "missing_or_invalid_geographic_fields": 30,
+      "conflicting_uid_observations": [],
+      "amap_overlap": {
+        "amap_city": "jinhua",
+        "exact_name_overlap": 29,
+        "amap_names": 29,
+        "baidu_names": 29,
+        "amap_only": [],
+        "baidu_only": [],
+        "status": "candidate_only_not_identity_or_topology_verified"
+      },
+      "training_ready": false
+    }
+  },
+  {
+    "city": "luoyang",
+    "city_metadata": {
+      "cn_name": "\u6d1b\u9633\u5e02",
+      "cename": "luoyang",
+      "code": 153,
+      "cpre": "luoyang"
+    },
+    "source": "baidu",
+    "catalog_version": "2026112701",
+    "status": "downloaded",
+    "url": "https://map.baidu.com/fwmap/upload/subway_data/sw_luoyang.xml?2026112701",
+    "file": "raw/baidu/luoyang.xml",
+    "sha256": "18e38f5d8c6aaa4ec69d764b54bb1538f0681fbbfde26d2d3f71f6e89259b327",
+    "bytes": 7095,
+    "retrieved_at": "2026-11-29T16:41:32.461474+00:00",
+    "audit": {
+      "route_records": 2,
+      "station_observations": 39,
+      "unique_nonempty_station_uids": 0,
+      "missing_uids": 39,
+      "nonstation_shape_points": 0,
+      "missing_or_invalid_schematic": 0,
+      "missing_or_invalid_geographic_fields": 39,
+      "conflicting_uid_observations": [],
+      "amap_overlap": {
+        "amap_city": "luoyang",
+        "exact_name_overlap": 31,
+        "amap_names": 33,
+        "baidu_names": 34,
+        "amap_only": [
+          "\u542f\u660e\u5357\u8def\u00b7\u6cb3\u5357\u7701\u6d1b\u9633\u6b63\u9aa8\u533b\u9662",
+          "\u6d1b\u9091\u53e4\u57ce"
+        ],
+        "baidu_only": [
+          "",
+          "\u542f\u660e\u5357\u8def",
+          "\u9752\u5e74\u5bab"
+        ],
+        "status": "candidate_only_not_identity_or_topology_verified"
+      },
+      "training_ready": false
+    }
+  },
+  {
+    "city": "shaoxing",
+    "city_metadata": {
+      "cn_name": "\u7ecd\u5174\u5e02",
+      "cename": "shaoxing",
+      "code": 293,
+      "cpre": "shaoxing"
+    },
+    "source": "baidu",
+    "catalog_version": "2026112701",
+    "status": "downloaded",
+    "url": "https://map.baidu.com/fwmap/upload/subway_data/sw_shaoxing.xml?2026112701",
+    "file": "raw/baidu/shaoxing.xml",
+    "sha256": "f0aee6e2b82d752f21d22babe94988606110cb814b3d227e9923082d74b662bc",
+    "bytes": 9643,
+    "retrieved_at": "2026-11-29T16:41:32.668351+00:00",
+    "audit": {
+      "route_records": 3,
+      "station_observations": 42,
+      "unique_nonempty_station_uids": 2,
+      "missing_uids": 40,
+      "nonstation_shape_points": 5,
+      "missing_or_invalid_schematic": 0,
+      "missing_or_invalid_geographic_fields": 42,
+      "conflicting_uid_observations": [],
+      "amap_overlap": {
+        "amap_city": "shaoxing",
+        "exact_name_overlap": 40,
+        "amap_names": 41,
+        "baidu_names": 40,
+        "amap_only": [
+          "\u5f20\u5885"
+        ],
+        "baidu_only": [],
+        "status": "candidate_only_not_identity_or_topology_verified"
+      },
+      "training_ready": false
+    }
+  },
+  {
+    "city": "wuhu",
+    "city_metadata": {
+      "cn_name": "\u829c\u6e56\u5e02",
+      "cename": "wuhu",
+      "code": 129,
+      "cpre": "wuhu"
+    },
+    "source": "baidu",
+    "catalog_version": "2026112701",
+    "status": "downloaded",
+    "url": "https://map.baidu.com/fwmap/upload/subway_data/sw_wuhu.xml?2026112701",
+    "file": "raw/baidu/wuhu.xml",
+    "sha256": "841035923f03000391f5cb8f73a4aa8b0be3268a5f815514b8ba2978e0d721ed",
+    "bytes": 7671,
+    "retrieved_at": "2026-11-29T16:41:33.179058+00:00",
+    "audit": {
+      "route_records": 2,
+      "station_observations": 36,
+      "unique_nonempty_station_uids": 0,
+      "missing_uids": 36,
+      "nonstation_shape_points": 2,
+      "missing_or_invalid_schematic": 0,
+      "missing_or_invalid_geographic_fields": 36,
+      "conflicting_uid_observations": [],
+      "amap_overlap": {
+        "amap_city": "wuhu",
+        "exact_name_overlap": 35,
+        "amap_names": 35,
+        "baidu_names": 35,
+        "amap_only": [],
+        "baidu_only": [],
+        "status": "candidate_only_not_identity_or_topology_verified"
+      },
+      "training_ready": false
+    }
+  },
+  {
+    "city": "taizhou",
+    "city_metadata": {
+      "cn_name": "\u53f0\u5dde\u5e02",
+      "cename": "taizhou",
+      "code": 244,
+      "cpre": "taizhou"
+    },
+    "source": "baidu",
+    "catalog_version": "2026112701",
+    "status": "downloaded",
+    "url": "https://map.baidu.com/fwmap/upload/subway_data/sw_taizhou.xml?2026112701",
+    "file": "raw/baidu/taizhou.xml",
+    "sha256": "c735d49eaf175bd015c81e39e3bd4a3284963be5dfa873dc66598503bc3cabcb",
+    "bytes": 6431,
+    "retrieved_at": "2026-11-29T16:41:33.449176+00:00",
+    "audit": {
+      "route_records": 1,
+      "station_observations": 15,
+      "unique_nonempty_station_uids": 0,
+      "missing_uids": 15,
+      "nonstation_shape_points": 2,
+      "missing_or_invalid_schematic": 0,
+      "missing_or_invalid_geographic_fields": 15,
+      "conflicting_uid_observations": [],
+      "amap_overlap": {
+        "amap_city": "taizhou",
+        "exact_name_overlap": 15,
+        "amap_names": 15,
+        "baidu_names": 15,
+        "amap_only": [],
+        "baidu_only": [],
+        "status": "candidate_only_not_identity_or_topology_verified"
+      },
+      "training_ready": false
+    }
+  },
+  {
+    "city": "chuzhou",
+    "city_metadata": {
+      "cn_name": "\u6ec1\u5dde\u5e02",
+      "cename": "chuzhou",
+      "code": 189,
+      "cpre": "chuzhou"
+    },
+    "source": "baidu",
+    "catalog_version": "2026112701",
+    "status": "downloaded",
+    "url": "https://map.baidu.com/fwmap/upload/subway_data/sw_chuzhou.xml?2026112701",
+    "file": "raw/baidu/chuzhou.xml",
+    "sha256": "0bf7c189b4598f96c2a9d54801f39dd98e22200a1b2813caf5b702520596e492",
+    "bytes": 3366,
+    "retrieved_at": "2026-11-29T16:41:34.156002+00:00",
+    "audit": {
+      "route_records": 1,
+      "station_observations": 10,
+      "unique_nonempty_station_uids": 0,
+      "missing_uids": 10,
+      "nonstation_shape_points": 0,
+      "missing_or_invalid_schematic": 0,
+      "missing_or_invalid_geographic_fields": 10,
+      "conflicting_uid_observations": [],
+      "amap_overlap": {
+        "amap_city": "chuzhou",
+        "exact_name_overlap": 10,
+        "amap_names": 10,
+        "baidu_names": 10,
+        "amap_only": [],
+        "baidu_only": [],
+        "status": "candidate_only_not_identity_or_topology_verified"
+      },
+      "training_ready": false
+    }
+  },
+  {
+    "city": "xiangxitujiazumiaozuzizhizhou",
+    "city_metadata": {
+      "cn_name": "\u6e58\u897f\u571f\u5bb6\u65cf\u82d7\u65cf\u81ea\u6cbb\u5dde",
+      "cename": "xiangxitujiazumiaozuzizhizhou",
+      "code": 274,
+      "cpre": "xiangxitujiazumiaozuzizhizhou"
+    },
+    "source": "baidu",
+    "catalog_version": "2026112701",
+    "status": "downloaded",
+    "url": "https://map.baidu.com/fwmap/upload/subway_data/sw_xiangxitujiazumiaozuzizhizhou.xml?2026112701",
+    "file": "raw/baidu/xiangxitujiazumiaozuzizhizhou.xml",
+    "sha256": "34be901ed3ec2cd4158c298733c61a3f403731f752181a75b2bb274cf855287b",
+    "bytes": 1475,
+    "retrieved_at": "2026-11-29T16:41:34.169109+00:00",
+    "audit": {
+      "route_records": 1,
+      "station_observations": 3,
+      "unique_nonempty_station_uids": 1,
+      "missing_uids": 2,
+      "nonstation_shape_points": 3,
+      "missing_or_invalid_schematic": 0,
+      "missing_or_invalid_geographic_fields": 2,
+      "conflicting_uid_observations": [],
+      "amap_overlap": null,
+      "training_ready": false
+    }
+  },
+  {
+    "city": "hongkong",
+    "city_metadata": {
+      "cn_name": "\u9999\u6e2f\u7279\u522b\u884c\u653f\u533a",
+      "cename": "hongkong",
+      "code": 2912,
+      "cpre": "hk"
+    },
+    "source": "baidu",
+    "catalog_version": "2026112701",
+    "status": "downloaded",
+    "url": "https://map.baidu.com/fwmap/upload/subway_data/sw_hongkong.xml?2026112701",
+    "file": "raw/baidu/hongkong.xml",
+    "sha256": "5600b98fc3c699c2314180f41676fe06d5dd7727daea15a0ad39df2e8223eee3",
+    "bytes": 47768,
+    "retrieved_at": "2026-11-29T16:41:35.044763+00:00",
+    "audit": {
+      "route_records": 12,
+      "station_observations": 140,
+      "unique_nonempty_station_uids": 89,
+      "missing_uids": 15,
+      "nonstation_shape_points": 82,
+      "missing_or_invalid_schematic": 0,
+      "missing_or_invalid_geographic_fields": 8,
+      "conflicting_uid_observations": [
+        {
+          "uid": "33e84d2a9705ec65d23ce3fb",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "182de0eaf91d160e6cc02cfb",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "811d9b129040548903ff2dfb",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "fbc54c1750d8c0b9a0acc4fb",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "610e85322e18d696f8f0cbfb",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "0ac9110cba7b9a549d82eafb",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "cb50641f2f25114bd42ce2fb",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "1bddf50a6a2bea753617dcfb",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "58d30e34881030859e95defb",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "5dc3ea1fb6cba6dc4e2fdffb",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "96a25b1d034f2e3f58bbbcf8",
+          "fields": [
+            "x"
+          ]
+        }
+      ],
+      "amap_overlap": {
+        "amap_city": "xianggang",
+        "exact_name_overlap": 97,
+        "amap_names": 97,
+        "baidu_names": 98,
+        "amap_only": [],
+        "baidu_only": [
+          "\u9a6c\u573a"
+        ],
+        "status": "candidate_only_not_identity_or_topology_verified"
+      },
+      "training_ready": false
+    }
+  },
+  {
+    "city": "aomen",
+    "city_metadata": {
+      "cn_name": "\u6fb3\u95e8\u7279\u522b\u884c\u653f\u533a",
+      "cename": "aomen",
+      "code": 2911,
+      "cpre": "mc"
+    },
+    "source": "baidu",
+    "catalog_version": "2026112701",
+    "status": "excluded_test_or_related_city"
+  },
+  {
+    "city": "taibei",
+    "city_metadata": {
+      "cn_name": "\u53f0\u5317\u5e02",
+      "cename": "taibei",
+      "code": 9002,
+      "cpre": "shh",
+      "cxfDis": 0
+    },
+    "source": "baidu",
+    "catalog_version": "2026112701",
+    "status": "downloaded",
+    "url": "https://map.baidu.com/fwmap/upload/subway_data/sw_taibei.xml?2026112701",
+    "file": "raw/baidu/taibei.xml",
+    "sha256": "1a680cad0e58e7da76d59007cc8ff742e12b32aaf2eb2e8160c27258f553a2ba",
+    "bytes": 52599,
+    "retrieved_at": "2026-11-29T16:41:35.533146+00:00",
+    "audit": {
+      "route_records": 13,
+      "station_observations": 189,
+      "unique_nonempty_station_uids": 111,
+      "missing_uids": 50,
+      "nonstation_shape_points": 53,
+      "missing_or_invalid_schematic": 0,
+      "missing_or_invalid_geographic_fields": 50,
+      "conflicting_uid_observations": [
+        {
+          "uid": "d290bc028a3d3ac08adb7355",
+          "fields": [
+            "x",
+            "y"
+          ]
+        }
+      ],
+      "amap_overlap": {
+        "amap_city": "taibei",
+        "exact_name_overlap": 142,
+        "amap_names": 173,
+        "baidu_names": 149,
+        "amap_only": [
+          "\u4e09\u5ce1",
+          "\u52a8\u7269\u56ed\u5357",
+          "\u53cc\u57ce",
+          "\u53f0\u5317\u5927\u5b66",
+          "\u53f0\u5317\u5c0f\u57ce",
+          "\u53f0\u5317\u6d77\u6d0b\u5927\u5b66",
+          "\u56fd\u534e",
+          "\u5988\u7956\u7530",
+          "\u5b89\u5eb7",
+          "\u5e7f\u6148/\u5949\u5929\u5bab",
+          "\u6307\u5357\u5bab",
+          "\u65b0\u548c\u56fd\u5c0f",
+          "\u666f\u6587\u79d1\u5927",
+          "\u6728\u67f5",
+          "\u6a2a\u6eaa",
+          "\u6c38\u5409\u516c\u56ed",
+          "\u6c99\u4ed1",
+          "\u6de1\u6c34\u4eba\u9c7c\u7801\u5934",
+          "\u6de1\u91d1\u9093\u516c",
+          "\u6ee8\u6d77\u6c99\u4ed1",
+          "\u732b\u7a7a",
+          "\u73ab\u7470\u4e2d\u56fd\u57ce",
+          "\u8001\u8857\u6eaa",
+          "\u8015\u8398\u5b89\u5eb7\u9662\u533a",
+          "\u83ba\u6843\u798f\u5fb7",
+          "\u83ba\u6b4c\u8f66\u7ad9",
+          "\u957f\u5bff\u5c71",
+          "\u9633\u5149\u8fd0\u52a8\u516c\u56ed",
+          "\u9676\u74f7\u8001\u8857",
+          "\u9876\u57d4",
+          "\u9f99\u57d4"
+        ],
+        "baidu_only": [
+          "\u52a8\u7269\u56ed\u5185\u7ad9",
+          "\u52a8\u7269\u56ed\u7ad9",
+          "\u6307\u5357\u5bab\u7ad9",
+          "\u6728\u6805",
+          "\u6de1\u6c34\u9093\u516c",
+          "\u6ee8\u6d77\u6c99\u5d19",
+          "\u732b\u7a7a\u7ad9"
+        ],
+        "status": "candidate_only_not_identity_or_topology_verified"
+      },
+      "training_ready": false
+    }
+  },
+  {
+    "city": "gaoxiong",
+    "city_metadata": {
+      "cn_name": "\u9ad8\u96c4\u5e02",
+      "cename": "gaoxiong",
+      "code": 9019,
+      "cpre": "cs"
+    },
+    "source": "baidu",
+    "catalog_version": "2026112701",
+    "status": "downloaded",
+    "url": "https://map.baidu.com/fwmap/upload/subway_data/sw_gaoxiong.xml?2026112701",
+    "file": "raw/baidu/gaoxiong.xml",
+    "sha256": "3f348d496213ffc5354f2047fd00ea42a632554d1f11a6e4114140925682a7b8",
+    "bytes": 14487,
+    "retrieved_at": "2026-11-29T16:41:35.284773+00:00",
+    "audit": {
+      "route_records": 3,
+      "station_observations": 61,
+      "unique_nonempty_station_uids": 60,
+      "missing_uids": 0,
+      "nonstation_shape_points": 3,
+      "missing_or_invalid_schematic": 0,
+      "missing_or_invalid_geographic_fields": 21,
+      "conflicting_uid_observations": [],
+      "amap_overlap": {
+        "amap_city": "gaoxiong",
+        "exact_name_overlap": 50,
+        "amap_names": 75,
+        "baidu_names": 60,
+        "amap_only": [
+          "R12\u540e\u9a7f",
+          "\u5185\u60df\u827a\u672f\u4e2d\u5fc3",
+          "\u5188\u5c71\u8f66\u7ad9",
+          "\u5188\u5c71\u9ad8\u533b",
+          "\u51e4\u5c71\u897f\u7ad9(\u9ad8\u96c4\u5e02\u8bae\u4f1a)",
+          "\u524d\u91d1",
+          "\u53f0\u94c1\u7f8e\u672f\u9986",
+          "\u5723\u529f\u533b\u9662",
+          "\u5927\u987a\u6c11\u65cf",
+          "\u65b0\u4e0a\u56fd\u5c0f",
+          "\u673a\u5382",
+          "\u6811\u5fb7\u5bb6\u5546",
+          "\u6960\u6893\u79d1\u6280\u56ed\u533a",
+          "\u6e7e\u4ed4\u5185",
+          "\u7231\u6cb3\u4e4b\u5fc3",
+          "\u79d1\u5de5\u9986",
+          "\u7f8e\u672f\u9986",
+          "\u8054\u5408\u533b\u9662",
+          "\u82d3\u96c5\u8fd0\u52a8\u56ed\u533a",
+          "\u9a6c\u5361\u9053",
+          "\u9ad8\u94c1\u5de6\u8425\u7ad9",
+          "\u9ad8\u96c4\u9ad8\u5de5",
+          "\u9f13\u5c71",
+          "\u9f13\u5c71\u533a\u516c\u6240\u7ad9",
+          "\u9f99\u534e\u56fd\u5c0f"
+        ],
+        "baidu_only": [
+          "\u51e4\u5c71\u897f\u7ad9",
+          "\u5357\u5188\u5c71",
+          "\u540e\u9a7f",
+          "\u5de6\u8425",
+          "\u5e02\u8bae\u4f1a",
+          "\u6280\u51fb\u9986",
+          "\u6960\u6893\u52a0\u5de5\u533a",
+          "\u897f\u5b50\u6e7e",
+          "\u8f7b\u8f68\u673a\u8f66\u5382",
+          "\u9f13\u5c71\u533a\u516c\u6240"
+        ],
+        "status": "candidate_only_not_identity_or_topology_verified"
+      },
+      "training_ready": false
+    }
+  },
+  {
+    "city": "xinjiapo",
+    "city_metadata": {
+      "cn_name": "\u65b0\u52a0\u5761",
+      "cename": "xinjiapo",
+      "code": 20001,
+      "cpre": "xinjiapo"
+    },
+    "source": "baidu",
+    "catalog_version": "2026112701",
+    "status": "downloaded",
+    "url": "https://map.baidu.com/fwmap/upload/subway_data/sw_xinjiapo.xml?2026112701",
+    "file": "raw/baidu/xinjiapo.xml",
+    "sha256": "e06718b6f575895a87570384340b55dc5860e67f2a7e88a474d310a111d3bfda",
+    "bytes": 45077,
+    "retrieved_at": "2026-11-29T16:41:36.260849+00:00",
+    "audit": {
+      "route_records": 13,
+      "station_observations": 189,
+      "unique_nonempty_station_uids": 134,
+      "missing_uids": 10,
+      "nonstation_shape_points": 61,
+      "missing_or_invalid_schematic": 0,
+      "missing_or_invalid_geographic_fields": 10,
+      "conflicting_uid_observations": [
+        {
+          "uid": "f5e65e0e92b68e5dffa77818",
+          "fields": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "d965ee8035dc0df92eb96d18",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "c707efe5e30ad8582ab97c18",
+          "fields": [
+            "py"
+          ]
+        },
+        {
+          "uid": "1a411e101cd504ab461a3218",
+          "fields": [
+            "py"
+          ]
+        },
+        {
+          "uid": "96971a07b10d0c7303897218",
+          "fields": [
+            "x",
+            "py"
+          ]
+        },
+        {
+          "uid": "5358c0b80813c6ee9ef77918",
+          "fields": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "ccee5a1d40a0a7beadee7a18",
+          "fields": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "007618b09cf7cc6a1c1d1118",
+          "fields": [
+            "sid",
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "e9dde4fc5515957842afe618",
+          "fields": [
+            "x"
+          ]
+        }
+      ],
+      "amap_overlap": null,
+      "training_ready": false
+    }
+  },
+  {
+    "city": "mangu",
+    "city_metadata": {
+      "cn_name": "\u66fc\u8c37",
+      "cename": "mangu",
+      "code": 20508,
+      "cpre": "mangu"
+    },
+    "source": "baidu",
+    "catalog_version": "2026112701",
+    "status": "downloaded",
+    "url": "https://map.baidu.com/fwmap/upload/subway_data/sw_mangu.xml?2026112701",
+    "file": "raw/baidu/mangu.xml",
+    "sha256": "ed76433a8a36960f5cc6c9c6a2e911d9552a0091289e5e8be3ff49f5b9bd3fbe",
+    "bytes": 26837,
+    "retrieved_at": "2026-11-29T16:41:36.274489+00:00",
+    "audit": {
+      "route_records": 6,
+      "station_observations": 125,
+      "unique_nonempty_station_uids": 75,
+      "missing_uids": 45,
+      "nonstation_shape_points": 18,
+      "missing_or_invalid_schematic": 0,
+      "missing_or_invalid_geographic_fields": 45,
+      "conflicting_uid_observations": [
+        {
+          "uid": "a7a83cfd0958ecccda131847",
+          "fields": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "50aca9cd1003a249c41e5147",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "4a9d7c4f0b488f6fa6c75647",
+          "fields": [
+            "x"
+          ]
+        }
+      ],
+      "amap_overlap": null,
+      "training_ready": false
+    }
+  },
+  {
+    "city": "mingguwu",
+    "city_metadata": {
+      "cn_name": "\u540d\u53e4\u5c4b",
+      "cename": "mingguwu",
+      "code": 26001,
+      "cpre": "mingguwu"
+    },
+    "source": "baidu",
+    "catalog_version": "2026112701",
+    "status": "downloaded",
+    "url": "https://map.baidu.com/fwmap/upload/subway_data/sw_mingguwu.xml?2026112701",
+    "file": "raw/baidu/mingguwu.xml",
+    "sha256": "c3bb8fb9d494aadab074781cf1c413809bd1d89aca00426d69808f7d6f9e5118",
+    "bytes": 21943,
+    "retrieved_at": "2026-11-29T16:41:36.544713+00:00",
+    "audit": {
+      "route_records": 6,
+      "station_observations": 101,
+      "unique_nonempty_station_uids": 87,
+      "missing_uids": 0,
+      "nonstation_shape_points": 10,
+      "missing_or_invalid_schematic": 0,
+      "missing_or_invalid_geographic_fields": 0,
+      "conflicting_uid_observations": [
+        {
+          "uid": "c4b9c30eba7b9a549c82ea48",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "7f9edf27fe531d422911d148",
+          "fields": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "38b7c411c5f0d35717a19048",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "5743909ff02890440969d948",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "a7ad3cfd0958ecccda131848",
+          "fields": [
+            "x"
+          ]
+        }
+      ],
+      "amap_overlap": null,
+      "training_ready": false
+    }
+  },
+  {
+    "city": "hengbin",
+    "city_metadata": {
+      "cn_name": "\u6a2a\u6ee8",
+      "cename": "hengbin",
+      "code": 26019,
+      "cpre": "hengbin"
+    },
+    "source": "baidu",
+    "catalog_version": "2026112701",
+    "status": "downloaded",
+    "url": "https://map.baidu.com/fwmap/upload/subway_data/sw_hengbin.xml?2026112701",
+    "file": "raw/baidu/hengbin.xml",
+    "sha256": "eedef7bc47ceb34b30162c0d7ee780ead26c0c25bbaf637925b5344843b02e1a",
+    "bytes": 11554,
+    "retrieved_at": "2026-11-29T16:41:37.732041+00:00",
+    "audit": {
+      "route_records": 3,
+      "station_observations": 48,
+      "unique_nonempty_station_uids": 44,
+      "missing_uids": 0,
+      "nonstation_shape_points": 13,
+      "missing_or_invalid_schematic": 0,
+      "missing_or_invalid_geographic_fields": 0,
+      "conflicting_uid_observations": [
+        {
+          "uid": "8506cafafb50b53e2002204b",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "d4225fefa59333554351c04b",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "72924c5bff003ccb5c17c34b",
+          "fields": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "3f8001008a3d3ac08adb734b",
+          "fields": [
+            "x",
+            "y"
+          ]
+        }
+      ],
+      "amap_overlap": null,
+      "training_ready": false
+    }
+  },
+  {
+    "city": "jingdu",
+    "city_metadata": {
+      "cn_name": "\u4eac\u90fd",
+      "cename": "jingdu",
+      "code": 26022,
+      "cpre": "jingdu"
+    },
+    "source": "baidu",
+    "catalog_version": "2026112701",
+    "status": "downloaded",
+    "url": "https://map.baidu.com/fwmap/upload/subway_data/sw_jingdu.xml?2026112701",
+    "file": "raw/baidu/jingdu.xml",
+    "sha256": "76399544ed271e7385f05504b9ff3fd47df350310d47285760be56c7e6e1609d",
+    "bytes": 7195,
+    "retrieved_at": "2026-11-29T16:41:37.724941+00:00",
+    "audit": {
+      "route_records": 2,
+      "station_observations": 32,
+      "unique_nonempty_station_uids": 31,
+      "missing_uids": 0,
+      "nonstation_shape_points": 5,
+      "missing_or_invalid_schematic": 0,
+      "missing_or_invalid_geographic_fields": 0,
+      "conflicting_uid_observations": [],
+      "amap_overlap": null,
+      "training_ready": false
+    }
+  },
+  {
+    "city": "daban",
+    "city_metadata": {
+      "cn_name": "\u5927\u962a",
+      "cename": "daban",
+      "code": 26033,
+      "cpre": "daban"
+    },
+    "source": "baidu",
+    "catalog_version": "2026112701",
+    "status": "downloaded",
+    "url": "https://map.baidu.com/fwmap/upload/subway_data/sw_daban.xml?2026112701",
+    "file": "raw/baidu/daban.xml",
+    "sha256": "b9512b368d70c0ac6cd6c53f24964dd9f7482e1a650e58becf04ef47da2c880a",
+    "bytes": 30853,
+    "retrieved_at": "2026-11-29T16:41:38.067245+00:00",
+    "audit": {
+      "route_records": 9,
+      "station_observations": 133,
+      "unique_nonempty_station_uids": 108,
+      "missing_uids": 0,
+      "nonstation_shape_points": 26,
+      "missing_or_invalid_schematic": 0,
+      "missing_or_invalid_geographic_fields": 0,
+      "conflicting_uid_observations": [
+        {
+          "uid": "3495fc131cd504ab461a3244",
+          "fields": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "3162a3c1de1b540ef92d6144",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "7b92acd882e57f532f473344",
+          "fields": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "45298a1f034f2e3f58bbbc45",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "769b98faf7fb2fddbbdf8f44",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "b668c52bffd171b4e4073844",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "cc5751b4ce4c4917b03c8144",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "5d7ee51813367be6b917e744",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "62203d1ca23ff2527af79644",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "d985af0e58ee9582611c6744",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "f1b028d8266fb36677e5b645",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "fb89b6b7c4b2b3b83e9a5e44",
+          "fields": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "e13ecd3cfe0574244c554744",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "b7894267f35285eb85154144",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "bae6435f03a5bc5cbc484244",
+          "fields": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "3c624ea18d112471cb1b9544",
+          "fields": [
+            "x"
+          ]
+        }
+      ],
+      "amap_overlap": null,
+      "training_ready": false
+    }
+  },
+  {
+    "city": "dongjing",
+    "city_metadata": {
+      "cn_name": "\u4e1c\u4eac",
+      "cename": "dongjing",
+      "code": 26041,
+      "cpre": "dongjing"
+    },
+    "source": "baidu",
+    "catalog_version": "2026112701",
+    "status": "downloaded",
+    "url": "https://map.baidu.com/fwmap/upload/subway_data/sw_dongjing.xml?2026112701",
+    "file": "raw/baidu/dongjing.xml",
+    "sha256": "90707b8a4a6cfffd005a6c8a3b0c10b3c3d9b6372319e5a05a2ae35d9a881e64",
+    "bytes": 72030,
+    "retrieved_at": "2026-11-29T16:41:39.672305+00:00",
+    "audit": {
+      "route_records": 15,
+      "station_observations": 293,
+      "unique_nonempty_station_uids": 215,
+      "missing_uids": 0,
+      "nonstation_shape_points": 99,
+      "missing_or_invalid_schematic": 0,
+      "missing_or_invalid_geographic_fields": 0,
+      "conflicting_uid_observations": [
+        {
+          "uid": "2669159eb51b7a184007c145",
+          "fields": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "1ee562a915f7134fc3f1cf45",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "25c4825f65ebb27fcc04ef4a",
+          "fields": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "c0194025160a30200c3dda45",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "51469103740e4c06203bf24b",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "e96b4be8781c4681f70e774a",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "6e6322ecfbe5fe527fc8764a",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "5c7aa2e492e17dabc71b754a",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "6fb1c7c9b7af2058d02dd645",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "ac4f07a2a616e9644154d745",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "6d24161b6f2a781d240bd045",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "7f9ddf27fe531d422911d145",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "b7a14e5e9b0c105878dbd245",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "2fa3a607b66e3574c8c3db45",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "c8810663b33af18a08a8d445",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "6be5033777c431e11911d545",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "29d82b01961641927269d345",
+          "fields": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "3d6dc9217f7aa865f7c59c4a",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "62263d1ca23ff2527af7964a",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "3c644ea18d112471cb1b954a",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "b488dcfe963d1f271ee9994a",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "fabc4da50610a96b2802e14a",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "cf0f06ff5515957842afe64a",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "9c8a0a761c1aa5cb09f5eb4b",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "6ea4fab39cf7cc6a1c1d114a",
+          "fields": [
+            "x"
+          ]
+        }
+      ],
+      "amap_overlap": null,
+      "training_ready": false
+    }
+  },
+  {
+    "city": "fushan",
+    "city_metadata": {
+      "cn_name": "\u91dc\u5c71",
+      "cename": "fushan",
+      "code": 30001,
+      "cpre": "fushan"
+    },
+    "source": "baidu",
+    "catalog_version": "2026112701",
+    "status": "downloaded",
+    "url": "https://map.baidu.com/fwmap/upload/subway_data/sw_fushan.xml?2026112701",
+    "file": "raw/baidu/fushan.xml",
+    "sha256": "51b866d2db7aedf2f3aa9296c9b832353f811e6134571a834bff58f3d4c163e0",
+    "bytes": 33398,
+    "retrieved_at": "2026-11-29T16:41:39.296835+00:00",
+    "audit": {
+      "route_records": 6,
+      "station_observations": 150,
+      "unique_nonempty_station_uids": 149,
+      "missing_uids": 1,
+      "nonstation_shape_points": 21,
+      "missing_or_invalid_schematic": 0,
+      "missing_or_invalid_geographic_fields": 1,
+      "conflicting_uid_observations": [],
+      "amap_overlap": null,
+      "training_ready": false
+    }
+  },
+  {
+    "city": "daqiu",
+    "city_metadata": {
+      "cn_name": "\u5927\u90b1",
+      "cename": "daqiu",
+      "code": 30004,
+      "cpre": "daqiu"
+    },
+    "source": "baidu",
+    "catalog_version": "2026112701",
+    "status": "downloaded",
+    "url": "https://map.baidu.com/fwmap/upload/subway_data/sw_daqiu.xml?2026112701",
+    "file": "raw/baidu/daqiu.xml",
+    "sha256": "4ac5cf68f4886c42277fec9ccb9eb44a74e58892d94db8ca1bebfcd4758bf940",
+    "bytes": 19297,
+    "retrieved_at": "2026-11-29T16:41:39.672815+00:00",
+    "audit": {
+      "route_records": 3,
+      "station_observations": 91,
+      "unique_nonempty_station_uids": 91,
+      "missing_uids": 0,
+      "nonstation_shape_points": 6,
+      "missing_or_invalid_schematic": 0,
+      "missing_or_invalid_geographic_fields": 0,
+      "conflicting_uid_observations": [],
+      "amap_overlap": null,
+      "training_ready": false
+    }
+  },
+  {
+    "city": "datian",
+    "city_metadata": {
+      "cn_name": "\u5927\u7530",
+      "cename": "datian",
+      "code": 30005,
+      "cpre": "datian"
+    },
+    "source": "baidu",
+    "catalog_version": "2026112701",
+    "status": "downloaded",
+    "url": "https://map.baidu.com/fwmap/upload/subway_data/sw_datian.xml?2026112701",
+    "file": "raw/baidu/datian.xml",
+    "sha256": "3d65ef4cd65402a1b57ba71b1dd10ec9a9cefb06b3296f6dc19519bf165fb6ef",
+    "bytes": 5102,
+    "retrieved_at": "2026-11-29T16:41:40.286924+00:00",
+    "audit": {
+      "route_records": 1,
+      "station_observations": 22,
+      "unique_nonempty_station_uids": 22,
+      "missing_uids": 0,
+      "nonstation_shape_points": 4,
+      "missing_or_invalid_schematic": 0,
+      "missing_or_invalid_geographic_fields": 0,
+      "conflicting_uid_observations": [],
+      "amap_overlap": null,
+      "training_ready": false
+    }
+  },
+  {
+    "city": "guangzhou_hanguo",
+    "city_metadata": {
+      "cn_name": "\u5149\u5dde",
+      "cename": "guangzhou_hanguo",
+      "code": 30007,
+      "cpre": "guangzhou_hanguo"
+    },
+    "source": "baidu",
+    "catalog_version": "2026112701",
+    "status": "downloaded",
+    "url": "https://map.baidu.com/fwmap/upload/subway_data/sw_guangzhou_hanguo.xml?2026112701",
+    "file": "raw/baidu/guangzhou_hanguo.xml",
+    "sha256": "754ad90f30e87e596f2521069438a1b16d5ff04321e219d8ca753446599fb667",
+    "bytes": 4369,
+    "retrieved_at": "2026-11-29T16:41:40.668759+00:00",
+    "audit": {
+      "route_records": 1,
+      "station_observations": 20,
+      "unique_nonempty_station_uids": 20,
+      "missing_uids": 0,
+      "nonstation_shape_points": 1,
+      "missing_or_invalid_schematic": 0,
+      "missing_or_invalid_geographic_fields": 0,
+      "conflicting_uid_observations": [],
+      "amap_overlap": null,
+      "training_ready": false
+    }
+  },
+  {
+    "city": "shouer",
+    "city_metadata": {
+      "cn_name": "\u9996\u5c14",
+      "cename": "shouer",
+      "code": 30016,
+      "cpre": "shouer"
+    },
+    "source": "baidu",
+    "catalog_version": "2026112701",
+    "status": "downloaded",
+    "url": "https://map.baidu.com/fwmap/upload/subway_data/sw_shouer.xml?2026112701",
+    "file": "raw/baidu/shouer.xml",
+    "sha256": "cbcebad31219ee6ffbda08b3725ca091fa303f195dc61b85fe9adff1f1d177c2",
+    "bytes": 186926,
+    "retrieved_at": "2026-11-29T16:41:42.077958+00:00",
+    "audit": {
+      "route_records": 30,
+      "station_observations": 870,
+      "unique_nonempty_station_uids": 846,
+      "missing_uids": 17,
+      "nonstation_shape_points": 90,
+      "missing_or_invalid_schematic": 0,
+      "missing_or_invalid_geographic_fields": 17,
+      "conflicting_uid_observations": [],
+      "amap_overlap": null,
+      "training_ready": false
+    }
+  },
+  {
+    "city": "bali",
+    "city_metadata": {
+      "cn_name": "\u5df4\u9ece",
+      "cename": "bali",
+      "code": 49872,
+      "cpre": "bali"
+    },
+    "source": "baidu",
+    "catalog_version": "2026112701",
+    "status": "downloaded",
+    "url": "https://map.baidu.com/fwmap/upload/subway_data/sw_bali.xml?2026112701",
+    "file": "raw/baidu/bali.xml",
+    "sha256": "4d6fb8a5a889c14414c17590ffe3b17ccb188fadab2394e428fb9e7c50df207a",
+    "bytes": 113551,
+    "retrieved_at": "2026-11-29T16:41:42.356129+00:00",
+    "audit": {
+      "route_records": 18,
+      "station_observations": 385,
+      "unique_nonempty_station_uids": 302,
+      "missing_uids": 0,
+      "nonstation_shape_points": 116,
+      "missing_or_invalid_schematic": 0,
+      "missing_or_invalid_geographic_fields": 0,
+      "conflicting_uid_observations": [
+        {
+          "uid": "6a621a34d64eb41cdaeced2f",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "f426d05978e80ecf05fef531",
+          "fields": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "123ea10f7b19e457ebf85338",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "335c57ac15f7134fc3f1cf37",
+          "fields": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "c03c963efda8805e9022e02c",
+          "fields": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "0d0c9cc81003a249c41e5128",
+          "fields": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "b314cfb69cf7cc6a1c1d113f",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "8d8c7678b905a6d476026937",
+          "fields": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "90200f35bc8eb39234b06c28",
+          "fields": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "c980b0fe819df2b360685837",
+          "fields": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "4862b75a65ebb27fcc04ef29",
+          "fields": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "86dcd011a8a6e39141e1922e",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "2b3f64dbeab8d63de315f92e",
+          "fields": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "ec017b5b9b0c105878dbd22e",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "5c3745c748093743353a712e",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "e9c37ba48d112471cb1b9529",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "1ecc2cc7210ef240754ff130",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "56ba3013fc56794e0582c22c",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "8339f106ca4819726949f332",
+          "fields": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "14e472f25b009d930bb93a30",
+          "fields": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "afd599a6ad2e8a57f3193730",
+          "fields": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "ca6a8e4009219f8eaf04572d",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "1b230d458d1788696040a932",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "503f26f868b039602bfc482c",
+          "fields": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "e01dcfe58714679d55bfff32",
+          "fields": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "a7efc3ff1eab69ac1a94c632",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "f911bc3cabceb3b597ca0732",
+          "fields": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "5c2b45c748093743353a7132",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "0a34dde613cc58556d476032",
+          "fields": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "6c652d79e7bc47605af6be2c",
+          "fields": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "b4b733fa5515957842afe637",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "b2349ed5b4becfaea3a93431",
+          "fields": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "4bc82c9b04d8b0f08d1a8936",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "d2dae12015f096fb9eec2b2c",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "cb3b2737741c43beea1e972c",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "ad1560f93b02ce4a6c20b93f",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "6e35f9fee73da856efdfca31",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "ec1e7b5b9b0c105878dbd231",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "340ef2ccb7af2058d02dd631",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "1b6831537d51c145374aae29",
+          "fields": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "1a3e131ec7dc4b206da3cc37",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "767e70c3aab2fb7f41024530",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "0afba406740e4c06203bf231",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "e995e0d7fee6635997f08c37",
+          "fields": [
+            "x"
+          ]
+        }
+      ],
+      "amap_overlap": null,
+      "training_ready": false
+    }
+  },
+  {
+    "city": "liyuereneilu",
+    "city_metadata": {
+      "cn_name": "\u91cc\u7ea6\u70ed\u5185\u5362",
+      "cename": "liyuereneilu",
+      "code": 39816,
+      "cpre": "liyuereneilu"
+    },
+    "source": "baidu",
+    "catalog_version": "2026112701",
+    "status": "downloaded",
+    "url": "https://map.baidu.com/fwmap/upload/subway_data/sw_liyuereneilu.xml?2026112701",
+    "file": "raw/baidu/liyuereneilu.xml",
+    "sha256": "f433ff60e169ae4e3c83bf0f97c70dd00ec300efe83e3102b11e752281866c56",
+    "bytes": 12421,
+    "retrieved_at": "2026-11-29T16:41:42.260850+00:00",
+    "audit": {
+      "route_records": 2,
+      "station_observations": 46,
+      "unique_nonempty_station_uids": 36,
+      "missing_uids": 0,
+      "nonstation_shape_points": 1,
+      "missing_or_invalid_schematic": 0,
+      "missing_or_invalid_geographic_fields": 0,
+      "conflicting_uid_observations": [
+        {
+          "uid": "abbd9ae410b5a7a510882454",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "db659fa121eb29c1c5f02554",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "dd20aeffaf8ffcb944572654",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "ed7e209b7af77d1e8c772754",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "641af5e3fb50b53e20022054",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "b06274443370194b9ce32154",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "32c5bc649f05a5aabea82254",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "fbe5101123e487e1d1ff2354",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "5890acf001afe8b63a221c54",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "e5718ebb6ef8036b33f71d54",
+          "fields": [
+            "y"
+          ]
+        }
+      ],
+      "amap_overlap": null,
+      "training_ready": false
+    }
+  },
+  {
+    "city": "baxiliya",
+    "city_metadata": {
+      "cn_name": "\u5df4\u897f\u5229\u4e9a",
+      "cename": "baxiliya",
+      "code": 53009,
+      "cpre": "baxiliya"
+    },
+    "source": "baidu",
+    "catalog_version": "2026112701",
+    "status": "downloaded",
+    "url": "https://map.baidu.com/fwmap/upload/subway_data/sw_baxiliya.xml?2026112701",
+    "file": "raw/baidu/baxiliya.xml",
+    "sha256": "5ad97232e12bc043baf5f8447cf7071b527e7687e37edfaae13cf900f145e1d4",
+    "bytes": 11440,
+    "retrieved_at": "2026-11-29T16:41:43.576368+00:00",
+    "audit": {
+      "route_records": 2,
+      "station_observations": 37,
+      "unique_nonempty_station_uids": 25,
+      "missing_uids": 0,
+      "nonstation_shape_points": 10,
+      "missing_or_invalid_schematic": 0,
+      "missing_or_invalid_geographic_fields": 0,
+      "conflicting_uid_observations": [
+        {
+          "uid": "19aefb08c5f0d35717a19058",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "ce8d4ae455192ee8dad89158",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "7c61da0da8a6e39141e19258",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "ed8827b265df78a85a109358",
+          "fields": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "1f37eacbfee6635997f08c58",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "d34e71f2e517aeb948fc8d58",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "4b776a0328f771b516948e58",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "5186a7e3f7fb2fddbbdf8f58",
+          "fields": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "9b6678efa993829689b98858",
+          "fields": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "456a268704d8b0f08d1a8958",
+          "fields": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "18028bcc36beb45380288a58",
+          "fields": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "b449b9aa321db961dcee8b58",
+          "fields": [
+            "x",
+            "y"
+          ]
+        }
+      ],
+      "amap_overlap": null,
+      "training_ready": false
+    }
+  },
+  {
+    "city": "shengbaoluo",
+    "city_metadata": {
+      "cn_name": "\u5723\u4fdd\u7f57",
+      "cename": "shengbaoluo",
+      "code": 39817,
+      "cpre": "shengbaoluo"
+    },
+    "source": "baidu",
+    "catalog_version": "2026112701",
+    "status": "downloaded",
+    "url": "https://map.baidu.com/fwmap/upload/subway_data/sw_shengbaoluo.xml?2026112701",
+    "file": "raw/baidu/shengbaoluo.xml",
+    "sha256": "22b96da681cad3f974f5caf076f710f368c85afe573371e57d3c79f093c49d45",
+    "bytes": 48656,
+    "retrieved_at": "2026-11-29T16:41:44.119249+00:00",
+    "audit": {
+      "route_records": 13,
+      "station_observations": 181,
+      "unique_nonempty_station_uids": 148,
+      "missing_uids": 7,
+      "nonstation_shape_points": 20,
+      "missing_or_invalid_schematic": 0,
+      "missing_or_invalid_geographic_fields": 7,
+      "conflicting_uid_observations": [
+        {
+          "uid": "ed8d27b265df78a85a109355",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "1f32eacbfee6635997f08c55",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "cce468a8c12e63bf8405bf55",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "5e832ce468b039602bfc4854",
+          "fields": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "f77fbb2573033c35a31de955",
+          "fields": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "84294e3ae5f1bd4cf703b855",
+          "fields": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "17915c334d3b1e9b9968b455",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "5b97c710d327cb7527d2bb55",
+          "fields": [
+            "y"
+          ]
+        }
+      ],
+      "amap_overlap": null,
+      "training_ready": false
+    }
+  },
+  {
+    "city": "niuyue",
+    "city_metadata": {
+      "cn_name": "\u7ebd\u7ea6",
+      "cename": "niuyue",
+      "code": 60732,
+      "cpre": "niuyue"
+    },
+    "source": "baidu",
+    "catalog_version": "2026112701",
+    "status": "downloaded",
+    "url": "https://map.baidu.com/fwmap/upload/subway_data/sw_niuyue.xml?2026112701",
+    "file": "raw/baidu/niuyue.xml",
+    "sha256": "6f5a0fa1600ed3e5201b64c356814f697e29d34a91f90dc45faa652648a27a60",
+    "bytes": 246904,
+    "retrieved_at": "2026-11-29T16:41:44.609219+00:00",
+    "audit": {
+      "route_records": 32,
+      "station_observations": 794,
+      "unique_nonempty_station_uids": 460,
+      "missing_uids": 4,
+      "nonstation_shape_points": 222,
+      "missing_or_invalid_schematic": 0,
+      "missing_or_invalid_geographic_fields": 0,
+      "conflicting_uid_observations": [
+        {
+          "uid": "c9eaaf59f5cb2cfcc23644de",
+          "fields": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "2705032d741c43beea1e97db",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "42e35a423370194b9ce321db",
+          "fields": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "bae4eb36a31a0b2bfa2213d8",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "01951beba9cfa740cb09f0db",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "f2fc2993baf92f819e09f7db",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "de45d9fa88813cb716c8f6db",
+          "fields": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "d006f44378e80ecf05fef5db",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "dd67fd005551fea63786f4db",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "64acf1615c12d31fc7effbdb",
+          "fields": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "6ec74baa5073da5cea56fadb",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "170040c1eab8d63de315f9db",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "dbf92606e1d36cf6ef74f8db",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "dc3eebff8714679d55bfffdb",
+          "fields": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "91aa5262b905a6d4760269db",
+          "fields": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "8aa330acf3703f4b9f9d68db",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "37c82aa591be753e06026fdb",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "bf9a94ce8bb717f04c776edb",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "8e291d9c35dc0df92eb96ddb",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "b4192b2fbc8eb39234b06cdb",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "4e1d101f8a3d3ac08adb73db",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "c7dbe91bb10d0c73038972db",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "700861dd48093743353a71db",
+          "fields": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "264bcb906514af4a29201ad8",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "a9ff42185e1613f0b3077ddb",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "b64b1cf9e30ad8582ab97cdb",
+          "fields": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "3ed9024dbdeb6544e11103db",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "22ef89dfa35f3ba55c0d02db",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "b3da94e928cd251102ec01db",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "20200adc35fbae831c5800db",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "d5329826abceb3b597ca07db",
+          "fields": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "97946e3439342d808afc06db",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "c20b2d92cf26bf7a14c905db",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "8caa7f0d8c804968863304db",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "24cf6c7cd2a493b92a06ced8",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "29425e12ba85655ecbe33cdb",
+          "fields": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "72871409fc56794e0582c2db",
+          "fields": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "8bcce7e51eab69ac1a94c6db",
+          "fields": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "84aaad1292b68e5dffa778db",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "d89117e05515957842afe6db",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "0dfd5fbe8d112471cb1b95d8",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "347a00fcfeac0b5f1d3894d8",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "a511cde1963d1f271ee999d8",
+          "fields": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "cd3fde682e2bce8caa059dd8",
+          "fields": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "31f032ef9be7ff62c07da2d8",
+          "fields": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "2751b11d91be585133870adb",
+          "fields": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "2fc3d01350e300ad2cfaa7d8",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "63540f1895d0f74fefe4a5d8",
+          "fields": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "4c0302e268b039602bfc48da",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "62e4f40ba8a6e39141e192db",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "aede0ba07d31784b4d6d46da",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "d001f44378e80ecf05fef5d8",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "de42d9fa88813cb716c8f6d8",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "f2fb2993baf92f819e09f7d8",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "01921beba9cfa740cb09f0d8",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "32ea08dd210ef240754ff1d8",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "a71dd51cca4819726949f3d8",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "55b82c03a23ff2527af796db",
+          "fields": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "4e5b3e2ed64eb41cdaecedd8",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "0dfa5fbe8d112471cb1b95db",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "051c261144453215c256acdb",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "b0f8e4c9e1b94802705e80d8",
+          "fields": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "9b2ff7f04e2acca33813fddb",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "89e356e9a993829689b988db",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "470389e5f7fb2fddbbdf8fdb",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "f0a7dc23fe0574244c5547da",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "24245f17f26a751cbca240da",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "a6105378f35285eb851541da",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "a57f524003a5bc5cbc4842da",
+          "fields": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "a547a2b73a128501177643da",
+          "fields": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "56b09b00034f2e3f58bbbcdb",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "6e07a25da87161f27e29bddb",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "505a0963e7bc47605af6bedb",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "fa6446aec12e63bf8405bfdb",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "913b44e33b02ce4a6c20b9db",
+          "fields": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "aae49a1048045569f23cbadb",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "2702032d741c43beea1e97d8",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "051172354d3b1e9b9968b4db",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "9f32ec2998d5a0218a2fb5db",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "062e39c7266fb36677e5b6db",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "d2c0877d35284eacd718b7db",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "6f7a943ac8e2ee51ff0eb0db",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "7d3d69f0681fc6473804b1db",
+          "fields": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "8ff7c90d4009014dfb42b2db",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "2e0ae11b8703c20b0b5cb3db",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "d9c623f7f91d160e6dc02cd8",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "8a0dbdc782e57f532f4733d8",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "cb0aed0c1cd504ab461a32d8",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "653dad0b4c1e9a9b3de231d8",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "d5bd0c3c0c19ca50a3d230d8",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "83f3bdbcad2e8a57f31937d8",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "f5e434137cf66173911fc9d8",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "4a12dde4e73da856efdfcad8",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "a2e5462f2e18d696f9f0cbd8",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "3a2e8f0a50d8c0b9a1acc4d8",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "f20bf1ca46f798e550e5c5d8",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "9ce4bfb9efe223dd0a1cc7d8",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "c7b84ef0a59333554351c0d8",
+          "fields": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "37f10481b51b7a184007c1d8",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "72801409fc56794e0582c2d8",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "63085d44ff003ccb5c17c3d8",
+          "fields": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "4ce6f40713367be6b917e7db",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "ac01b224fda8805e9022e0db",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "eb225cba0610a96b2802e1db",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "5a7a122877c431e11911d5db",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "2edb801c740e4c06203bf2db",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "a71ad51cca4819726949f3db",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "f11a6b5a9f3c50008d55ecdb",
+          "fields": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "4e5c3e2ed64eb41cdaeceddb",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "1c28775c3252e3a58b36eedb",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "6133b8d21003a249c41e51d9",
+          "fields": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "32393e1706ba42fc8af15dd8",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "ee8ed5efdf6f7773a9175ad8",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "45e5208f74fd59214e3a59d8",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "b5a194e4819df2b3606858d8",
+          "fields": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "74a965a035f607d3cbfa5fd8",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "ec16a7a8c4b2b3b83e9a5ed8",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "9aca97ac321db961dcee8bd9",
+          "fields": [
+            "x",
+            "y"
+          ]
+        }
+      ],
+      "amap_overlap": null,
+      "training_ready": false
+    }
+  },
+  {
+    "city": "mosike",
+    "city_metadata": {
+      "cn_name": "\u83ab\u65af\u79d1",
+      "cename": "mosike",
+      "code": 65531,
+      "cpre": "mosike"
+    },
+    "source": "baidu",
+    "catalog_version": "2026112701",
+    "status": "downloaded",
+    "url": "https://map.baidu.com/fwmap/upload/subway_data/sw_mosike.xml?2026112701",
+    "file": "raw/baidu/mosike.xml",
+    "sha256": "3e6f162d48340259b4f9d64905e921144a1129a77cd451c09cd59247a355cdad",
+    "bytes": 59034,
+    "retrieved_at": "2026-11-29T16:41:45.443052+00:00",
+    "audit": {
+      "route_records": 14,
+      "station_observations": 202,
+      "unique_nonempty_station_uids": 181,
+      "missing_uids": 0,
+      "nonstation_shape_points": 51,
+      "missing_or_invalid_schematic": 0,
+      "missing_or_invalid_geographic_fields": 0,
+      "conflicting_uid_observations": [
+        {
+          "uid": "161abcf7e30ad8582ab97c0c",
+          "fields": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "94ffc5ae35f607d3cbfa5f0c",
+          "fields": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "d5474918d327cb7527d2bb0d",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "1fcb34c08bb717f04c776e0c",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "55400f47b209994de7e9650c",
+          "fields": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "951eb3151f03dea0accb660c",
+          "fields": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "63e009ef642893beafb22a0c",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "a5b3808174fd59214e3a590c",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "ddbe3dba08f3e266aaf7290c",
+          "fields": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "d6ba2c0aa3f0eefe00294f0c",
+          "fields": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "0560fecdf7fadd4ea4da390c",
+          "fields": [
+            "x",
+            "y"
+          ]
+        }
+      ],
+      "amap_overlap": null,
+      "training_ready": false
+    }
+  },
+  {
+    "city": "lutedan",
+    "city_metadata": {
+      "cn_name": "\u9e7f\u7279\u4e39",
+      "cename": "lutedan",
+      "code": 52390,
+      "cpre": "lutedan"
+    },
+    "source": "baidu",
+    "catalog_version": "2026112701",
+    "status": "downloaded",
+    "url": "https://map.baidu.com/fwmap/upload/subway_data/sw_lutedan.xml?2026112701",
+    "file": "raw/baidu/lutedan.xml",
+    "sha256": "fb5350408cade2113c037cb69e01e631e1125f38d64100ffca56177bff39a987",
+    "bytes": 32243,
+    "retrieved_at": "2026-11-29T16:41:45.587163+00:00",
+    "audit": {
+      "route_records": 5,
+      "station_observations": 109,
+      "unique_nonempty_station_uids": 62,
+      "missing_uids": 0,
+      "nonstation_shape_points": 16,
+      "missing_or_invalid_schematic": 0,
+      "missing_or_invalid_geographic_fields": 0,
+      "conflicting_uid_observations": [
+        {
+          "uid": "a54f4ab835dc0df92eb96d55",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "92fcc3ea8bb717f04c776e55",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "18ae7d8191be753e06026f55",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "a7c56788f3703f4b9f9d6855",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "bacc0546b905a6d476026955",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "d9024f33209a4f4bb15c6a55",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "9077d6acc90588150d0e6b55",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "08e83f330e5b3447a0046455",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "ee77f86db209994de7e96555",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "2829443f1f03dea0accb6655",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "977be93558ee9582611c6755",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "bd66df3296275777c06c1455",
+          "fields": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "7b9ce5fade1b540ef92d6155",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "31be282dd240c06420026255",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "ff692476462a194bb9bd6355",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "f232b01c9f0580f47bb55c55",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "5958693306ba42fc8af15d55",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "8177f08cc4b2b3b83e9a5e55",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "377264800813c6ee9ef77955",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "a8c4fe2540a0a7beadee7a55",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "3161b69621f094a72de67b55",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "78d2d7c612e914af44e27455",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "1682e4df92e17dabc71b7555",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "249b64d7fbe5fe527fc87655",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "4055270f7f6bf160f5b91655",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "fe766011d139f925c8291555",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "b3f09322290410696e3e1b55",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "d32a9cb46514af4a29201a55",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "5782ff6e6a82e35a96031955",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "59577ac60958ecccda131855",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "b38a73138cf08f16d5851f55",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "dfdd98ce85250abeb65f1e55",
+          "fields": [
+            "x"
+          ]
+        }
+      ],
+      "amap_overlap": null,
+      "training_ready": false
+    }
+  },
+  {
+    "city": "yisitanbuer",
+    "city_metadata": {
+      "cn_name": "\u4f0a\u65af\u5766\u5e03\u5c14",
+      "cename": "yisitanbuer",
+      "code": 48552,
+      "cpre": "yisitanbuer"
+    },
+    "source": "baidu",
+    "catalog_version": "2026112701",
+    "status": "downloaded",
+    "url": "https://map.baidu.com/fwmap/upload/subway_data/sw_yisitanbuer.xml?2026112701",
+    "file": "raw/baidu/yisitanbuer.xml",
+    "sha256": "3f79089636d0f604e065257683ddc6a18ef12ebb069ea3a24834184a434d0733",
+    "bytes": 47965,
+    "retrieved_at": "2026-11-29T16:41:46.155664+00:00",
+    "audit": {
+      "route_records": 15,
+      "station_observations": 178,
+      "unique_nonempty_station_uids": 121,
+      "missing_uids": 38,
+      "nonstation_shape_points": 28,
+      "missing_or_invalid_schematic": 0,
+      "missing_or_invalid_geographic_fields": 0,
+      "conflicting_uid_observations": [
+        {
+          "uid": "8fa11f643370194b9ce32177",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "1c5529cd3ca68ebdda2f28ba",
+          "fields": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "4ffc270f77c431e11811d5ba",
+          "fields": [
+            "x",
+            "y"
+          ]
+        }
+      ],
+      "amap_overlap": null,
+      "training_ready": false
+    }
+  },
+  {
+    "city": "basailuona",
+    "city_metadata": {
+      "cn_name": "\u5df4\u585e\u7f57\u90a3",
+      "cename": "basailuona",
+      "code": 51271,
+      "cpre": "basailuona"
+    },
+    "source": "baidu",
+    "catalog_version": "2026112701",
+    "status": "downloaded",
+    "url": "https://map.baidu.com/fwmap/upload/subway_data/sw_basailuona.xml?2026112701",
+    "file": "raw/baidu/basailuona.xml",
+    "sha256": "cc848d1d6d5be4b8462e452ab58436430b58d05e4f6ef7a67a9c18cea36a503f",
+    "bytes": 90865,
+    "retrieved_at": "2026-11-29T16:41:46.867200+00:00",
+    "audit": {
+      "route_records": 20,
+      "station_observations": 295,
+      "unique_nonempty_station_uids": 193,
+      "missing_uids": 3,
+      "nonstation_shape_points": 129,
+      "missing_or_invalid_schematic": 0,
+      "missing_or_invalid_geographic_fields": 0,
+      "conflicting_uid_observations": [
+        {
+          "uid": "d6a54bbb7af77d1e8c77276f",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "c14e76820813c6ee9ef7796f",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "9158718a0c0014f8b7147f6f",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "c04a7213d139f925c829156f",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "739f13ce5b009d930bb93a6f",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "2acb072474e4f36840d63e6f",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "094f98c2e73da856efdfca6f",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "f659ea13df4728442ad7ab6c",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "e624176603a5bc5cbc48426f",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "cae881ebfee6635997f08c6c",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "04911ad2e517aeb948fc8d6c",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "ecbef48121eb29c1c5f0256f",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "d873f224cc428d06b626556f",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "eb0cef7c09219f8eaf04576f",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "faaa9112ffd171b4e407386f",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "9ae0491a0c19ca50a3d2306f",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "2860e82d4c1e9a9b3de2316f",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "6da0f7f8de1b540ef92d616f",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "e8fbc5dfaf8ffcb94457266f",
+          "fields": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "36779b5f772eccf023f0176f",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "7e69350d7f6bf160f5b9166f",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "88b971357cf66173911fc96f",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "4ceaf1c39501fab8583ac86f",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "8fb91f643370194b9ce3216f",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "294dbcda13cc58556d47606f",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "3615563d1f03dea0accb666f",
+          "fields": [
+            "x"
+          ]
+        }
+      ],
+      "amap_overlap": null,
+      "training_ready": false
+    }
+  },
+  {
+    "city": "madeli",
+    "city_metadata": {
+      "cn_name": "\u9a6c\u5fb7\u91cc",
+      "cename": "madeli",
+      "code": 51314,
+      "cpre": "madeli"
+    },
+    "source": "baidu",
+    "catalog_version": "2026112701",
+    "status": "downloaded",
+    "url": "https://map.baidu.com/fwmap/upload/subway_data/sw_madeli.xml?2026112701",
+    "file": "raw/baidu/madeli.xml",
+    "sha256": "50074b4793aca5eb91c16f6b9ee86009b700d1c6975fb902a2e2ef046deef0f2",
+    "bytes": 100750,
+    "retrieved_at": "2026-11-29T16:41:46.816210+00:00",
+    "audit": {
+      "route_records": 17,
+      "station_observations": 360,
+      "unique_nonempty_station_uids": 293,
+      "missing_uids": 1,
+      "nonstation_shape_points": 90,
+      "missing_or_invalid_schematic": 0,
+      "missing_or_invalid_geographic_fields": 1,
+      "conflicting_uid_observations": [
+        {
+          "uid": "6c5990d07526799f48fd3f70",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "faad9112ffd171b4e4073870",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "73476e09bc8eb39234b06c73",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "e8baf6dd92e17dabc71b7573",
+          "fields": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "3340ba2295be8a4e2db17e73",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "81b261118cf08f16d5851f73",
+          "fields": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "7e6d350d7f6bf160f5b91673",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "bdf89905fe0574244c554773",
+          "fields": [
+            "y"
+          ]
+        },
+        {
+          "uid": "81c88120290410696e3e1b73",
+          "fields": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "d2aee59b6ef8036b33f71d73",
+          "fields": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "6d4fc7d001afe8b63a221c73",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "5fb73b5bf13d905e73455b73",
+          "fields": [
+            "x"
+          ]
+        },
+        {
+          "uid": "ed81511efe531d422811d1b7",
+          "fields": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "uid": "9921931a4abe1ab9f5231073",
+          "fields": [
+            "x"
+          ]
+        }
+      ],
+      "amap_overlap": null,
+      "training_ready": false
+    }
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "test_cities": [
+    "beijing",
+    "boston",
+    "wuxi",
+    "macau",
+    "xian"
+  ],
+  "excluded_aliases": [
+    "aomen",
+    "beijing",
+    "boston",
+    "macao",
+    "macau",
+    "peking",
+    "wuxi",
+    "xi'an",
+    "xian",
+    "北京",
+    "无锡",
+    "波士顿",
+    "澳門",
+    "澳门",
+    "無錫",
+    "西安"
+  ],
+  "policy": "Never download test networks into training collection. Exclude whole cities, subgraphs, historical versions and augmentations; no test data for validation or normalization fitting.",
+  "model_work": "paused_until_data_inventory_review"
+}

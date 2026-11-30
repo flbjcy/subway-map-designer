@@ -1,0 +1,2420 @@
+[
+  {
+    "city": "amsterdam",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/amsterdam.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/amsterdam.json",
+        "sha256": "2fc9e51fcadb0f811f0add8891aefbde6fdff38d1e74359ca6d2d748a2d07e3a",
+        "bytes": 306177
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/amsterdam.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/amsterdam.json",
+        "sha256": "7089aa363ba8b0ad7013569fdf8e049c36de9ca93b5b6602f41abc93fa5d10b7",
+        "bytes": 1700
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:11.118476+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "beijing",
+    "status": "excluded_reserved"
+  },
+  {
+    "city": "berlin",
+    "status": "excluded_reserved"
+  },
+  {
+    "city": "boston",
+    "status": "excluded_reserved"
+  },
+  {
+    "city": "brisbane",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/brisbane.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/brisbane.json",
+        "sha256": "5ed35d8785f899ea0772b01aa99972362b23d42d17d0503599ff90645bebe1eb",
+        "bytes": 451185
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/brisbane.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/brisbane.json",
+        "sha256": "c5ed148b950fae3fd37357f07aba57f53d9b2d43e586f06b2ab8f845fb91d0e1",
+        "bytes": 1307
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:11.118760+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "brussels",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/brussels.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/brussels.json",
+        "sha256": "6bd099625689eb096f34932e6439393f23b98ff5eacbeed3e3d1a9034aa110a0",
+        "bytes": 186347
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/brussels.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/brussels.json",
+        "sha256": "02dac807f4e0207ce6b095e0affcebffd13df151e2d0d8925c85c178b445e727",
+        "bytes": 622
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:11.118789+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "budapest",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/budapest.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/budapest.json",
+        "sha256": "886f75b970c329dba057a3b1eb3af6a9bddf64efbf49acac15ede6a46d09f5f1",
+        "bytes": 247880
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/budapest.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/budapest.json",
+        "sha256": "e25fa04e1b41de2ad42ba513da3146452a9f391c6c0d142a12217f8d8325b4fa",
+        "bytes": 15678
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:11.118818+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "busan",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/busan.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/busan.json",
+        "sha256": "9b3ed2add6a616eacabba9d3f0d3620fed2fcb8b75b5b0b780f3bc1986c90962",
+        "bytes": 368173
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/busan.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/busan.json",
+        "sha256": "7a0026d4924184051d735cc557b0739ab141c5a9a9360eea3233cfcda15749d6",
+        "bytes": 428
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:11.411650+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "catania",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/catania.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/catania.json",
+        "sha256": "d1068b3ebbcc54c127165186b45e005b9b879c2c2b1a2aa6eadf877315d8bbaa",
+        "bytes": 25349
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/catania.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/catania.json",
+        "sha256": "456f40eb9afa453a67a559d52f030de05d9cd6cfbe5f71a9b83dd6ccb8ad6f11",
+        "bytes": 557
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:11.546285+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "changchun",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/changchun.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/changchun.json",
+        "sha256": "b8329dad2428e9fbdb1f834d0ca71c67a50e3d767974807b203a8eb03803fc0d",
+        "bytes": 320265
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/changchun.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/changchun.json",
+        "sha256": "4e880a11860368203c1615232fb39378b122498cd640d7634591ae65d275402d",
+        "bytes": 2830
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:11.554091+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "changsha",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/changsha.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/changsha.json",
+        "sha256": "23d3f60d3ee246646c261218421873e682b1349b839cce8c81285b81cc60cae5",
+        "bytes": 477567
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/changsha.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/changsha.json",
+        "sha256": "3f35c9e9a11205fd8649fcadb1f4e05041e306b111a22bfad9f963c7bbae7a3c",
+        "bytes": 2817
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:11.725323+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "changzhou",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/changzhou.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/changzhou.json",
+        "sha256": "37ae6ac49f7db0fc033affb7a545e895e63c2a5d8b92240252e03568054d5ace",
+        "bytes": 79767
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/changzhou.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/changzhou.json",
+        "sha256": "bcb5e5ecc363865aef9b6a509e37704e2e9830e477e6c11c4d50ef7678c343f1",
+        "bytes": 2500
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:11.831851+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "chengdu",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/chengdu.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/chengdu.json",
+        "sha256": "98328a7c338d96bdf365ef52d740a08da495b9ac9a97a1924870ef718a967a7e",
+        "bytes": 1010239
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/chengdu.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/chengdu.json",
+        "sha256": "3d256e6fbe9992999e655bfa72e3cf9c40fc45c7fc6e00662f68c5db7f096392",
+        "bytes": 3980
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:11.850190+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "chongqing",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/chongqing.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/chongqing.json",
+        "sha256": "c315a7e89edb1f30d65718972d5b8d85e641a2f9f6595db6a12803c663dcd7f2",
+        "bytes": 800833
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/chongqing.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/chongqing.json",
+        "sha256": "136bdae7e9dcc891d9c619d03e187ac6eaab8f7182d18fa29073b1b868f05c99",
+        "bytes": 7077
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:11.929974+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "chuzhou",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/chuzhou.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/chuzhou.json",
+        "sha256": "55f168e5082f0d69d1b1afec8606131e20729e9adb4d5130c63f966ef823327a",
+        "bytes": 22532
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/chuzhou.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/chuzhou.json",
+        "sha256": "552dbf86fe68266adff8a06e1caa0c3e01b66538818360b5f84564a22d7cf33a",
+        "bytes": 1131
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:12.071779+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "copenhagen",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/copenhagen.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/copenhagen.json",
+        "sha256": "614be296420ac6510e4a350183ec69db78bd4c2e6c0df3fc797d36a0f96ddfb9",
+        "bytes": 104487
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/copenhagen.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/copenhagen.json",
+        "sha256": "be226aab063398834444d65e4a1774bc202983bbc946dcf61782756c943d19e0",
+        "bytes": 1459
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:12.105351+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "daegu",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/daegu.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/daegu.json",
+        "sha256": "157e7116d658038f9d367d778aab81ba16386d5e3c0637b1715b37fb92ceb6b6",
+        "bytes": 220373
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/daegu.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/daegu.json",
+        "sha256": "770b87668157e3c9f5d7ec685c9ec9a1212b36a652998f3831d0319397baebb2",
+        "bytes": 975
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:12.253556+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "dalian",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/dalian.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/dalian.json",
+        "sha256": "97f136445326a1bff6e11c75ad6387a777c366a7f26999801eb433f0183b3096",
+        "bytes": 331451
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/dalian.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/dalian.json",
+        "sha256": "71af0725632f2fd03505edd71571fa0bd8c4876e57e39403ae68efda319652f9",
+        "bytes": 5008
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:12.386300+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "doha",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/doha.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/doha.json",
+        "sha256": "d61b91a68cb5ec58caa54038cf924e8c25d9ab206253e403ad98ef7ef58d6e91",
+        "bytes": 69949
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/doha.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/doha.json",
+        "sha256": "1c652ee3f31b076c8d3679a0855a1e379dd466058dda197a79848511a65e3c16",
+        "bytes": 1124
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:12.390259+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "dongguan",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/dongguan.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/dongguan.json",
+        "sha256": "9b295a2fc8d84ff69e1d2598080f24479017d9da0a6b229f8b4698ebddb9ad06",
+        "bytes": 165852
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/dongguan.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/dongguan.json",
+        "sha256": "a323781f28cceca2bda98713aa4d3e6987f8dec39662c7241c5a056155746709",
+        "bytes": 1004
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:12.413626+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "dubai",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/dubai.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/dubai.json",
+        "sha256": "db0f9e566a702ab6edd9c64f47a62f16633ffbd61ad5a9c5d039611749c709e3",
+        "bytes": 127948
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/dubai.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/dubai.json",
+        "sha256": "ad6e4088a51c06e05cf97db7e404f201683e3490c2cc12e31da4f6d6a5f1c872",
+        "bytes": 712
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:12.562603+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "foshan",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/foshan.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/foshan.json",
+        "sha256": "8d51dd464610ebd6da0180e7d6137563e02ccd8ac8508abb483b5829c5232fd7",
+        "bytes": 391912
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/foshan.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/foshan.json",
+        "sha256": "ae59db94ef4309dc6847180e7d13c3dd5e9bcd5408bde9cf9ad325b4873818c0",
+        "bytes": 6315
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:12.677374+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "fukuoka",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/fukuoka.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/fukuoka.json",
+        "sha256": "543db3fe94831016eb87ac647dc3ed05aca38629fba81c9f968d40e80c36485b",
+        "bytes": 73255
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/fukuoka.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/fukuoka.json",
+        "sha256": "bfe847b9cadad893af0ca6fa03acd17243bfc4a92cf9b63ded6b17de295b8f29",
+        "bytes": 412
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:12.774367+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "fuzhou",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/fuzhou.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/fuzhou.json",
+        "sha256": "5a7bbd6676b377eb5acdc8b9c663da96e5b8d9a2e8ea5b98f484b26c0646d804",
+        "bytes": 605973
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/fuzhou.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/fuzhou.json",
+        "sha256": "5a0fa7a7489ed03a79d6cf55a57fe2fc196b9264aeaf854cff80077c985c271d",
+        "bytes": 1916
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:12.775017+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "glasgow",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/glasgow.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/glasgow.json",
+        "sha256": "19cb31d44805bc00decc29b4c854b44af5b2a08485c9205ea1efc8ed6c2bd07d",
+        "bytes": 53502
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/glasgow.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/glasgow.json",
+        "sha256": "1fb6ebb7d03a28a121fd3b8f0e8f064c1a7fd7c6132d0d63ccabc4b83522c3de",
+        "bytes": 1079
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:12.937916+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "guangdongintercity",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/guangdongintercity.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/guangdongintercity.json",
+        "sha256": "7d8829a96afe9fbe13e3d8d8aded977e59504023659c64779dc2736acced881a",
+        "bytes": 589967
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/guangdongintercity.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/guangdongintercity.json",
+        "sha256": "8b95141ad71d77de6555cbfdf57fdebec3640365af56a2bf0acf134fdef797a7",
+        "bytes": 2351
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:13.069851+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "guangzhou",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/guangzhou.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/guangzhou.json",
+        "sha256": "fade0e4f2719a17f14f2745f996dc0b70dc7ba3ed5daceaaf7f3b76f96bee2d4",
+        "bytes": 1618774
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/guangzhou.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/guangzhou.json",
+        "sha256": "f1518fd6c9fb8230e3177b738106fcb3ff7073a583a6717b00cbd25f756e22ae",
+        "bytes": 5968
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:13.125235+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "guiyang",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/guiyang.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/guiyang.json",
+        "sha256": "c9fb2bf62b2f3ddaa6da70660f77e4b857decf7fd620c3a70e69a8f683452e5b",
+        "bytes": 175287
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/guiyang.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/guiyang.json",
+        "sha256": "b5edbb976a54262430b38dbc76e42364731aff668aec9fb6351ba0051e13dab8",
+        "bytes": 615
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:13.133680+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "hangzhou",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/hangzhou.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/hangzhou.json",
+        "sha256": "442c0665ee9924066b2fbd9902f912927918518b6077f1933eb4b4ae19ad32f6",
+        "bytes": 822240
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/hangzhou.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/hangzhou.json",
+        "sha256": "58c8cf1608a33136a2c9a81e6b8aff8db8a600dcefe036248919b457610da45a",
+        "bytes": 3193
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:13.297934+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "hanoi",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/hanoi.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/hanoi.json",
+        "sha256": "35cf33be8a5a5b758664e546614d366c42887526a9d9e6648feb6fe5b8f70693",
+        "bytes": 283648
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/hanoi.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/hanoi.json",
+        "sha256": "69e4b3f7718ba259ad745fbe52df2aa2f32e46897c7ebb75e676a2ec8c4c9e30",
+        "bytes": 3128
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:13.471813+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "harbin",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/harbin.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/harbin.json",
+        "sha256": "566e000040d0cb6df4a67f0db49b7bc7cfa0f8c29378370e3c3e1913329bb15d",
+        "bytes": 96440
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/harbin.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/harbin.json",
+        "sha256": "d5b486f5cb97420acc44b6fa0059acdfb6c5957ab7195dde8d5893b4fdccecf7",
+        "bytes": 956
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:13.518214+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "hefei",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/hefei.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/hefei.json",
+        "sha256": "a5355e18d6d3d1ff625629929199013b485646638f25d0d9fa214a07efdf23c7",
+        "bytes": 421417
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/hefei.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/hefei.json",
+        "sha256": "a22e623e221ec2ce8ca7eb0d686cf30cdf1d13c5209004e55eb7b7f56872382b",
+        "bytes": 4465
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:13.547842+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "hiroshimaelectricrailway",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/hiroshimaelectricrailway.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/hiroshimaelectricrailway.json",
+        "sha256": "bfeb0a12f68fb7d8c73312dcff6ff6823af0b6970a97fd65114ce4272298277b",
+        "bytes": 299619
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/hiroshimaelectricrailway.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/hiroshimaelectricrailway.json",
+        "sha256": "2c75c4bac60ef382fa34acdcce527f928f790be261594c4b9bb01dc6e20a590e",
+        "bytes": 3598
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:13.699117+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "hochiminhcity",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/hochiminhcity.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/hochiminhcity.json",
+        "sha256": "5ce9e075c1c6cd890c53b3f221d2d6dd455b3e907b79411651b4db4afcf7ed14",
+        "bytes": 131370
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/hochiminhcity.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/hochiminhcity.json",
+        "sha256": "4c2343118610c0c128fe492ac9423472c5805564589257d6d42fcea24bf275b7",
+        "bytes": 3165
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:13.822245+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "hohhot",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/hohhot.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/hohhot.json",
+        "sha256": "4a22d0926dc4a5e3700b09c708d328424e251c50612a3844c32486925dc3eb7d",
+        "bytes": 78774
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/hohhot.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/hohhot.json",
+        "sha256": "83b552dc70cc691754742fe776dd40f8081562a85bfa32b24498fbe6f60cb4b2",
+        "bytes": 2068
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:13.823001+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "hokkaido",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/hokkaido.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/hokkaido.json",
+        "sha256": "aedde7e4b4789dca9f266441809abb295915339939c3c2ab8d89619a5a840b0f",
+        "bytes": 1482415
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/hokkaido.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/hokkaido.json",
+        "sha256": "e17ae84fdb0ee892ffd381d46e2940ce909892f01b29f367a671b47ce8c09248",
+        "bytes": 1009
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:14.006069+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "hongkong",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/hongkong.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/hongkong.json",
+        "sha256": "299560f3fc9d5188c8bf6d75f4232827cd293a29f0311b3d0081076b37b55c1d",
+        "bytes": 511099
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/hongkong.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/hongkong.json",
+        "sha256": "f9840432c9b02a53f3c898c17d502bfe66b5e8e4cf11868b902b04fdb17bbbda",
+        "bytes": 4622
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:14.095883+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "hongkonglightrail",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/hongkonglightrail.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/hongkonglightrail.json",
+        "sha256": "0800f5f7e03db062e02d3bd053bb7bacd0ed5ecc6a987b947211d5e8ce2bf3ec",
+        "bytes": 761844
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/hongkonglightrail.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/hongkonglightrail.json",
+        "sha256": "d1341e54ccb06e82b29290b1589cacdc61caa05c98d6cf085549df6c1068f2d6",
+        "bytes": 2805
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:14.127367+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "hongkongtramways",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/hongkongtramways.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/hongkongtramways.json",
+        "sha256": "8d66ab8487f4dadcf0eda7d4d764886a75ae944667bdafbc54627f3a71076237",
+        "bytes": 342269
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/hongkongtramways.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/hongkongtramways.json",
+        "sha256": "280e52f6c81dd72ccb99d7ea0a390e7233af41924d952dd5057ea476c212a376",
+        "bytes": 1264
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:14.130144+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "huaian",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/huaian.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/huaian.json",
+        "sha256": "67838e6557977e2ca9f2ab4f6aa3b30a236f5c30fdcbc0138638c55bc6fa9c4e",
+        "bytes": 45222
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/huaian.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/huaian.json",
+        "sha256": "3fd894ccca93dd3fc516db8597e10418c6aba74b31b49ff7048b386fa197177e",
+        "bytes": 1209
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:14.539880+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "istanbul",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/istanbul.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/istanbul.json",
+        "sha256": "d9c10fd17b5034a677e1ccc0a17c76957464eefeb068b5484a137f838e0976d4",
+        "bytes": 796573
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/istanbul.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/istanbul.json",
+        "sha256": "c0a087d81352cf3c816414d3b3fc11a353392ec5540c025355fa142bfd40eea5",
+        "bytes": 436
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:14.563302+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "jacksonville",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/jacksonville.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/jacksonville.json",
+        "sha256": "b0b4e784ce7f3694b790eaee8cdd056e46625a7197fdbd80ce03c02436a2099b",
+        "bytes": 14988
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/jacksonville.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/jacksonville.json",
+        "sha256": "b2c78c04670d984758878fc0c2b7950dfe3bd6c00fcb80f05f376f135d52fc2d",
+        "bytes": 729
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:14.563518+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "jinan",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/jinan.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/jinan.json",
+        "sha256": "f2f4485cf35b1300932e426ac85749d047204f66303be644d83b4d1a38b30cb2",
+        "bytes": 759629
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/jinan.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/jinan.json",
+        "sha256": "7f5dc29232dd3141de92a5a30a767fe4baac58f7a19a99596bd0f7a09a4ad1c8",
+        "bytes": 6639
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:14.688080+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "jinhuayiwuanddongyang",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/jinhuayiwuanddongyang.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/jinhuayiwuanddongyang.json",
+        "sha256": "c8deae8b6e447f07fca88424b303bba51034ea60a5345f7d5177651f3ee58c82",
+        "bytes": 71535
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/jinhuayiwuanddongyang.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/jinhuayiwuanddongyang.json",
+        "sha256": "e8c1d614c6739bc2d4fc5feb7a7fc2705f66e5381bd428a2f3957a12b5e8a370",
+        "bytes": 2216
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:14.872318+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "jreasttokyosuburbs",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/jreasttokyosuburbs.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/jreasttokyosuburbs.json",
+        "sha256": "55073e93d7d186dc52b615236befb120198287e4a663fcaccb12f08af7584ea2",
+        "bytes": 937671
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/jreasttokyosuburbs.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/jreasttokyosuburbs.json",
+        "sha256": "2f26df352d25265dec3f1154e73a0a10d59ecac630fa172ff600c9d3235f0fe5",
+        "bytes": 1460
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:14.872600+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "kaohsiung",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/kaohsiung.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/kaohsiung.json",
+        "sha256": "b2f237270d389e4cdc21c3fc9dca976aa661ba18993375e7d04385f4af0cbfa7",
+        "bytes": 173737
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/kaohsiung.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/kaohsiung.json",
+        "sha256": "217617b5b8bad35302a9acf1935c4ace9c8101afe9bd7aa051ec03b30b78a5e1",
+        "bytes": 1308
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:15.056251+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "kazan",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/kazan.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/kazan.json",
+        "sha256": "ae3272df7561c1a51e5a324060380bf73162fb717a311ff99aee707c4c584f5e",
+        "bytes": 17967
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/kazan.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/kazan.json",
+        "sha256": "d856b2dfc34d3e26dbc5e9e203b0feb1d8510d91e31c896a322c7bd63b04486a",
+        "bytes": 2446
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:15.109046+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "kitakyushu",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/kitakyushu.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/kitakyushu.json",
+        "sha256": "a572d67cb29564f65919c424ce6ad8a0b3c63d2fb2fb94f0b1e4326bee431278",
+        "bytes": 23430
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/kitakyushu.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/kitakyushu.json",
+        "sha256": "047f3b47dea7944cf31678500b8989bd4b6d28f3da7b6823039a76fead992912",
+        "bytes": 1651
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:15.168832+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "kobe",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/kobe.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/kobe.json",
+        "sha256": "1450ca0619386864f5dba85766b7fca31003be1e0433b7424b0ba022101cfa5d",
+        "bytes": 55342
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/kobe.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/kobe.json",
+        "sha256": "1aff58927faede43429e91c2532ce8b7d6914f87eb825f0fd34fd93615171fe2",
+        "bytes": 396
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:15.246486+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "kualalumpur",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/kualalumpur.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/kualalumpur.json",
+        "sha256": "2a22635cb80bd7a77e170ca324bba58768f1845b05ea5c5b3d2f99cba07aee5f",
+        "bytes": 497341
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/kualalumpur.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/kualalumpur.json",
+        "sha256": "cb99ffe0d93633407287eda30cdcb7a18891f03eecf5a8ffc2c001f6ecd1b990",
+        "bytes": 2276
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:15.396926+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "kunming",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/kunming.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/kunming.json",
+        "sha256": "66412dd71a59921f910846bfb33b48810ffe1054a77d5f37b08f88f336929f67",
+        "bytes": 206852
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/kunming.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/kunming.json",
+        "sha256": "174e63e7057fdb38a6a30acb1d57a76f62065fe85eca9683d729c03b81973342",
+        "bytes": 3283
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:15.478480+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "kyoto",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/kyoto.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/kyoto.json",
+        "sha256": "bdb42779a307c56a5b679536ae27bdc48bf7c9a4b0b8af99ff0fa1f035db1563",
+        "bytes": 98574
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/kyoto.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/kyoto.json",
+        "sha256": "e780ab0d1cf8d38b64a30b55868fbfb7490af1e5f7fa67c0d2ceb635b7e50dc4",
+        "bytes": 674
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:15.491662+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "lanzhou",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/lanzhou.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/lanzhou.json",
+        "sha256": "f2abbd29adfa4f25d8a6ba614c19f3e0abf07b5c667a207fe3f8a538d49079b9",
+        "bytes": 59934
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/lanzhou.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/lanzhou.json",
+        "sha256": "f3631cd01e5d2d5cc05394832bde02a61cda257a82909096a6fa599db1c5fdc2",
+        "bytes": 907
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:15.547750+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "lasvegas",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/lasvegas.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/lasvegas.json",
+        "sha256": "0ed7c619aa1955f6b94fa9b5b9e439fe7714e26fc587c44fdf1cc37f10b0ef4a",
+        "bytes": 12145
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/lasvegas.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/lasvegas.json",
+        "sha256": "b2e7a7f1735f25931fec159a96d36616932183fa01c2e0e294ae48ee66f4297e",
+        "bytes": 2005
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:15.744749+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "lisbon",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/lisbon.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/lisbon.json",
+        "sha256": "fd243f1b008021a03b21feb525e54ad156e50782798899ce644f4e5091828e55",
+        "bytes": 186604
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/lisbon.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/lisbon.json",
+        "sha256": "5ec3129af6ee15fe7010ff9b5964138e0d106d3518c59a2cddad67b29f9dd157",
+        "bytes": 1191
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:15.797646+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "london",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/london.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/london.json",
+        "sha256": "590caab7af052aa344d1e6fe8f881bbb544c71960d2e61a2d60bfe85f269c512",
+        "bytes": 1474006
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/london.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/london.json",
+        "sha256": "ae12a8a92e5711e50ca98589fcb51a6e02b480c9d49370c70f93a3a9d8c233e0",
+        "bytes": 785
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:15.813034+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "londonnighttube",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/londonnighttube.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/londonnighttube.json",
+        "sha256": "81fbe8924ef4aa1a035def2ff917e1c806028640eb090a70a18b779254c64f23",
+        "bytes": 273393
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/londonnighttube.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/londonnighttube.json",
+        "sha256": "918dbd42d8e20f908beae9feff43ce58f992d4ddbda118098c3199d1beadf5ae",
+        "bytes": 1143
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:15.813171+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "londonoverground",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/londonoverground.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/londonoverground.json",
+        "sha256": "29ea26658f457d14382c259f3dbebea2844ed334ed3a77cab609adbd848e3519",
+        "bytes": 185145
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/londonoverground.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/londonoverground.json",
+        "sha256": "56d8ab076ef2bc29ee49b18ee2ed3a6dc3234f4d19db20cb1fd8ae55146cdd52",
+        "bytes": 1454
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:16.046540+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "losangeles",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/losangeles.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/losangeles.json",
+        "sha256": "f415c03eea48ab59f42d009e691ef0c20dee62ca112bf1760014c693ff5f1187",
+        "bytes": 1194527
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/losangeles.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/losangeles.json",
+        "sha256": "0521b7c6937637b074d941b7c724448b499217b56806062d0fda030fd87acf8e",
+        "bytes": 2119
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:16.234552+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "luoyang",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/luoyang.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/luoyang.json",
+        "sha256": "57ed43ca10436d8c8ed9555dabb7160b06af6e017c275d2c02f029d0e44214e8",
+        "bytes": 60974
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/luoyang.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/luoyang.json",
+        "sha256": "160baddc8f134252b779cdab4eb098a036930a68181bdac0ac28e4e75169f0c1",
+        "bytes": 1462
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:16.245701+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "luxembourg",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/luxembourg.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/luxembourg.json",
+        "sha256": "b625b1e9f6af4a137118fc55512d03dc82632ae93e4c6c3dc84ac281b2f45271",
+        "bytes": 32078
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/luxembourg.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/luxembourg.json",
+        "sha256": "09c14c1d6fd6e61e40f02d0bab4a76ccd5a4744a7c4ff8976ca77f4d151b0f4f",
+        "bytes": 546
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:16.348037+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "lyon",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/lyon.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/lyon.json",
+        "sha256": "d968dffa627c84c8e496ef743ec938cd5b58c324227a2894d767e6f89c603541",
+        "bytes": 447131
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/lyon.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/lyon.json",
+        "sha256": "aecb7060fa014e61c6ed5968038eea8fb5f5de97e0bb1ff90deea85b22749735",
+        "bytes": 1402
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:16.349919+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "macao",
+    "status": "excluded_reserved"
+  },
+  {
+    "city": "madrid",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/madrid.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/madrid.json",
+        "sha256": "0c3581503ef2c549df41e59f35f09d05760068af122b82392068f59cc36a52f1",
+        "bytes": 762594
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/madrid.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/madrid.json",
+        "sha256": "ed2d06a89a54a6febf4527e008e11931ba54e6de1e470926bc5fc0999bba9b26",
+        "bytes": 2459
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:16.611848+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "melbourne",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/melbourne.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/melbourne.json",
+        "sha256": "0b9d069e139c4ac281446e6efbd8f9e94e8fdab19c431f1b77b3b64a797cdc30",
+        "bytes": 411156
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/melbourne.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/melbourne.json",
+        "sha256": "4bcb8967d692dc3aa6cb1738a355809336e81612f20375f958088eb157a93d7d",
+        "bytes": 1174
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:16.683463+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "mexicocity",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/mexicocity.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/mexicocity.json",
+        "sha256": "ab54a772a466c6fad82791ca04318775fdc20d4a872e8554a660d20ac924bbe1",
+        "bytes": 586270
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/mexicocity.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/mexicocity.json",
+        "sha256": "86f1374772e9de2ceeffeaef7032aa07d1a9109523391c07b43dbab642f69583",
+        "bytes": 2862
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:16.732248+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "milan",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/milan.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/milan.json",
+        "sha256": "c6ed1701a93591d0a3bc12315fe7ec216c33ad6169e97704923eb8be6606c12d",
+        "bytes": 358830
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/milan.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/milan.json",
+        "sha256": "a1eb2b6c18a40c340b3a18baeec27029d14e2d12021db16a817ef7fc9ad2aac0",
+        "bytes": 686
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:16.792967+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "mlaga",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/mlaga.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/mlaga.json",
+        "sha256": "4c15574e50cada2442d06508f953cc097fe737b6d470c54a6885f07e3389bd5e",
+        "bytes": 55131
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/mlaga.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/mlaga.json",
+        "sha256": "d2377185fe3f370f6ea6bf9f9b1bf9d3edec24c9c0dca580d02253a3703186ad",
+        "bytes": 1002
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:17.037343+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "montreal",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/montreal.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/montreal.json",
+        "sha256": "a916f8d535c184ec0d3ab138a29aca6a5a55371b0848a66dc381260231baeadb",
+        "bytes": 1265245
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/montreal.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/montreal.json",
+        "sha256": "0af9d3b23460d35ccaf137241f860e1f357c91045bffa220f8564aedd5d1867f",
+        "bytes": 5116
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:17.084067+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "nagoya",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/nagoya.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/nagoya.json",
+        "sha256": "e7e4944760769c4e2278bc50ce6e23e2690d9d346b54d75a930d2300f821d40d",
+        "bytes": 288424
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/nagoya.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/nagoya.json",
+        "sha256": "245b17ed2466104c2f4d77566f3cd44d0aae83c6f32cde4adc7a6869d31d26f7",
+        "bytes": 2109
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:17.164829+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "naha",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/naha.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/naha.json",
+        "sha256": "8c38ffc48cb406abed85734f7710fd5221f383167677378466b7c1b04a11a009",
+        "bytes": 44707
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/naha.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/naha.json",
+        "sha256": "010c076f4af11906e0181c751bc0999d4fa0af7c9d36a7abee56ebb5443893c2",
+        "bytes": 1925
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:17.185602+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "nanchang",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/nanchang.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/nanchang.json",
+        "sha256": "f274f01add54193d980a39d525de14176ffc65ff91b79dae5129e578ab1872ae",
+        "bytes": 242151
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/nanchang.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/nanchang.json",
+        "sha256": "fd6422a6d72af95ee3ec11692187903bf052a5c298cbd9d1e4ac6f0b32d7a7be",
+        "bytes": 1178
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:17.316055+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "nanjing",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/nanjing.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/nanjing.json",
+        "sha256": "10070f7d490fff07f6a466070fe6fc5fc9d6e6e3edd13c0436b164a86b6ee052",
+        "bytes": 1198764
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/nanjing.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/nanjing.json",
+        "sha256": "ec80076f0a0055572123dbb39a13479831b95f77ee1ab4ce895be528da532274",
+        "bytes": 4524
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:17.492486+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "nanning",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/nanning.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/nanning.json",
+        "sha256": "28f7825f6e8814d39694b8f851c0a6597a396e43a2683e47aca736d7ced8a89b",
+        "bytes": 93500
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/nanning.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/nanning.json",
+        "sha256": "8ccbdb202895c99f41e1b3ca7461576590f78277f6c8aabb1757982d2f08459f",
+        "bytes": 3914
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:17.572456+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "nantong",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/nantong.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/nantong.json",
+        "sha256": "ebe241a636c816cea81d98f157a185a1989992948e6a4111a54d91e101994a1f",
+        "bytes": 98486
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/nantong.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/nantong.json",
+        "sha256": "ea34bbe97ea2a70c0a0a230a7f179cc1243935841f518d7f5daa2cab36683701",
+        "bytes": 2169
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:17.594049+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "newyorkcity",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/newyorkcity.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/newyorkcity.json",
+        "sha256": "d839ce62bde1169dd9380e71e440d3806d8af0f51fc813a33f133c0d46e9ba46",
+        "bytes": 1748344
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/newyorkcity.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/newyorkcity.json",
+        "sha256": "66ee220ab2bd13743959b457d278c53f9373cfd9419cff55ca7f7995e440b449",
+        "bytes": 1064
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:17.692321+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "ningbo",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/ningbo.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/ningbo.json",
+        "sha256": "6b2e403e9a58dd600ef62c6bb747da542298b2d8efea2a9f87e3bf027f51c71c",
+        "bytes": 719941
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/ningbo.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/ningbo.json",
+        "sha256": "f4f35b275aef27db6491865ec91bbe136ba1b3eda6e8a99ac774408a6cd19279",
+        "bytes": 1810
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:17.869273+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "northrhinewestphalia",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/northrhinewestphalia.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/northrhinewestphalia.json",
+        "sha256": "89e6df0cbd84c3094e21eb56e733e4109c94e1a91b33933e84335bf69e4d5bfe",
+        "bytes": 2619294
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/northrhinewestphalia.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/northrhinewestphalia.json",
+        "sha256": "93d02929a914d459ae40b6063c5cfec0537ca6141408b64f994d89834a2dcef9",
+        "bytes": 588
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:17.874480+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "okayama",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/okayama.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/okayama.json",
+        "sha256": "bb9befcebeb84b5239b0d32d26783fec7f5c2b9bb235cdaa3d816a6ccc89d850",
+        "bytes": 37763
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/okayama.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/okayama.json",
+        "sha256": "4e29d4a1b15626dda3b732956afee3f5962c2cc7d6db0f027d5284de648aa0f0",
+        "bytes": 2302
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:17.922789+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "osaka",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/osaka.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/osaka.json",
+        "sha256": "ecae98981344936cefc471e19c924d4c01bb46b0b93747577b07713e31a2ae8f",
+        "bytes": 1020132
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/osaka.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/osaka.json",
+        "sha256": "9a9704090ea7501bd129ea1bd01d5221492050ca6448ac6dca8839f785c0516a",
+        "bytes": 5269
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:18.236012+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "ottawa",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/ottawa.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/ottawa.json",
+        "sha256": "f536e3f7d0b618db9f36d9c3036e18ae626c9f417e7d8c665c3b5b7829a81d64",
+        "bytes": 156070
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/ottawa.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/ottawa.json",
+        "sha256": "bed1bf14f593d47fa48608ad662e82c960b6415fc228ceaf11f7c307c5a5bd01",
+        "bytes": 452
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:18.240056+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "palma",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/palma.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/palma.json",
+        "sha256": "36095bb46101028d4b4e045093b2a0be608b7d0152768a6773f8994c8d05edfb",
+        "bytes": 33044
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/palma.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/palma.json",
+        "sha256": "cf0529c8bd754636fd91e862b3c1c04cee13a61f4d66fc9f848cfb04ca9314f6",
+        "bytes": 617
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:18.276600+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "paris",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/paris.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/paris.json",
+        "sha256": "5e6eba2b1c921b9f279dc3d7481d8fcce3a118e3bbc976ffcd0d621acc582a1e",
+        "bytes": 740517
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/paris.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/paris.json",
+        "sha256": "eddd56f65606c7e5bbd17947d72ae627faef4ecfb1cc144ad66996bcab8fd677",
+        "bytes": 1713
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:18.307946+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "perth",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/perth.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/perth.json",
+        "sha256": "81defdf86de8377cb07de624ecb50a0657cb40e1000a1045b994ee1ea34159b7",
+        "bytes": 167562
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/perth.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/perth.json",
+        "sha256": "bdc75c06e333670a37ec0f973490018c5d08890906c08464e97fde01bd75afee",
+        "bytes": 765
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:18.550431+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "pyongyang",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/pyongyang.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/pyongyang.json",
+        "sha256": "7675ce617c3f33f928814080b5c7275692522e7c40ee85ad47bcfefb0b8b0860",
+        "bytes": 29201
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/pyongyang.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/pyongyang.json",
+        "sha256": "d480a286baf342bdea2f0da45f5546e4cc510996556d833045a3104a8cce36ba",
+        "bytes": 613
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:18.640098+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "qingdao",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/qingdao.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/qingdao.json",
+        "sha256": "8c245307d8ee3c0b3184ea7560c3b131c31a1a4a0357aefc5f1b0afb62591149",
+        "bytes": 467798
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/qingdao.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/qingdao.json",
+        "sha256": "198231ad45be791b5d1bb7951081397022705033a9932739ced751a5d74b9be2",
+        "bytes": 8284
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:18.688591+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "sanya",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/sanya.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/sanya.json",
+        "sha256": "3844ec243bb1c20ac9773b4f0f08da96d6c4a7868b3a9c8c15f753f480d06185",
+        "bytes": 31393
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/sanya.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/sanya.json",
+        "sha256": "c5e1d5782479b75c7e288c1fdf2773f3848ca04bbcf97f6384014cd810ca0ba6",
+        "bytes": 1240
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:18.773205+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "sapporo",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/sapporo.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/sapporo.json",
+        "sha256": "89060d902c4c360bde5b41ff3142584a514dcd54e68b5f714141a6ec631a79d4",
+        "bytes": 93846
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/sapporo.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/sapporo.json",
+        "sha256": "fea67d09cf1743195e70b8fd977f349d8310bdcb4b6f30d78a6805e20662ebc1",
+        "bytes": 2163
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:18.861760+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "sendai",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/sendai.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/sendai.json",
+        "sha256": "ff4df534b3d1b22f75d1d8cd8cb582dadddaeb1e7b9f778f8f531ac4eb544ee8",
+        "bytes": 96956
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/sendai.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/sendai.json",
+        "sha256": "9319b8722fb5abd4d163d7cf4f03a956176d5a037611bb717b6bf8bd72eedaa8",
+        "bytes": 2346
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:18.906600+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "seoul",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/seoul.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/seoul.json",
+        "sha256": "112ea36316d6df53c60288d1f2086b6356ca1073c0b48c8220d5bf502c59224d",
+        "bytes": 4687166
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/seoul.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/seoul.json",
+        "sha256": "cd2973fdcd01a006425655968c77820b8dc259b60f344d25514f0f2bec549ec3",
+        "bytes": 1044
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:19.065144+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "shanghai",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/shanghai.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/shanghai.json",
+        "sha256": "929aa49697cc38a58f17256bebadfb42f70e4fd18472515e0d4da48378d0b8e5",
+        "bytes": 1083284
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/shanghai.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/shanghai.json",
+        "sha256": "3e5e1487fce2a36c27b0d5cbfe975a19408a009fd95fe5f0664d534a4bd99a90",
+        "bytes": 5379
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:19.065573+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "shanghaiyananroadmediumcapacitytransit",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/shanghaiyananroadmediumcapacitytransit.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/shanghaiyananroadmediumcapacitytransit.json",
+        "sha256": "5751d8361f3169fd07c6e9204b822aa032e717e7e5bfa8f73d8a7a38a3c9adba",
+        "bytes": 381869
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/shanghaiyananroadmediumcapacitytransit.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/shanghaiyananroadmediumcapacitytransit.json",
+        "sha256": "2277f02f3d0fd3d5373177b3ae9d86da2e96f7b52cf76772da716cfae5bd6f8f",
+        "bytes": 1530
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:19.212078+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "shenyang",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/shenyang.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/shenyang.json",
+        "sha256": "e5e6153358f79bfe810a68b994fcf449dea618eb6b74f438c4cae73eca7d5459",
+        "bytes": 322717
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/shenyang.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/shenyang.json",
+        "sha256": "2f219f1ec0a42a31d800e68ac2b459a2877e859901c8e27c23c052f4766da5b2",
+        "bytes": 2525
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:19.217656+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "shenzhen",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/shenzhen.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/shenzhen.json",
+        "sha256": "005698d9691c0afc3e0d4b4e3ec75ccff19ecbf952af284d3f11c50ffcd206f9",
+        "bytes": 1220648
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/shenzhen.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/shenzhen.json",
+        "sha256": "17163b66aba21dab1d24862de2e95d6a73de7319754ecbb96be0a2256423eade",
+        "bytes": 6690
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:19.590201+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "shijiazhuang",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/shijiazhuang.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/shijiazhuang.json",
+        "sha256": "136715fccf5ad1c5dd4497758d68949a9c623f3d99a432eac7b32498d1422f0c",
+        "bytes": 195683
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/shijiazhuang.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/shijiazhuang.json",
+        "sha256": "2074a7f359855e1972f06a1184a511b8e69cabfbb0c90502262af04356022851",
+        "bytes": 1889
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:19.590446+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "singapore",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/singapore.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/singapore.json",
+        "sha256": "d00db6e994439dd40eb56c415011cbbeae55f92eaa838cbe114e07d170f50fa4",
+        "bytes": 543019
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/singapore.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/singapore.json",
+        "sha256": "08fcb5d23fb910e7b3d733b15c8191ed3db95327580e0a161eae4a70665eadbb",
+        "bytes": 10777
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:19.675757+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "stpetersburg",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/stpetersburg.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/stpetersburg.json",
+        "sha256": "eafdb4f8757ffe74cea061022808bcb2037532b1a18345ea3b9a74cd63b37ad9",
+        "bytes": 94189
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/stpetersburg.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/stpetersburg.json",
+        "sha256": "99af064545458a4bc55e68ac28edfbec95bde59c9f2bf937594a5f6ad4e5f1cc",
+        "bytes": 1587
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:19.715369+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "suzhou",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/suzhou.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/suzhou.json",
+        "sha256": "2b8926ee0df938ce111033e9b626a5be2088068db284682fcb2662a89d048e78",
+        "bytes": 705126
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/suzhou.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/suzhou.json",
+        "sha256": "6945746663a1d802e737e1cb1634a1e86fa1da47d2814363af3a840cf854488e",
+        "bytes": 4534
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:19.918371+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "sydney",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/sydney.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/sydney.json",
+        "sha256": "e9d906a63ea94fb29d70cfc39ea6e2b3834c38ab3b5424c02733428e0787fca0",
+        "bytes": 643425
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/sydney.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/sydney.json",
+        "sha256": "acfede12f32c9d5238b618153a1d0600b2f2ea83812da68d5a6ce9ab44826041",
+        "bytes": 1334
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:19.986622+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "taichung",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/taichung.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/taichung.json",
+        "sha256": "f052701931e09f10dfc685208445e0362784fb70e1889a2825151abd7dce3f07",
+        "bytes": 40582
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/taichung.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/taichung.json",
+        "sha256": "8c766ca1f8558e0e291fabe5e68a59caf0375c00079fff3d275df9d2be4a626a",
+        "bytes": 1415
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:19.988259+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "taipei",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/taipei.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/taipei.json",
+        "sha256": "3d144666e438fa0275caadc9cbca09500c077e487c122b2a77398daf73f91729",
+        "bytes": 422315
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/taipei.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/taipei.json",
+        "sha256": "ccb1333b899b87325f88f1e918710ec6029ff3f652e85a6984d67f9b845adbef",
+        "bytes": 4287
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:20.016086+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "taiyuan",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/taiyuan.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/taiyuan.json",
+        "sha256": "c4daf2056482611573db8713ba75a8df9de8d2a140ec93ac7ccd01b2b8c063ed",
+        "bytes": 120223
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/taiyuan.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/taiyuan.json",
+        "sha256": "ec7d986eebb7fb6ea974f71371a29dd644db8ad0042f7a789b22c8e0e5968e0a",
+        "bytes": 11088
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:20.328826+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "taizhou",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/taizhou.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/taizhou.json",
+        "sha256": "fc6e63cd8ca08d821f4684483e9d871b91cc604a225a9ba020b23c958d9351f1",
+        "bytes": 26908
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/taizhou.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/taizhou.json",
+        "sha256": "164e25ced06dc168089db3d0dd37157ca1b3878bc9d750598808422f8e51fa5e",
+        "bytes": 755
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:20.333371+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "tianjin",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/tianjin.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/tianjin.json",
+        "sha256": "e575a494a3af330a09cbf926421500a6520660db963ec5c28357405e9ce72094",
+        "bytes": 499871
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/tianjin.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/tianjin.json",
+        "sha256": "ea07117a980b606c13071fb150d8a4588622cff412ea18a354c25c1579ba9150",
+        "bytes": 3688
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:20.427819+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "tokyo",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/tokyo.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/tokyo.json",
+        "sha256": "d8cbdec0d52bf7eeafe835693528d39658382048e59110fa20d8a54d790bbd68",
+        "bytes": 1192392
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/tokyo.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/tokyo.json",
+        "sha256": "16c133325384745f14da11bf6ba0bcfd9d970eb842cad93f2e956a40f79ddc1c",
+        "bytes": 2046
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:20.455001+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "toronto",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/toronto.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/toronto.json",
+        "sha256": "366b0718a908c0a4cacf164129308ae97a4235a7da1679c81d453ae5394cc3dd",
+        "bytes": 157686
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/toronto.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/toronto.json",
+        "sha256": "bbe12ac41adb4074321189dfd0831a2e0a552e0b427e3ad69784c899073c3778",
+        "bytes": 2864
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:20.637798+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "urumqi",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/urumqi.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/urumqi.json",
+        "sha256": "f902948c0a728e8ad11614d97cff445be282ef90d025bd9a8145e6256af1e972",
+        "bytes": 52733
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/urumqi.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/urumqi.json",
+        "sha256": "848d6b73fd8b2d0386bce60d6a8b13b530e3e9a1f1bffe4f570abc07fb9c3ca6",
+        "bytes": 1620
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:20.637987+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "vancouver",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/vancouver.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/vancouver.json",
+        "sha256": "aa7f4aef7884128f0ae10d9d81d0dcd573dab29861f52947468163ecdd761c55",
+        "bytes": 378499
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/vancouver.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/vancouver.json",
+        "sha256": "48f22d049e6a48a2c5a31b7ed4478474787e5aae709c594a4e468b0fc0c3a04f",
+        "bytes": 2401
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:20.839993+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "vienna",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/vienna.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/vienna.json",
+        "sha256": "658521a94802820db5cc5f7c321409e07a61872ba81242d54cc7ba60988bb883",
+        "bytes": 429798
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/vienna.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/vienna.json",
+        "sha256": "9c1d8c0770a7ba3678ca8389bb2ca412400c919852109b16ad4146fc153605ca",
+        "bytes": 2382
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:20.886404+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "warsaw",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/warsaw.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/warsaw.json",
+        "sha256": "b24b547352731d7d60c4529869177620fcbb3ccb56f37e51b64257122e38bf03",
+        "bytes": 454386
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/warsaw.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/warsaw.json",
+        "sha256": "cdd6ef625563194d68fcb69a8896858023d56a8e4733ff1e2f60f95935357482",
+        "bytes": 1425
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:20.929028+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "wenzhou",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/wenzhou.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/wenzhou.json",
+        "sha256": "5443bd29ab531445aee149dbcc0240e2f0e1da641e78343418ed2223e257dc81",
+        "bytes": 103052
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/wenzhou.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/wenzhou.json",
+        "sha256": "15c8f93cbd9cb09244c125a732a29f0c19ce53ec6cc71e5b4db4c4e19b58f999",
+        "bytes": 1580
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:20.950259+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "wenzhou_all",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/wenzhou_all.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/wenzhou_all.json",
+        "sha256": "51e7c25bc62f2931c8cd42ef0a1e0e5e72d9a5d456898e398d1e1417780c4286",
+        "bytes": 202254
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/wenzhou_all.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/wenzhou_all.json",
+        "sha256": "79d06bc2f9a2744c517c081fa27fc7264a471c8dc63ea60c001198df497c8e2d",
+        "bytes": 2708
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:21.284697+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "wuhan",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/wuhan.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/wuhan.json",
+        "sha256": "c0d94ba6c9b6cdafa543e6e98bc8147a517645c79cb746a813de018e6980503e",
+        "bytes": 1306057
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/wuhan.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/wuhan.json",
+        "sha256": "82491038f8ec6dd360999362bf468530408d3f776d0565666fdaf1ebeb1182fd",
+        "bytes": 5307
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:21.325763+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "wuhu",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/wuhu.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/wuhu.json",
+        "sha256": "202b474ef98139b4176c972ddb6422f5f359e00275e724dda35757558aadb73f",
+        "bytes": 56640
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/wuhu.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/wuhu.json",
+        "sha256": "5f34e0ddc1eeb5687b9e81343e1ccda4bdeeaa6b5f59c9a9cd23091e0c8ee9d3",
+        "bytes": 2104
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:21.325961+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "wuxi",
+    "status": "excluded_reserved"
+  },
+  {
+    "city": "xiamen",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/xiamen.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/xiamen.json",
+        "sha256": "cf20470101d6ac9495372d200cb9cfb1403b9fd04e57c00efd01ec36ebd14528",
+        "bytes": 490121
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/xiamen.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/xiamen.json",
+        "sha256": "8e7de94bddda530e1ec6d333c7c093a17295d7f2474975bff8621564ae132177",
+        "bytes": 1664
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:21.341965+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "xian",
+    "status": "excluded_reserved"
+  },
+  {
+    "city": "xuzhou",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/xuzhou.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/xuzhou.json",
+        "sha256": "32beb01e6589f81f9c46b88541973fbf2e4b6fcac262851f9c38b89c56093468",
+        "bytes": 156821
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/xuzhou.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/xuzhou.json",
+        "sha256": "23f85c1d905c9acd2bf650beca308d54f39b4b839c3d9ebba2c113890ea4c8a6",
+        "bytes": 739
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:21.580223+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "yokohama",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/yokohama.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/yokohama.json",
+        "sha256": "df0f78b4e6e5f102203a07618a3447ada78bd0d1cb8a8d1e9f8e7a95b7e909e0",
+        "bytes": 81551
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/yokohama.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/yokohama.json",
+        "sha256": "787e23c2dfeadd5f3b6fa7154b5350276ef22167b292e51618a3f852f26f472c",
+        "bytes": 1529
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:21.689927+00:00",
+    "status": "downloaded_unverified"
+  },
+  {
+    "city": "zhengzhou",
+    "source": "rmp_gallery",
+    "revision": "deebed8207d052dd932ec7b7d306013d238cb2dd",
+    "files": [
+      {
+        "path": "raw/rmp-gallery/public/resources/real_world/zhengzhou.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/real_world/zhengzhou.json",
+        "sha256": "49e89637e0949199c7b1f0e61282df0b7ba8ce6014f2456bfcc8402e83562a56",
+        "bytes": 434613
+      },
+      {
+        "path": "raw/rmp-gallery/public/resources/metadata/zhengzhou.json",
+        "url": "https://raw.githubusercontent.com/railmapgen/rmp-gallery/deebed8207d052dd932ec7b7d306013d238cb2dd/public/resources/metadata/zhengzhou.json",
+        "sha256": "57ee07bcc9c0422b229c1508a76e7e77524cbd59959bce5d01c9f313a514aa94",
+        "bytes": 4394
+      }
+    ],
+    "retrieved_at": "2026-11-29T20:39:21.768351+00:00",
+    "status": "downloaded_unverified"
+  }
+]

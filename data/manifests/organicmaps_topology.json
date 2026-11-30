@@ -1,0 +1,2864 @@
+[
+  {
+    "city": "algiers",
+    "country": "algeria",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/algiers.yaml",
+    "file": "raw/organicmaps/algiers.yaml",
+    "sha256": "2bfc44ebc6de1bce918baf031054ed48ddf702622fde2d8f59802ee214094cf1",
+    "bytes": 4577
+  },
+  {
+    "city": "buenos_aires",
+    "country": "argentina",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/buenos_aires.yaml",
+    "file": "raw/organicmaps/buenos_aires.yaml",
+    "sha256": "01cacacfd10f47e3e8ba02ca229e944d0c6805f69121d8e5800fa937bea9e4b0",
+    "bytes": 14714
+  },
+  {
+    "city": "mendoza",
+    "country": "argentina",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/mendoza.yaml",
+    "file": "raw/organicmaps/mendoza.yaml",
+    "sha256": "f6fa1b3c067928e4eb6f2ef8ddb5808a501629158a5008c0522c6b99b1649c4e",
+    "bytes": 3439
+  },
+  {
+    "city": "yerevan",
+    "country": "armenia",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/yerevan.yaml",
+    "file": "raw/organicmaps/yerevan.yaml",
+    "sha256": "9a9cc5ddf1026cfd76224bd4be65efcf7b9d0aeca122a71cbb9c031a97ef4005",
+    "bytes": 2254
+  },
+  {
+    "city": "canberra",
+    "country": "australia",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/canberra.yaml",
+    "file": "raw/organicmaps/canberra.yaml",
+    "sha256": "6368466c6660ed452b19d7fb0f84ee4eb5b32da4b041278442ef3f3609ff905e",
+    "bytes": 2186
+  },
+  {
+    "city": "newcastle_nlr",
+    "country": "australia",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/newcastle_nlr.yaml",
+    "file": "raw/organicmaps/newcastle_nlr.yaml",
+    "sha256": "8e69c9d6d317b5d187b4fa198d8cbbd40638ea77e99b1b17dc0a6593f7944bda",
+    "bytes": 992
+  },
+  {
+    "city": "perth",
+    "country": "australia",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/perth.yaml",
+    "file": "raw/organicmaps/perth.yaml",
+    "sha256": "b02a8bcf76a0311501fcab8b0cb4ff88e13bfb5588cf468d314fa74642a225fc",
+    "bytes": 16410
+  },
+  {
+    "city": "sydney",
+    "country": "australia",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/sydney.yaml",
+    "file": "raw/organicmaps/sydney.yaml",
+    "sha256": "dfeb4aa3f84c1edecde419efa1d95177a06462b65dea5f97ecfbb38d17e66fb7",
+    "bytes": 49638
+  },
+  {
+    "city": "vienna",
+    "country": "austria",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/vienna.yaml",
+    "file": "raw/organicmaps/vienna.yaml",
+    "sha256": "b6e85ce4d3f639a24b88d3a4af25958b1bfbcbd5a2bd0287303d55acc48ba7bb",
+    "bytes": 18910
+  },
+  {
+    "city": "vienna_s-bahn",
+    "country": "austria",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/vienna_s-bahn.yaml",
+    "file": "raw/organicmaps/vienna_s-bahn.yaml",
+    "sha256": "4d5791454cca6a60fbea62e5522b846a02f648a3eaf531f95c01317c0efdca12",
+    "bytes": 37882
+  },
+  {
+    "city": "baku",
+    "country": "azerbaijan",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/baku.yaml",
+    "file": "raw/organicmaps/baku.yaml",
+    "sha256": "f6f8cc8094d5f5482c4e858d3f0b8ab9d6ae88fa7519ed4fdd39ad53bcdf9188",
+    "bytes": 5375
+  },
+  {
+    "city": "dhaka",
+    "country": "bangladesh",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/dhaka.yaml",
+    "file": "raw/organicmaps/dhaka.yaml",
+    "sha256": "efec45ae84553ed8ac73c57c21d9673c8af5b1846bf3dadec5454add0009056f",
+    "bytes": 3460
+  },
+  {
+    "city": "minsk",
+    "country": "belarus",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/minsk.yaml",
+    "file": "raw/organicmaps/minsk.yaml",
+    "sha256": "340bd7df21632caaed02985c157fa244e1548aff84eb27f2aacdbcdcdc76681b",
+    "bytes": 7291
+  },
+  {
+    "city": "brussels",
+    "country": "belgium",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/brussels.yaml",
+    "file": "raw/organicmaps/brussels.yaml",
+    "sha256": "e7438ee448e6115ba102ccda516bf588790029aef5eaf68f92faccd81dd336da",
+    "bytes": 13049
+  },
+  {
+    "city": "cochabamba",
+    "country": "bolivia",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/cochabamba.yaml",
+    "file": "raw/organicmaps/cochabamba.yaml",
+    "sha256": "efe4dba685e120e09ea6dc5333a55a54e076a03f0cc644dc93559d8df93fdcfb",
+    "bytes": 6294
+  },
+  {
+    "city": "baixada_santista",
+    "country": "brazil",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/baixada_santista.yaml",
+    "file": "raw/organicmaps/baixada_santista.yaml",
+    "sha256": "a788858346efa2601434fc85d115091f3a3a228479a3a56b96013b15c1900bef",
+    "bytes": 4993
+  },
+  {
+    "city": "belo_horizonte",
+    "country": "brazil",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/belo_horizonte.yaml",
+    "file": "raw/organicmaps/belo_horizonte.yaml",
+    "sha256": "4591e59fc0ae65d6ed3a44510b46b51f6706dceda8c260eadacf216e6e39fa5c",
+    "bytes": 4125
+  },
+  {
+    "city": "braslia",
+    "country": "brazil",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/braslia.yaml",
+    "file": "raw/organicmaps/braslia.yaml",
+    "sha256": "6cd53baeac25d52658cfbe4fdd8f930a4f0c61d5ef547182eaeb29dd3a837be9",
+    "bytes": 4758
+  },
+  {
+    "city": "cariri",
+    "country": "brazil",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/cariri.yaml",
+    "file": "raw/organicmaps/cariri.yaml",
+    "sha256": "1966341bd7d4578e0283b5933a22844f6c1911856880104cbe09b4bdbbf3e7e0",
+    "bytes": 1297
+  },
+  {
+    "city": "fortaleza",
+    "country": "brazil",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/fortaleza.yaml",
+    "file": "raw/organicmaps/fortaleza.yaml",
+    "sha256": "7ef183d71e70516f3891c434a5ba4a375273fdac40438ee6997f0dc5d29b8c07",
+    "bytes": 6433
+  },
+  {
+    "city": "macei",
+    "country": "brazil",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/macei.yaml",
+    "file": "raw/organicmaps/macei.yaml",
+    "sha256": "9d3b24f21839608c2a6d98f09e0a81b4dcd1f59dc1beafe68df1b3f0c29d7dc3",
+    "bytes": 2182
+  },
+  {
+    "city": "natal",
+    "country": "brazil",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/natal.yaml",
+    "file": "raw/organicmaps/natal.yaml",
+    "sha256": "0cbe1e6778684c46c86c5527776c20925a3ef8998342d4ab2fb145f20a29d08c",
+    "bytes": 3747
+  },
+  {
+    "city": "porto_alegre",
+    "country": "brazil",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/porto_alegre.yaml",
+    "file": "raw/organicmaps/porto_alegre.yaml",
+    "sha256": "47ab221f82411576e5ab8cd51aeefffe0316b5575517bc295030f6097b410ba2",
+    "bytes": 4443
+  },
+  {
+    "city": "recife",
+    "country": "brazil",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/recife.yaml",
+    "file": "raw/organicmaps/recife.yaml",
+    "sha256": "af8d20e30aac4abb64b975d3859528c380d6adbbf5a3245b474951c2e601cbef",
+    "bytes": 7081
+  },
+  {
+    "city": "rio_de_janeiro",
+    "country": "brazil",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/rio_de_janeiro.yaml",
+    "file": "raw/organicmaps/rio_de_janeiro.yaml",
+    "sha256": "7d7ca37b7bf6e14a5a1b740ab5100efefc06bc2565fec30b9dcae99f74cc8c52",
+    "bytes": 7884
+  },
+  {
+    "city": "rio_de_janeiro_-_supervia",
+    "country": "brazil",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/rio_de_janeiro_-_supervia.yaml",
+    "file": "raw/organicmaps/rio_de_janeiro_-_supervia.yaml",
+    "sha256": "9fea2329e11ec0b5c367cad8b84da42a11824644dcb344264cc40ce65d28acbd",
+    "bytes": 17047
+  },
+  {
+    "city": "salvador",
+    "country": "brazil",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/salvador.yaml",
+    "file": "raw/organicmaps/salvador.yaml",
+    "sha256": "ebc4898156c9debe4c59b439ec01668b3e2e21686cdeb327401751fe174ccee6",
+    "bytes": 2889
+  },
+  {
+    "city": "so_paulo",
+    "country": "brazil",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/so_paulo.yaml",
+    "file": "raw/organicmaps/so_paulo.yaml",
+    "sha256": "267719d80c653d4552a374b6c092530c9aa3a2b1b78d117a91ba931bcf631de1",
+    "bytes": 16304
+  },
+  {
+    "city": "so_paulo_-_cptm",
+    "country": "brazil",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/so_paulo_-_cptm.yaml",
+    "file": "raw/organicmaps/so_paulo_-_cptm.yaml",
+    "sha256": "9ad4c0266b4e35f9d84886fbe135d41f54e8e8f185244122cc437c6fd5aa3939",
+    "bytes": 16648
+  },
+  {
+    "city": "sobral",
+    "country": "brazil",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/sobral.yaml",
+    "file": "raw/organicmaps/sobral.yaml",
+    "sha256": "15e659f0a5e9775705b48d92ab0147652169bbe08b9dc409812e1003e49685ed",
+    "bytes": 1993
+  },
+  {
+    "city": "sofia",
+    "country": "bulgaria",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/sofia.yaml",
+    "file": "raw/organicmaps/sofia.yaml",
+    "sha256": "d01e8e4dbde34325df96e7e9972bb381c7e363fa0896121f764100ea163f800d",
+    "bytes": 12003
+  },
+  {
+    "city": "calgary",
+    "country": "canada",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/calgary.yaml",
+    "file": "raw/organicmaps/calgary.yaml",
+    "sha256": "51fe64fb53d944b44a6570709481ae275995e9ba1008f285ecf87a3d8aa7f1cf",
+    "bytes": 6595
+  },
+  {
+    "city": "edmonton",
+    "country": "canada",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/edmonton.yaml",
+    "file": "raw/organicmaps/edmonton.yaml",
+    "sha256": "5c3b7d1bb6978685accce7980371b423ae726f908f63d8e27e8ca3c323e3d296",
+    "bytes": 5129
+  },
+  {
+    "city": "montreal",
+    "country": "canada",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/montreal.yaml",
+    "file": "raw/organicmaps/montreal.yaml",
+    "sha256": "8161475f26c0b79ce888dcf7210c5baa0dbc2913dae5fedd706098d69dc434de",
+    "bytes": 14359
+  },
+  {
+    "city": "ottawa",
+    "country": "canada",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/ottawa.yaml",
+    "file": "raw/organicmaps/ottawa.yaml",
+    "sha256": "6e8c0249a12cfdd30b52271a85d7aa7aeddd6ffee6e14af65986cf72538d8add",
+    "bytes": 3664
+  },
+  {
+    "city": "toronto",
+    "country": "canada",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/toronto.yaml",
+    "file": "raw/organicmaps/toronto.yaml",
+    "sha256": "f6733f416f2f2c6cc6c7642ccb6765ed4ffe9b71787128c9a07e0155fb8e3555",
+    "bytes": 15767
+  },
+  {
+    "city": "vancouver",
+    "country": "canada",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/vancouver.yaml",
+    "file": "raw/organicmaps/vancouver.yaml",
+    "sha256": "0c1426ddbf60e36143588e9048f928cbcc5ac660683368f51098736f50e6e1c1",
+    "bytes": 10501
+  },
+  {
+    "city": "waterloo",
+    "country": "canada",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/waterloo.yaml",
+    "file": "raw/organicmaps/waterloo.yaml",
+    "sha256": "e046e076daffec584692381ed8ff82d081c5c4f275f70894760c87cc36d185c1",
+    "bytes": 2496
+  },
+  {
+    "city": "santiago",
+    "country": "chile",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/santiago.yaml",
+    "file": "raw/organicmaps/santiago.yaml",
+    "sha256": "c33d453d8e4a7a7917d1411e75bad873da00087a5e1338019addd7660180f0f0",
+    "bytes": 31037
+  },
+  {
+    "city": "changchun",
+    "country": "china",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/changchun.yaml",
+    "file": "raw/organicmaps/changchun.yaml",
+    "sha256": "cf5ba90453fcc77d8c3b3bbd5b85442ab2d816265e082cb42496feccad4859ab",
+    "bytes": 23663
+  },
+  {
+    "city": "changsha",
+    "country": "china",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/changsha.yaml",
+    "file": "raw/organicmaps/changsha.yaml",
+    "sha256": "7fa2bb9bb4ee94857340b75d989574136e88b38227b8be2055a7a1c8638ba16e",
+    "bytes": 25018
+  },
+  {
+    "city": "changzhou",
+    "country": "china",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/changzhou.yaml",
+    "file": "raw/organicmaps/changzhou.yaml",
+    "sha256": "02b1ea6d194935285d3ad4f41daf8980e98278e69605d5d1ec831b99cfc270da",
+    "bytes": 5571
+  },
+  {
+    "city": "chengdu",
+    "country": "china",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/chengdu.yaml",
+    "file": "raw/organicmaps/chengdu.yaml",
+    "sha256": "f0afc3e7e1e5fd134d93acdba8b7eae8dea4003c80b61d8273069e9b4debdddc",
+    "bytes": 64125
+  },
+  {
+    "city": "chongqing",
+    "country": "china",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/chongqing.yaml",
+    "file": "raw/organicmaps/chongqing.yaml",
+    "sha256": "db7da1cb284f0272b2bca490c3c1fe5dc6018ec8dde7a3a04819508ca3f53d5f",
+    "bytes": 51030
+  },
+  {
+    "city": "dalian",
+    "country": "china",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/dalian.yaml",
+    "file": "raw/organicmaps/dalian.yaml",
+    "sha256": "9795e4e97fc4bf37ba0e6b29ef13fa266b89c627fd0fb031cd9d12a5950f329e",
+    "bytes": 15145
+  },
+  {
+    "city": "dongguan",
+    "country": "china",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/dongguan.yaml",
+    "file": "raw/organicmaps/dongguan.yaml",
+    "sha256": "bcd1623fa8fc9897397857cddd3e461bdb62c9c66b445995c963a76a06437f5d",
+    "bytes": 4988
+  },
+  {
+    "city": "fuzhou",
+    "country": "china",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/fuzhou.yaml",
+    "file": "raw/organicmaps/fuzhou.yaml",
+    "sha256": "64c450054d8817d9b3a7d3be6a01622f5d0d5e8bac7794ff7c9b8a9d4c23b841",
+    "bytes": 15311
+  },
+  {
+    "city": "guangzhou",
+    "country": "china",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/guangzhou.yaml",
+    "file": "raw/organicmaps/guangzhou.yaml",
+    "sha256": "3dab27116d347b61f0fdad9149e3d5eaaeb6a3e4e11eb4333e8658935c1c6630",
+    "bytes": 83797
+  },
+  {
+    "city": "guiyang",
+    "country": "china",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/guiyang.yaml",
+    "file": "raw/organicmaps/guiyang.yaml",
+    "sha256": "16615ce2a1c893ac7362240ebe6e21c2f92b91ba7abb5d868753baba4f8b5d0a",
+    "bytes": 13040
+  },
+  {
+    "city": "hangzhou",
+    "country": "china",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/hangzhou.yaml",
+    "file": "raw/organicmaps/hangzhou.yaml",
+    "sha256": "14456b5857bb6b91c0dfabaef388ddee4e6214c0e58d898ed231e3dac7a950f3",
+    "bytes": 46640
+  },
+  {
+    "city": "harbin",
+    "country": "china",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/harbin.yaml",
+    "file": "raw/organicmaps/harbin.yaml",
+    "sha256": "3f149af7b164f39683ed390f9e38e55556f313590af661b00f613bdcd67f44c1",
+    "bytes": 10572
+  },
+  {
+    "city": "hefei",
+    "country": "china",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/hefei.yaml",
+    "file": "raw/organicmaps/hefei.yaml",
+    "sha256": "bc064c12d817cbbc33acad70b84203616e5fe66b18beebd85da3680dff8985fe",
+    "bytes": 31352
+  },
+  {
+    "city": "hohhot",
+    "country": "china",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/hohhot.yaml",
+    "file": "raw/organicmaps/hohhot.yaml",
+    "sha256": "f131cf2611a6533d7f93794060c08c1959e072744f18fccd75a5c1277f22659b",
+    "bytes": 6063
+  },
+  {
+    "city": "hong_kong",
+    "country": "china",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/hong_kong.yaml",
+    "file": "raw/organicmaps/hong_kong.yaml",
+    "sha256": "f53bed04cc5019b3b8665b4337c82f6cc372965da735de56a788f88309375dcd",
+    "bytes": 65085
+  },
+  {
+    "city": "jinan",
+    "country": "china",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/jinan.yaml",
+    "file": "raw/organicmaps/jinan.yaml",
+    "sha256": "e9f55e97bf2a3b8d48d02c0668136872378f3baba3d4b3ce38a879621deb07aa",
+    "bytes": 21119
+  },
+  {
+    "city": "jinhua",
+    "country": "china",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/jinhua.yaml",
+    "file": "raw/organicmaps/jinhua.yaml",
+    "sha256": "500ad322c7cde6c0c80f0fa0c2eb21eb851e8d8fffafdec080dd0bb80bdb8545",
+    "bytes": 3723
+  },
+  {
+    "city": "kunming",
+    "country": "china",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/kunming.yaml",
+    "file": "raw/organicmaps/kunming.yaml",
+    "sha256": "e364581bb331df1bfced72fc4d0e57e61c2e1246f2074da53c8b49b520056be8",
+    "bytes": 16065
+  },
+  {
+    "city": "lanzhou",
+    "country": "china",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/lanzhou.yaml",
+    "file": "raw/organicmaps/lanzhou.yaml",
+    "sha256": "4e323f3fd9a49fbab81f2e4a7cfa188403cf46cd15fef42fbb79660ff5afe56d",
+    "bytes": 4022
+  },
+  {
+    "city": "luoyang",
+    "country": "china",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/luoyang.yaml",
+    "file": "raw/organicmaps/luoyang.yaml",
+    "sha256": "9366ddd5e90dd73e7a1768957c96f79be3d7b1ed2af7629d06c8850ce7d88deb",
+    "bytes": 4535
+  },
+  {
+    "city": "nanchang",
+    "country": "china",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/nanchang.yaml",
+    "file": "raw/organicmaps/nanchang.yaml",
+    "sha256": "c66172e515db6b9554a1b6f956afc925e0d9c021bbc27bcfec6a536b40373a74",
+    "bytes": 14389
+  },
+  {
+    "city": "nanjing",
+    "country": "china",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/nanjing.yaml",
+    "file": "raw/organicmaps/nanjing.yaml",
+    "sha256": "391fb8d9e51b47b64d03d6038741233b8b7d1d29460d494e8488070c579bc3f2",
+    "bytes": 46860
+  },
+  {
+    "city": "nanning",
+    "country": "china",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/nanning.yaml",
+    "file": "raw/organicmaps/nanning.yaml",
+    "sha256": "114a42e77a607bd053b77ee0bc38b5ce8dfc30da71a81d0e8f427da8d8c66849",
+    "bytes": 13877
+  },
+  {
+    "city": "nantong",
+    "country": "china",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/nantong.yaml",
+    "file": "raw/organicmaps/nantong.yaml",
+    "sha256": "08515e84cce5f63b9ca255a864d1538b3155d5235aee676b0c6196ab1f797559",
+    "bytes": 5748
+  },
+  {
+    "city": "ningbo",
+    "country": "china",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/ningbo.yaml",
+    "file": "raw/organicmaps/ningbo.yaml",
+    "sha256": "8f0b05995ae8f3e2fea1513f65380ca0c496cb19f0daac996718cb707cd6bbef",
+    "bytes": 27844
+  },
+  {
+    "city": "qingdao",
+    "country": "china",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/qingdao.yaml",
+    "file": "raw/organicmaps/qingdao.yaml",
+    "sha256": "93fb545d4926c6037f21ff44db42041d78a115401a19121c1868bb6a5bda92a0",
+    "bytes": 27279
+  },
+  {
+    "city": "rmqi",
+    "country": "china",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/rmqi.yaml",
+    "file": "raw/organicmaps/rmqi.yaml",
+    "sha256": "b82dc91cc7bad5e7e299fbd6022ae5b10e190da93d1652d7a3a81f8d1c318f9e",
+    "bytes": 7103
+  },
+  {
+    "city": "shanghai",
+    "country": "china",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/shanghai.yaml",
+    "file": "raw/organicmaps/shanghai.yaml",
+    "sha256": "ba94f3f1f6714c9a5d9d3a0b7b59c233ed143220754c0f8baeff240fbbf75d39",
+    "bytes": 77917
+  },
+  {
+    "city": "shanghai_-_s-train",
+    "country": "china",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/shanghai_-_s-train.yaml",
+    "file": "raw/organicmaps/shanghai_-_s-train.yaml",
+    "sha256": "032381a43786f0ea0684f1d0deaf41399f1251aadf84392594e2e1f2bcee4fc8",
+    "bytes": 1185
+  },
+  {
+    "city": "shaoxing",
+    "country": "china",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/shaoxing.yaml",
+    "file": "raw/organicmaps/shaoxing.yaml",
+    "sha256": "f033a065eb6dd11e32ea848ef72d0e60d8f1519944e7b6b317e243b35c014bf3",
+    "bytes": 6380
+  },
+  {
+    "city": "shenyang",
+    "country": "china",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/shenyang.yaml",
+    "file": "raw/organicmaps/shenyang.yaml",
+    "sha256": "a79833733f2a298db32c10617abf8182c68563e47d6e247962684337ee10d8e5",
+    "bytes": 21082
+  },
+  {
+    "city": "shenzhen",
+    "country": "china",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/shenzhen.yaml",
+    "file": "raw/organicmaps/shenzhen.yaml",
+    "sha256": "cb905f883b6ae3d8b3db489117af00bea7d802e5a75db41d1f3b3f2351914f38",
+    "bytes": 66267
+  },
+  {
+    "city": "shijiazhuang",
+    "country": "china",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/shijiazhuang.yaml",
+    "file": "raw/organicmaps/shijiazhuang.yaml",
+    "sha256": "55a31f1ccbd31007fbed54b28618a95e512fd1a6dbbfc9b4c3e98d3d878a56cf",
+    "bytes": 7923
+  },
+  {
+    "city": "suzhou",
+    "country": "china",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/suzhou.yaml",
+    "file": "raw/organicmaps/suzhou.yaml",
+    "sha256": "293043ba9882954900971c3ba1d4d318b4cbb7557a2b7c2e569c8887e9b1ed8b",
+    "bytes": 39048
+  },
+  {
+    "city": "taiyuan",
+    "country": "china",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/taiyuan.yaml",
+    "file": "raw/organicmaps/taiyuan.yaml",
+    "sha256": "12bab92066c30da3671f556ba53964fc5990aa1e8db679ecd9c81de31667b56e",
+    "bytes": 6002
+  },
+  {
+    "city": "taizhou",
+    "country": "china",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/taizhou.yaml",
+    "file": "raw/organicmaps/taizhou.yaml",
+    "sha256": "3e9ec941492c53747e75148b3199ab5b38fb860812d04d5ff2740e99b43fb41b",
+    "bytes": 2096
+  },
+  {
+    "city": "tianjin",
+    "country": "china",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/tianjin.yaml",
+    "file": "raw/organicmaps/tianjin.yaml",
+    "sha256": "1ceeb5ece1b56decaf234d633140b09f1a4d9a10cb37c49eba2b392b44494a1f",
+    "bytes": 41252
+  },
+  {
+    "city": "wenzhou",
+    "country": "china",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/wenzhou.yaml",
+    "file": "raw/organicmaps/wenzhou.yaml",
+    "sha256": "1dd4c5a14140851dc4d7cb669ff040b4175512dc099c99e8ec94a0ad61fffc81",
+    "bytes": 5097
+  },
+  {
+    "city": "wuhan",
+    "country": "china",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/wuhan.yaml",
+    "file": "raw/organicmaps/wuhan.yaml",
+    "sha256": "1d1c5d7ea253636bff21f0780fc6d7a07ebc3dd8feeec1abfee4e169256b8141",
+    "bytes": 46330
+  },
+  {
+    "city": "wuhu",
+    "country": "china",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/wuhu.yaml",
+    "file": "raw/organicmaps/wuhu.yaml",
+    "sha256": "894594216e4dbfbeb7e5c47d566299e130d4dcbdf9ea61e38274c5dd9a79a149",
+    "bytes": 4786
+  },
+  {
+    "city": "xiamen",
+    "country": "china",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/xiamen.yaml",
+    "file": "raw/organicmaps/xiamen.yaml",
+    "sha256": "9e67a2c56466e66ab775e15ae054084cf707cf5d4774a2101fb9400a74b36a06",
+    "bytes": 12835
+  },
+  {
+    "city": "xuzhou",
+    "country": "china",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/xuzhou.yaml",
+    "file": "raw/organicmaps/xuzhou.yaml",
+    "sha256": "8984faf9c94cf02db747d561cb7cd1c0589fc503d5e7bfa06461f480c23885ec",
+    "bytes": 9961
+  },
+  {
+    "city": "zhengzhou",
+    "country": "china",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/zhengzhou.yaml",
+    "file": "raw/organicmaps/zhengzhou.yaml",
+    "sha256": "ee560e36b937d61580d43ce0a6e64be9efee07d3c0fc870aeea1ea66152faada",
+    "bytes": 38402
+  },
+  {
+    "city": "medelln",
+    "country": "colombia",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/medelln.yaml",
+    "file": "raw/organicmaps/medelln.yaml",
+    "sha256": "fd4cd7830187282623545f744a6b8af4ed9a7db40d98814cd8bb9ec2440af1ae",
+    "bytes": 3736
+  },
+  {
+    "city": "prague",
+    "country": "czech-republic",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/prague.yaml",
+    "file": "raw/organicmaps/prague.yaml",
+    "sha256": "b90398f8b502920c5351feaaf7c4048814eb6d725b7056f3439e7fa343ecbea0",
+    "bytes": 8072
+  },
+  {
+    "city": "copenhagen",
+    "country": "denmark",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/copenhagen.yaml",
+    "file": "raw/organicmaps/copenhagen.yaml",
+    "sha256": "45267f5763e739ba1749c4eac08f5c441a8b37420f4a6f74ba22cbd1c53c3805",
+    "bytes": 29726
+  },
+  {
+    "city": "santo_domingo",
+    "country": "dominican-republic",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/santo_domingo.yaml",
+    "file": "raw/organicmaps/santo_domingo.yaml",
+    "sha256": "c01cbf5f3fc8423d865bac9928ff4b0409471bcc45c4969d4e4d9a14e36d400c",
+    "bytes": 6523
+  },
+  {
+    "city": "quito",
+    "country": "ecuador",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/quito.yaml",
+    "file": "raw/organicmaps/quito.yaml",
+    "sha256": "4e93aa4c57b83910500a10e66acdb5e6cb1dc0af290aaa49658ac6b201d597d0",
+    "bytes": 2094
+  },
+  {
+    "city": "cairo",
+    "country": "egypt",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/cairo.yaml",
+    "file": "raw/organicmaps/cairo.yaml",
+    "sha256": "de9e8a1070b751afc3cc581db0b417342d17530ee421a413e0f2f6867f3df896",
+    "bytes": 23590
+  },
+  {
+    "city": "addis_ababa",
+    "country": "ethiopia",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/addis_ababa.yaml",
+    "file": "raw/organicmaps/addis_ababa.yaml",
+    "sha256": "5b2123472e7cf349a1b3937a33f34d5542a1104ef4a4235e90b58e923ec81e8b",
+    "bytes": 5404
+  },
+  {
+    "city": "helsinki",
+    "country": "finland",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/helsinki.yaml",
+    "file": "raw/organicmaps/helsinki.yaml",
+    "sha256": "a4803aaa6bc010f85c7692dfe7c41270bb9ccbacca03e294ca83012447cf0011",
+    "bytes": 9975
+  },
+  {
+    "city": "lille",
+    "country": "france",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/lille.yaml",
+    "file": "raw/organicmaps/lille.yaml",
+    "sha256": "99584afa39d5fff93b7e72bc5b95cdb5f5b08d7722bf405c5a935a7d43d0b62a",
+    "bytes": 9478
+  },
+  {
+    "city": "lyon",
+    "country": "france",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/lyon.yaml",
+    "file": "raw/organicmaps/lyon.yaml",
+    "sha256": "7e8829197bf66068b800c9d5023d6a2791f95ebad12719836a5d829cf1d6330d",
+    "bytes": 7963
+  },
+  {
+    "city": "marseille",
+    "country": "france",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/marseille.yaml",
+    "file": "raw/organicmaps/marseille.yaml",
+    "sha256": "8416a4dee144638ac059bab17ed1f3a9b0081d768efb7097bdce963d53c0d634",
+    "bytes": 4392
+  },
+  {
+    "city": "paris",
+    "country": "france",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/paris.yaml",
+    "file": "raw/organicmaps/paris.yaml",
+    "sha256": "fb2789f2285ee98e5f403c344d9476f543859697c52a7dfad7e7a8b7d32cb468",
+    "bytes": 66401
+  },
+  {
+    "city": "paris_rer",
+    "country": "france",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/paris_rer.yaml",
+    "file": "raw/organicmaps/paris_rer.yaml",
+    "sha256": "1e004aa538005432b626488dccb3df73455d297dd0eb1504d40a007be0197bd6",
+    "bytes": 75764
+  },
+  {
+    "city": "rennes",
+    "country": "france",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/rennes.yaml",
+    "file": "raw/organicmaps/rennes.yaml",
+    "sha256": "eee5a09f1193b1226bf3c95da8e5af3a73376382770576c4995103e5a9ec8b2b",
+    "bytes": 4289
+  },
+  {
+    "city": "toulouse",
+    "country": "france",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/toulouse.yaml",
+    "file": "raw/organicmaps/toulouse.yaml",
+    "sha256": "af28e9d7b013c84b4651d5bffc3fcada0c8ee34bb13a97c2f4c76c5235b8eb49",
+    "bytes": 5499
+  },
+  {
+    "city": "tbilisi",
+    "country": "georgia",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/tbilisi.yaml",
+    "file": "raw/organicmaps/tbilisi.yaml",
+    "sha256": "577dff54c18c7e1fa2f4ef04194e3fc3e7d0a9a30ce3d878e5a1ef5c383a40b5",
+    "bytes": 5598
+  },
+  {
+    "city": "berlin",
+    "country": "germany",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/berlin.yaml",
+    "file": "raw/organicmaps/berlin.yaml",
+    "sha256": "9d81ffc2bf1202c2aa56800c81a8ad5c967d11fc8c538b8c4d4046cf27007758",
+    "bytes": 32855
+  },
+  {
+    "city": "berlin_s-bahn",
+    "country": "germany",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/berlin_s-bahn.yaml",
+    "file": "raw/organicmaps/berlin_s-bahn.yaml",
+    "sha256": "244e39089eabed39ba73a1355256b0c55fbc081a14416d32357d25730536bb30",
+    "bytes": 55124
+  },
+  {
+    "city": "bremen_s-bahn",
+    "country": "germany",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/bremen_s-bahn.yaml",
+    "file": "raw/organicmaps/bremen_s-bahn.yaml",
+    "sha256": "5ad8b4636cc6b84179e6e9bbad29a8ab30c8865540dc8117293f79bae4557f16",
+    "bytes": 16186
+  },
+  {
+    "city": "dresden_s-bahn",
+    "country": "germany",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/dresden_s-bahn.yaml",
+    "file": "raw/organicmaps/dresden_s-bahn.yaml",
+    "sha256": "725f116dfa6841bad6d6e549883c3b293b7d8441253d1f12a717b411de7e9f77",
+    "bytes": 12275
+  },
+  {
+    "city": "frankfurt",
+    "country": "germany",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/frankfurt.yaml",
+    "file": "raw/organicmaps/frankfurt.yaml",
+    "sha256": "7a81e19670b9943a7e1eefc4923345024ab9f25dce220c21e4185f4137fc1379",
+    "bytes": 22508
+  },
+  {
+    "city": "hamburg",
+    "country": "germany",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/hamburg.yaml",
+    "file": "raw/organicmaps/hamburg.yaml",
+    "sha256": "f59be350da3c9bbfda959a3d304211c1c72ca9cdb795de6393e3d673db24b73e",
+    "bytes": 17886
+  },
+  {
+    "city": "hamburg_s-bahn",
+    "country": "germany",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/hamburg_s-bahn.yaml",
+    "file": "raw/organicmaps/hamburg_s-bahn.yaml",
+    "sha256": "9de033ec6dcb17dcdf44b668d926fd679bc5bd9b29ba9995a319b444b6b71a4a",
+    "bytes": 18560
+  },
+  {
+    "city": "hannover_s-bahn",
+    "country": "germany",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/hannover_s-bahn.yaml",
+    "file": "raw/organicmaps/hannover_s-bahn.yaml",
+    "sha256": "7f03026c4f5f38b56cf8f83d07ae1564f5596c03e65180efe94bef6013563b1b",
+    "bytes": 22304
+  },
+  {
+    "city": "leipzig_s-bahn",
+    "country": "germany",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/leipzig_s-bahn.yaml",
+    "file": "raw/organicmaps/leipzig_s-bahn.yaml",
+    "sha256": "1de1978d3f9cc203acfdb80a6c24bf46d9cedef514816e710e1a18db1318af0d",
+    "bytes": 43996
+  },
+  {
+    "city": "magdeburg_s-bahn",
+    "country": "germany",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/magdeburg_s-bahn.yaml",
+    "file": "raw/organicmaps/magdeburg_s-bahn.yaml",
+    "sha256": "5432194cb71ff1e8fdefb4712d60b0f0b6cf3711dccd00b13efcf3faa178eba4",
+    "bytes": 4059
+  },
+  {
+    "city": "munich",
+    "country": "germany",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/munich.yaml",
+    "file": "raw/organicmaps/munich.yaml",
+    "sha256": "3b6f56a637f4266f1001537331c0e56ca1cd6019b6dc75dd474636b77f99328d",
+    "bytes": 25362
+  },
+  {
+    "city": "munich_s-bahn",
+    "country": "germany",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/munich_s-bahn.yaml",
+    "file": "raw/organicmaps/munich_s-bahn.yaml",
+    "sha256": "e4fe7cd55be639a540358a2c2719647b6988f29c7cfa3327646bb13c4f6bf54a",
+    "bytes": 36874
+  },
+  {
+    "city": "nuremberg",
+    "country": "germany",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/nuremberg.yaml",
+    "file": "raw/organicmaps/nuremberg.yaml",
+    "sha256": "12be1231e4e7a1e191a106c33f23b871edecec6cd76a1b76ce08b19fd26e10c7",
+    "bytes": 13331
+  },
+  {
+    "city": "nuremberg_s-bahn",
+    "country": "germany",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/nuremberg_s-bahn.yaml",
+    "file": "raw/organicmaps/nuremberg_s-bahn.yaml",
+    "sha256": "177b846152315bf57723c730f5b09feab66e64bff0c9f87800657ad4c29d7cff",
+    "bytes": 29612
+  },
+  {
+    "city": "rhein-ruhr",
+    "country": "germany",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/rhein-ruhr.yaml",
+    "file": "raw/organicmaps/rhein-ruhr.yaml",
+    "sha256": "7f5e66490659ac1ccb18a73bff7a18995569b54a88ff6b3b71561d3067f9007f",
+    "bytes": 60905
+  },
+  {
+    "city": "rhine-main_s-bahn",
+    "country": "germany",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/rhine-main_s-bahn.yaml",
+    "file": "raw/organicmaps/rhine-main_s-bahn.yaml",
+    "sha256": "8fe8d14913a9dcf8ee2e19cac94003a721522cd7f0e4086ada889aa9e8b03021",
+    "bytes": 30401
+  },
+  {
+    "city": "rostock",
+    "country": "germany",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/rostock.yaml",
+    "file": "raw/organicmaps/rostock.yaml",
+    "sha256": "d776477e825f55523c8d9d96f7d5d26a713a76ad0da74b5e17ce04a815bfa1fa",
+    "bytes": 5987
+  },
+  {
+    "city": "stuttgart",
+    "country": "germany",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/stuttgart.yaml",
+    "file": "raw/organicmaps/stuttgart.yaml",
+    "sha256": "6076180be212d4a1a5be02861724249ca1168e2843b505ef2918f46a75982fc4",
+    "bytes": 57229
+  },
+  {
+    "city": "stuttgart_s-bahn",
+    "country": "germany",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/stuttgart_s-bahn.yaml",
+    "file": "raw/organicmaps/stuttgart_s-bahn.yaml",
+    "sha256": "dd116fc23c4fd298ecad4ea11e182122f6461a28514e6d08485ec4b2385db6f6",
+    "bytes": 22722
+  },
+  {
+    "city": "athens",
+    "country": "greece",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/athens.yaml",
+    "file": "raw/organicmaps/athens.yaml",
+    "sha256": "3eeee4c9fdac67a4015e8327af8ba787351c404316c0dfd4c17eddb4e4838cd4",
+    "bytes": 14386
+  },
+  {
+    "city": "thessaloniki_",
+    "country": "greece",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/thessaloniki_.yaml",
+    "file": "raw/organicmaps/thessaloniki_.yaml",
+    "sha256": "49881b81e4935bba50c235a1b87277980ef439daa1a53bcdc4aae29e5f5aecd3",
+    "bytes": 4555
+  },
+  {
+    "city": "budapest",
+    "country": "hungary",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/budapest.yaml",
+    "file": "raw/organicmaps/budapest.yaml",
+    "sha256": "a3d16c7122f2c280cd9de7399da98c7b4773972d9e14584e8cf91d4226b7af3d",
+    "bytes": 8945
+  },
+  {
+    "city": "budapest_hev",
+    "country": "hungary",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/budapest_hev.yaml",
+    "file": "raw/organicmaps/budapest_hev.yaml",
+    "sha256": "ec6eebeb9f63d8cf45f066611329411b6679bcbd51264f67ce8c3ca8e3dc74bd",
+    "bytes": 33695
+  },
+  {
+    "city": "agra",
+    "country": "india",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/agra.yaml",
+    "file": "raw/organicmaps/agra.yaml",
+    "sha256": "e8ff50b52d8b46e0ce131f0b9c8b5f0ec8103881824a2b94a92bdee469ca519c",
+    "bytes": 1117
+  },
+  {
+    "city": "ahmedabad",
+    "country": "india",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/ahmedabad.yaml",
+    "file": "raw/organicmaps/ahmedabad.yaml",
+    "sha256": "28b5ff4bdf6460bd835d88d8824d574e3e452feb99285b26c72103f95cef80ed",
+    "bytes": 7633
+  },
+  {
+    "city": "bangalore",
+    "country": "india",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/bangalore.yaml",
+    "file": "raw/organicmaps/bangalore.yaml",
+    "sha256": "b32db8406f5cb6deb654b3226b6e8926f33376eb57ddee9a8fa30ae683f76a8a",
+    "bytes": 18668
+  },
+  {
+    "city": "bhopal",
+    "country": "india",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/bhopal.yaml",
+    "file": "raw/organicmaps/bhopal.yaml",
+    "sha256": "a91a4b9bc2f0c26964af5e3022eef5b46ecdd9a3fdc621cb88b2ee7a2ca98129",
+    "bytes": 1314
+  },
+  {
+    "city": "chennai",
+    "country": "india",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/chennai.yaml",
+    "file": "raw/organicmaps/chennai.yaml",
+    "sha256": "3158014f5c78d23abb8bc88d44b78fbdbfc56245c3cdd43ef7f99deea5992a11",
+    "bytes": 13942
+  },
+  {
+    "city": "delhi",
+    "country": "india",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/delhi.yaml",
+    "file": "raw/organicmaps/delhi.yaml",
+    "sha256": "cf7b05b6ecb84090189dd76f707eb2a66ea550d216e3317f3021a7f37d54cec5",
+    "bytes": 43777
+  },
+  {
+    "city": "hyderabad",
+    "country": "india",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/hyderabad.yaml",
+    "file": "raw/organicmaps/hyderabad.yaml",
+    "sha256": "1312f261c6dca9cf159beeb65d7940a3807e1b48accb4f0fb99eea693c7f4686",
+    "bytes": 8680
+  },
+  {
+    "city": "indore",
+    "country": "india",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/indore.yaml",
+    "file": "raw/organicmaps/indore.yaml",
+    "sha256": "cd97dace806fd8b94e18847f35e56d4407fe50007e49d8dd75a2c396a8c6fc76",
+    "bytes": 2552
+  },
+  {
+    "city": "jaipur",
+    "country": "india",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/jaipur.yaml",
+    "file": "raw/organicmaps/jaipur.yaml",
+    "sha256": "5c92e030443725bf753da0c4060bad7cb9126d022ead5e5c9deb9805c6fdd19a",
+    "bytes": 1587
+  },
+  {
+    "city": "kanpur",
+    "country": "india",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/kanpur.yaml",
+    "file": "raw/organicmaps/kanpur.yaml",
+    "sha256": "f9ae504f3980567ed78d94480e45ae772f9f82da4f8528cd19b2ba2b7aad9eee",
+    "bytes": 1953
+  },
+  {
+    "city": "kochi",
+    "country": "india",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/kochi.yaml",
+    "file": "raw/organicmaps/kochi.yaml",
+    "sha256": "8e9d0319050355fdafda1b1ab6d39781110d40ae2c4ec64adcee711c7cc052f1",
+    "bytes": 3296
+  },
+  {
+    "city": "kolkata",
+    "country": "india",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/kolkata.yaml",
+    "file": "raw/organicmaps/kolkata.yaml",
+    "sha256": "c5b1161188d422e97adfb8028c4349e2d91cabe33e01678caaacaa10d7aa6587",
+    "bytes": 8478
+  },
+  {
+    "city": "lucknow",
+    "country": "india",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/lucknow.yaml",
+    "file": "raw/organicmaps/lucknow.yaml",
+    "sha256": "5a2ddfda5e2ff88dc73fab55112b56295068cdb14e73e6fea7967f103f085475",
+    "bytes": 3049
+  },
+  {
+    "city": "meerut",
+    "country": "india",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/meerut.yaml",
+    "file": "raw/organicmaps/meerut.yaml",
+    "sha256": "893afc8571ab0e3d69050a516e1f0e6208a021aecbefdf07c50f91e2245eeeda",
+    "bytes": 1676
+  },
+  {
+    "city": "mumbai",
+    "country": "india",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/mumbai.yaml",
+    "file": "raw/organicmaps/mumbai.yaml",
+    "sha256": "a0218cf7d1ad097e027422a024de086ab9f95754a52e614039a87710db27a019",
+    "bytes": 13687
+  },
+  {
+    "city": "nagpur",
+    "country": "india",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/nagpur.yaml",
+    "file": "raw/organicmaps/nagpur.yaml",
+    "sha256": "8d8de9311febaa091267e8f97af3c3455995738621f595eb37a1bd6e63d3e2ec",
+    "bytes": 5784
+  },
+  {
+    "city": "noida",
+    "country": "india",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/noida.yaml",
+    "file": "raw/organicmaps/noida.yaml",
+    "sha256": "19aecb77145c6817088a5c6cd37bc44a104bc12f4084ab2a3c4e9e0df08dc629",
+    "bytes": 3027
+  },
+  {
+    "city": "patna",
+    "country": "india",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/patna.yaml",
+    "file": "raw/organicmaps/patna.yaml",
+    "sha256": "ab7c2309225703cfec5c9d898dec987db3c5b118c22f6be386a624bd3e4b71b6",
+    "bytes": 879
+  },
+  {
+    "city": "pune",
+    "country": "india",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/pune.yaml",
+    "file": "raw/organicmaps/pune.yaml",
+    "sha256": "e525f3e0be467148af6ccfb6fee15759e702ac3a24bfabc63b4ef7352baf7494",
+    "bytes": 7878
+  },
+  {
+    "city": "jakarta",
+    "country": "indonesia",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/jakarta.yaml",
+    "file": "raw/organicmaps/jakarta.yaml",
+    "sha256": "73fbe73eb360855ceef453beeeda16e70e70007be5496a09adf1c36979ad4a2d",
+    "bytes": 7071
+  },
+  {
+    "city": "palembang",
+    "country": "indonesia",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/palembang.yaml",
+    "file": "raw/organicmaps/palembang.yaml",
+    "sha256": "582f5bfd62a75ae1ddc37921dc3415b34ab979c3f6d4eb50d5abf9097207eb44",
+    "bytes": 1722
+  },
+  {
+    "city": "isfahan",
+    "country": "iran",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/isfahan.yaml",
+    "file": "raw/organicmaps/isfahan.yaml",
+    "sha256": "6e057433a5417e0c676cd9f28eb8cc2a19dde4749d7c6d55a1cbdf4ee41b024b",
+    "bytes": 4757
+  },
+  {
+    "city": "karaj",
+    "country": "iran",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/karaj.yaml",
+    "file": "raw/organicmaps/karaj.yaml",
+    "sha256": "ced20ef797d2fcb0c640a281b682744fb4af92485ee33776fdabd8412fa6b039",
+    "bytes": 1286
+  },
+  {
+    "city": "mashhad",
+    "country": "iran",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/mashhad.yaml",
+    "file": "raw/organicmaps/mashhad.yaml",
+    "sha256": "004b54e7e7ac3c4ceca9dccca0e7aa1130c133a83045fea1d466f732e2c9ad5c",
+    "bytes": 9823
+  },
+  {
+    "city": "shiraz",
+    "country": "iran",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/shiraz.yaml",
+    "file": "raw/organicmaps/shiraz.yaml",
+    "sha256": "291cab90b29966f03af865040c920eb26caf83e5c2c4774ab51d5579d98f156b",
+    "bytes": 6816
+  },
+  {
+    "city": "tabriz",
+    "country": "iran",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/tabriz.yaml",
+    "file": "raw/organicmaps/tabriz.yaml",
+    "sha256": "c24b84038af9c23624f044b01d38d9288ed1f90f46fd8c1372566820b16ae8a0",
+    "bytes": 4472
+  },
+  {
+    "city": "tehran",
+    "country": "iran",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/tehran.yaml",
+    "file": "raw/organicmaps/tehran.yaml",
+    "sha256": "8413f59fac232d9663b8f8997f486849c9f5bcbbaadad83a2131adf700625df4",
+    "bytes": 34991
+  },
+  {
+    "city": "dublin",
+    "country": "ireland",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/dublin.yaml",
+    "file": "raw/organicmaps/dublin.yaml",
+    "sha256": "06709801c865d8c0353e4acda38d43a01dc5209680c38ddbd1e54e242a36ba03",
+    "bytes": 6186
+  },
+  {
+    "city": "tel_aviv",
+    "country": "israel",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/tel_aviv.yaml",
+    "file": "raw/organicmaps/tel_aviv.yaml",
+    "sha256": "736a626dee3ae85478ddc299570b480abd7ae6aba42345f37c340f99cd7b4084",
+    "bytes": 8239
+  },
+  {
+    "city": "brescia",
+    "country": "italy",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/brescia.yaml",
+    "file": "raw/organicmaps/brescia.yaml",
+    "sha256": "754365af9a52a8042b6c8f83de38d2785b1d5939f0ebbe5ca5280ba11c04c636",
+    "bytes": 2242
+  },
+  {
+    "city": "catania",
+    "country": "italy",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/catania.yaml",
+    "file": "raw/organicmaps/catania.yaml",
+    "sha256": "f4fe0832dd616a08efe6f78f7b67aba580859bfa0aa6339aef6b81a4204e5c39",
+    "bytes": 1537
+  },
+  {
+    "city": "genoa",
+    "country": "italy",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/genoa.yaml",
+    "file": "raw/organicmaps/genoa.yaml",
+    "sha256": "305e2b2e07ed27efabd240afc8040f61a6766c9e799241234ce535278f36bc6e",
+    "bytes": 1129
+  },
+  {
+    "city": "milan",
+    "country": "italy",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/milan.yaml",
+    "file": "raw/organicmaps/milan.yaml",
+    "sha256": "d00c794db47ebb843174c2cddbf69ce929387826bc57a6c0982c61ad54fbda88",
+    "bytes": 21843
+  },
+  {
+    "city": "naples",
+    "country": "italy",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/naples.yaml",
+    "file": "raw/organicmaps/naples.yaml",
+    "sha256": "714968dedc44df1b86b0657aa56f7bc6f27a3f7f25fbfc71d4f66514fa31f3b2",
+    "bytes": 29637
+  },
+  {
+    "city": "rome",
+    "country": "italy",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/rome.yaml",
+    "file": "raw/organicmaps/rome.yaml",
+    "sha256": "aa52725c726e3dce66959890514117e3c916bec77ff5f1618fb462091f2104f2",
+    "bytes": 19722
+  },
+  {
+    "city": "rome_-_leonardo_express",
+    "country": "italy",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/rome_-_leonardo_express.yaml",
+    "file": "raw/organicmaps/rome_-_leonardo_express.yaml",
+    "sha256": "2182941e871818521b9db71fca48310a03e37c4bbc1982f16297df5a302a6839",
+    "bytes": 487
+  },
+  {
+    "city": "turin",
+    "country": "italy",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/turin.yaml",
+    "file": "raw/organicmaps/turin.yaml",
+    "sha256": "0ba99feaebb0ce5f14cc1d1a3ebd9240a20f7415412ec6773a02e130f3bd3328",
+    "bytes": 2871
+  },
+  {
+    "city": "chiba",
+    "country": "japan",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/chiba.yaml",
+    "file": "raw/organicmaps/chiba.yaml",
+    "sha256": "45998dbcb1c6427cb1421262360cf551eb1a29535d468af3942c206f16ecf697",
+    "bytes": 2913
+  },
+  {
+    "city": "chiba_-_toyo",
+    "country": "japan",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/chiba_-_toyo.yaml",
+    "file": "raw/organicmaps/chiba_-_toyo.yaml",
+    "sha256": "b5372fe3fd4464334908cf5b9800579ce2c676527e39170fa2723e4be31f39b1",
+    "bytes": 1344
+  },
+  {
+    "city": "chiba_-_yukarigaoka",
+    "country": "japan",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/chiba_-_yukarigaoka.yaml",
+    "file": "raw/organicmaps/chiba_-_yukarigaoka.yaml",
+    "sha256": "41cb7dccf1f284e15fb5e7600e52718c871dcff96ebecc1de2e159801f2c8b2e",
+    "bytes": 1194
+  },
+  {
+    "city": "fukuoka",
+    "country": "japan",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/fukuoka.yaml",
+    "file": "raw/organicmaps/fukuoka.yaml",
+    "sha256": "73468b9da7c6246b360231bf385069b953165291106321c0d89e260e3373a288",
+    "bytes": 4829
+  },
+  {
+    "city": "hiroshima",
+    "country": "japan",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/hiroshima.yaml",
+    "file": "raw/organicmaps/hiroshima.yaml",
+    "sha256": "f33f16d3e89be591315db0a5a74284feb01c79d05554c763ffabd7f7a46fe93c",
+    "bytes": 2635
+  },
+  {
+    "city": "kamakura-enoshima",
+    "country": "japan",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/kamakura-enoshima.yaml",
+    "file": "raw/organicmaps/kamakura-enoshima.yaml",
+    "sha256": "8407f7679f4cf73691081a002975e725ebc433daaa2c25fe366896121a090871",
+    "bytes": 1220
+  },
+  {
+    "city": "kanazawa",
+    "country": "japan",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/kanazawa.yaml",
+    "file": "raw/organicmaps/kanazawa.yaml",
+    "sha256": "79479ca2e85969d9a58d68bc3bf01432047602b757a992fea9d16bbf9701ac44",
+    "bytes": 2033
+  },
+  {
+    "city": "kitakyushu",
+    "country": "japan",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/kitakyushu.yaml",
+    "file": "raw/organicmaps/kitakyushu.yaml",
+    "sha256": "5db3118a26ecb963683c4a55720a6c203d6193decbe426fe660c41b040ec612b",
+    "bytes": 1735
+  },
+  {
+    "city": "kobe",
+    "country": "japan",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/kobe.yaml",
+    "file": "raw/organicmaps/kobe.yaml",
+    "sha256": "0cdf5e792106849bf8681c02539db2996c51d83a138b1858273e6eb4b9cc6cc3",
+    "bytes": 3869
+  },
+  {
+    "city": "kobe_new_transit",
+    "country": "japan",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/kobe_new_transit.yaml",
+    "file": "raw/organicmaps/kobe_new_transit.yaml",
+    "sha256": "c1f02359d9a056950cc4e4d0f44664502d168b6e94ae1093c9b779e51af5576c",
+    "bytes": 3132
+  },
+  {
+    "city": "kyoto",
+    "country": "japan",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/kyoto.yaml",
+    "file": "raw/organicmaps/kyoto.yaml",
+    "sha256": "1a38f63598c87433a84f9073864191d69188563b93e9bc9d7a56b7b1f1ce1357",
+    "bytes": 6771
+  },
+  {
+    "city": "matsuyama",
+    "country": "japan",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/matsuyama.yaml",
+    "file": "raw/organicmaps/matsuyama.yaml",
+    "sha256": "e61754893f72fa62c64b295d3c1265e99e0c6d186e1d998182c60f1322c3b036",
+    "bytes": 4588
+  },
+  {
+    "city": "nagoya",
+    "country": "japan",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/nagoya.yaml",
+    "file": "raw/organicmaps/nagoya.yaml",
+    "sha256": "08e45e1f7aee18d5861cb0ef3e88189b3310ff873bc216608bbf096f3d48b11d",
+    "bytes": 19656
+  },
+  {
+    "city": "okinawa",
+    "country": "japan",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/okinawa.yaml",
+    "file": "raw/organicmaps/okinawa.yaml",
+    "sha256": "b98027c95ed96dc0a8f423dae3ae54c0bc51f83592b10e0f94d8b9c99df6d503",
+    "bytes": 2483
+  },
+  {
+    "city": "osaka",
+    "country": "japan",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/osaka.yaml",
+    "file": "raw/organicmaps/osaka.yaml",
+    "sha256": "c2051f3577250146b11124da322be000ec67ee113d259bb7245a60e2e3ed71b8",
+    "bytes": 29238
+  },
+  {
+    "city": "osaka_-_rapit",
+    "country": "japan",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/osaka_-_rapit.yaml",
+    "file": "raw/organicmaps/osaka_-_rapit.yaml",
+    "sha256": "5111b2091c8b708e1504954b7cf0f52e5e7ba50e6c94e6895e0e3a4cac669ee7",
+    "bytes": 1640
+  },
+  {
+    "city": "saitama",
+    "country": "japan",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/saitama.yaml",
+    "file": "raw/organicmaps/saitama.yaml",
+    "sha256": "7862604626524732bf6130840da10fb7c75289df442a2bcd0d629b0064927c3e",
+    "bytes": 1188
+  },
+  {
+    "city": "saitama_-_ina",
+    "country": "japan",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/saitama_-_ina.yaml",
+    "file": "raw/organicmaps/saitama_-_ina.yaml",
+    "sha256": "1eddb2e8979a312974452db0dc9d3d5b9b44ae9c77631c2c5c834a7627970aab",
+    "bytes": 1634
+  },
+  {
+    "city": "sapporo",
+    "country": "japan",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/sapporo.yaml",
+    "file": "raw/organicmaps/sapporo.yaml",
+    "sha256": "54a279e35b694f7bcafb582c25047c7516f3de0f3cf281a7aaa6b5de62cbb3ee",
+    "bytes": 6529
+  },
+  {
+    "city": "sendai",
+    "country": "japan",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/sendai.yaml",
+    "file": "raw/organicmaps/sendai.yaml",
+    "sha256": "2d2f4f0be0d62c87c0bee40d9f658dcecbe13432ff3e658a85f3a85be44c630e",
+    "bytes": 4029
+  },
+  {
+    "city": "tokyo",
+    "country": "japan",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/tokyo.yaml",
+    "file": "raw/organicmaps/tokyo.yaml",
+    "sha256": "e973c8236089cb70600c3a34342e288dcf397a2564cf0042a0ddd198acda1980",
+    "bytes": 73485
+  },
+  {
+    "city": "tokyo_-_haneda_monorail",
+    "country": "japan",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/tokyo_-_haneda_monorail.yaml",
+    "file": "raw/organicmaps/tokyo_-_haneda_monorail.yaml",
+    "sha256": "76ed220739d23a368ff4c214e44e14d7bf44fa2c96bdc30a0434c2a26aa29a19",
+    "bytes": 3132
+  },
+  {
+    "city": "tokyo_-_keio_new_line",
+    "country": "japan",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/tokyo_-_keio_new_line.yaml",
+    "file": "raw/organicmaps/tokyo_-_keio_new_line.yaml",
+    "sha256": "007a03513742c8de5f243ca67bf5919d886c6e87abb5b4814fd34566b7a9ce04",
+    "bytes": 695
+  },
+  {
+    "city": "tokyo_-_meguro_line",
+    "country": "japan",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/tokyo_-_meguro_line.yaml",
+    "file": "raw/organicmaps/tokyo_-_meguro_line.yaml",
+    "sha256": "5151ec8cc15d1c93e71c2daf5cb9db7087955d4151b57a7c27cc2e3c2a89d570",
+    "bytes": 2292
+  },
+  {
+    "city": "tokyo_-_nippori-toneri_liner",
+    "country": "japan",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/tokyo_-_nippori-toneri_liner.yaml",
+    "file": "raw/organicmaps/tokyo_-_nippori-toneri_liner.yaml",
+    "sha256": "3c71273c73783218c4a9bd723e4a50ecf8c05f3481e653378cd898114c9e4739",
+    "bytes": 1856
+  },
+  {
+    "city": "tokyo_-_rinkai",
+    "country": "japan",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/tokyo_-_rinkai.yaml",
+    "file": "raw/organicmaps/tokyo_-_rinkai.yaml",
+    "sha256": "b58911128407349caeb626a8309e0bcf8f933f368fb5ff8294fc7502f058bf9c",
+    "bytes": 1272
+  },
+  {
+    "city": "tokyo_-_seibu_yurakucho-ikebukuro",
+    "country": "japan",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/tokyo_-_seibu_yurakucho-ikebukuro.yaml",
+    "file": "raw/organicmaps/tokyo_-_seibu_yurakucho-ikebukuro.yaml",
+    "sha256": "a75091dca03f7f8f2b350d320c8943f175098ecbf2fe434d06bc76454475579d",
+    "bytes": 2936
+  },
+  {
+    "city": "tokyo_-_skyliner",
+    "country": "japan",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/tokyo_-_skyliner.yaml",
+    "file": "raw/organicmaps/tokyo_-_skyliner.yaml",
+    "sha256": "1b3f0566d8b432ba9e117e563485e9b7c20bd7db3345f0d86e20e8c86fc12e77",
+    "bytes": 745
+  },
+  {
+    "city": "tokyo_-_skytree_line",
+    "country": "japan",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/tokyo_-_skytree_line.yaml",
+    "file": "raw/organicmaps/tokyo_-_skytree_line.yaml",
+    "sha256": "969398de4bce6bf1fede2d56464e329bb38adcae911a3fe82417e5bcd5583237",
+    "bytes": 5554
+  },
+  {
+    "city": "tokyo_-_tama_monorail",
+    "country": "japan",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/tokyo_-_tama_monorail.yaml",
+    "file": "raw/organicmaps/tokyo_-_tama_monorail.yaml",
+    "sha256": "e2f701c1cd0e36c7c3705eb53e0ebfe35aa347499714bcf2b9b4244fac2300d7",
+    "bytes": 2637
+  },
+  {
+    "city": "tokyo_-_toei",
+    "country": "japan",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/tokyo_-_toei.yaml",
+    "file": "raw/organicmaps/tokyo_-_toei.yaml",
+    "sha256": "1233dc02d51bfd52454e3d8328772c46845e6677d40f966a7122aa4bc2376922",
+    "bytes": 18162
+  },
+  {
+    "city": "tokyo_-_tsukuba_express",
+    "country": "japan",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/tokyo_-_tsukuba_express.yaml",
+    "file": "raw/organicmaps/tokyo_-_tsukuba_express.yaml",
+    "sha256": "0e7bc8d4cff7b97e1b11b59cc075bcc48df576f7dff45e33289ac7dc4c443994",
+    "bytes": 2904
+  },
+  {
+    "city": "tokyo_-_yurikamome",
+    "country": "japan",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/tokyo_-_yurikamome.yaml",
+    "file": "raw/organicmaps/tokyo_-_yurikamome.yaml",
+    "sha256": "b62413c6e8b306ff6883520188ee841db8872a757cd2572b1c6a8039c7673aaf",
+    "bytes": 2322
+  },
+  {
+    "city": "yokohama",
+    "country": "japan",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/yokohama.yaml",
+    "file": "raw/organicmaps/yokohama.yaml",
+    "sha256": "80b73a87f041bc98266831c13dcaff00d69febd8099ecae272168b90852b9d54",
+    "bytes": 6609
+  },
+  {
+    "city": "yokohama_-_denentoshi",
+    "country": "japan",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/yokohama_-_denentoshi.yaml",
+    "file": "raw/organicmaps/yokohama_-_denentoshi.yaml",
+    "sha256": "e01d8920d9da5a0c1e7950a8f6b5b8dbfd3db57862408d4b0d6a1c3842bcc73c",
+    "bytes": 3537
+  },
+  {
+    "city": "yokohama_-_minatomirai",
+    "country": "japan",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/yokohama_-_minatomirai.yaml",
+    "file": "raw/organicmaps/yokohama_-_minatomirai.yaml",
+    "sha256": "3cfa0492fd7176f21d456f0601fedccc5c2ca12dc3086bd236573ddf7d48c5de",
+    "bytes": 3648
+  },
+  {
+    "city": "almaty",
+    "country": "kazakhstan",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/almaty.yaml",
+    "file": "raw/organicmaps/almaty.yaml",
+    "sha256": "0e46641def6bf0e42e53aec60ab2e478bbe9dc52983c69d66f0fb28326cfc3a6",
+    "bytes": 1945
+  },
+  {
+    "city": "astana",
+    "country": "kazakhstan",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/astana.yaml",
+    "file": "raw/organicmaps/astana.yaml",
+    "sha256": "00777ecb5c5ec6166af52be41fe0624158e6dad74feb4a9ddca23901e5c77cea",
+    "bytes": 3075
+  },
+  {
+    "city": "kuala_lumpur",
+    "country": "malaysia",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/kuala_lumpur.yaml",
+    "file": "raw/organicmaps/kuala_lumpur.yaml",
+    "sha256": "2b02a44ca433dfa15e839b31b4e9aaad964a9958ce5d288810001034239c41be",
+    "bytes": 26800
+  },
+  {
+    "city": "mauritius",
+    "country": "mauritius",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/mauritius.yaml",
+    "file": "raw/organicmaps/mauritius.yaml",
+    "sha256": "e1634997a9eea39f4ae0074c2542d54eb89007542bb0d9ca9c80fbcd84c2f1e1",
+    "bytes": 3511
+  },
+  {
+    "city": "guadalajara",
+    "country": "mexico",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/guadalajara.yaml",
+    "file": "raw/organicmaps/guadalajara.yaml",
+    "sha256": "2450adc15e1c255821d7a1a1fe41f21fdc79e2ddffbf232fbbeeade1e4ac5bbb",
+    "bytes": 8246
+  },
+  {
+    "city": "mexico_city",
+    "country": "mexico",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/mexico_city.yaml",
+    "file": "raw/organicmaps/mexico_city.yaml",
+    "sha256": "5991bcb8eb677ca85df4ffe59aaa3d8de84d3eaa095371e0db51cf61abfe572a",
+    "bytes": 32451
+  },
+  {
+    "city": "monterrey",
+    "country": "mexico",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/monterrey.yaml",
+    "file": "raw/organicmaps/monterrey.yaml",
+    "sha256": "3e9f5540e903a62fcbdf43327cfd6a2ba192b044a9e7e0fd9031b3416927d4a9",
+    "bytes": 5652
+  },
+  {
+    "city": "amsterdam",
+    "country": "netherlands",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/amsterdam.yaml",
+    "file": "raw/organicmaps/amsterdam.yaml",
+    "sha256": "0da2b608c1e7899989813dcec7465075413a1401e2a877f1acb902e96635deef",
+    "bytes": 9443
+  },
+  {
+    "city": "rotterdam",
+    "country": "netherlands",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/rotterdam.yaml",
+    "file": "raw/organicmaps/rotterdam.yaml",
+    "sha256": "91a9596ad7e31d2e531cb0312b37912cd5812b7dcd58e774966283fbbb82d397",
+    "bytes": 17205
+  },
+  {
+    "city": "abuja",
+    "country": "nigeria",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/abuja.yaml",
+    "file": "raw/organicmaps/abuja.yaml",
+    "sha256": "22de7ba25187ec1379f5a0efc18087d7396efc84a2790c7af830f3e25b18d601",
+    "bytes": 1810
+  },
+  {
+    "city": "lagos",
+    "country": "nigeria",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/lagos.yaml",
+    "file": "raw/organicmaps/lagos.yaml",
+    "sha256": "49a510962b09eb6d1c68dc9281b6703dee3d97765f5c3ca00a17b3d195718e52",
+    "bytes": 769
+  },
+  {
+    "city": "pyongyang",
+    "country": "north-korea",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/pyongyang.yaml",
+    "file": "raw/organicmaps/pyongyang.yaml",
+    "sha256": "564606d0b2e68c3ca73e02d28416fea62949529f1421526da57dda3844c6ef53",
+    "bytes": 2145
+  },
+  {
+    "city": "bergen",
+    "country": "norway",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/bergen.yaml",
+    "file": "raw/organicmaps/bergen.yaml",
+    "sha256": "26e973a04835fc31ee9a2b0f080713e0585400534731b675f83eece702e944bf",
+    "bytes": 4689
+  },
+  {
+    "city": "oslo",
+    "country": "norway",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/oslo.yaml",
+    "file": "raw/organicmaps/oslo.yaml",
+    "sha256": "385065d653e8b500829cc59c3a2f863ff5aa150797b2749a9b35aca4ea20fa23",
+    "bytes": 21282
+  },
+  {
+    "city": "lahore",
+    "country": "pakistan",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/lahore.yaml",
+    "file": "raw/organicmaps/lahore.yaml",
+    "sha256": "ed70d4da0f0a3fc69cb86188e075bcac5f2fea9e288915d01ce9ec9a7a8cf0bf",
+    "bytes": 3990
+  },
+  {
+    "city": "panama_city",
+    "country": "panama",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/panama_city.yaml",
+    "file": "raw/organicmaps/panama_city.yaml",
+    "sha256": "064b9a56d8039db476bb6aadfc5d4af0143e9b70726bc43066631ed7982f936a",
+    "bytes": 4716
+  },
+  {
+    "city": "lima",
+    "country": "peru",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/lima.yaml",
+    "file": "raw/organicmaps/lima.yaml",
+    "sha256": "ad720250b2ba73ef0900fe30b821a44bdbb5c938d27aa57625cdf41f0edc153e",
+    "bytes": 4597
+  },
+  {
+    "city": "manila",
+    "country": "philippines",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/manila.yaml",
+    "file": "raw/organicmaps/manila.yaml",
+    "sha256": "6ad2bbc5f250d54b8c3f356f12209df62e551f5a3b00a5a85d39715833a7827c",
+    "bytes": 8360
+  },
+  {
+    "city": "warsaw",
+    "country": "poland",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/warsaw.yaml",
+    "file": "raw/organicmaps/warsaw.yaml",
+    "sha256": "d5cbab376dfb1a7515e0d81fec66fc633e64f95cec679f5ed0a77e1cb5c8fbcc",
+    "bytes": 20705
+  },
+  {
+    "city": "lisbon",
+    "country": "portugal",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/lisbon.yaml",
+    "file": "raw/organicmaps/lisbon.yaml",
+    "sha256": "a96f33bc9ea9938a4c771a2cfc09327fac82d3a0cbd918c51941bc2847460757",
+    "bytes": 12029
+  },
+  {
+    "city": "porto",
+    "country": "portugal",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/porto.yaml",
+    "file": "raw/organicmaps/porto.yaml",
+    "sha256": "a2442fe12f44c6d924ae7fc33d5069fe92edbc9b32159bc764c2a7b7e7ac43de",
+    "bytes": 21287
+  },
+  {
+    "city": "doha",
+    "country": "qatar",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/doha.yaml",
+    "file": "raw/organicmaps/doha.yaml",
+    "sha256": "1834f42380901cffd1dfedf5b1c472f9c816720702fa6df4389ac8bea926c0a9",
+    "bytes": 7904
+  },
+  {
+    "city": "bucharest",
+    "country": "romania",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/bucharest.yaml",
+    "file": "raw/organicmaps/bucharest.yaml",
+    "sha256": "ab457aee778119f529180974dce22d80869f7fd158cec572ac28afdd1cba897f",
+    "bytes": 10869
+  },
+  {
+    "city": "kazan",
+    "country": "russia",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/kazan.yaml",
+    "file": "raw/organicmaps/kazan.yaml",
+    "sha256": "779516a25a16113892889015634a9378c3d8995721efa85cfcc5cc08beee61d4",
+    "bytes": 2112
+  },
+  {
+    "city": "moscow",
+    "country": "russia",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/moscow.yaml",
+    "file": "raw/organicmaps/moscow.yaml",
+    "sha256": "66134c3db4ba69dc8a19fb32c3c93883bc01e0edaa62016021fe46ce71bb428c",
+    "bytes": 103813
+  },
+  {
+    "city": "moscow_-_aeroexpress",
+    "country": "russia",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/moscow_-_aeroexpress.yaml",
+    "file": "raw/organicmaps/moscow_-_aeroexpress.yaml",
+    "sha256": "a9fdbe478f9aef9fce1cb05459d88f03e10c74807004a8b93c764ad2719a719d",
+    "bytes": 4337
+  },
+  {
+    "city": "nizhny_novgorod",
+    "country": "russia",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/nizhny_novgorod.yaml",
+    "file": "raw/organicmaps/nizhny_novgorod.yaml",
+    "sha256": "8b6e3871445f5be3749fe3496d24ee8e5246640e341cabac9c02841c8cc9c3b8",
+    "bytes": 3133
+  },
+  {
+    "city": "novosibirsk",
+    "country": "russia",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/novosibirsk.yaml",
+    "file": "raw/organicmaps/novosibirsk.yaml",
+    "sha256": "191dcd630663cbc859c0cf100ea7ba76ac712de57f15cee4ae7520e5ada84f34",
+    "bytes": 3079
+  },
+  {
+    "city": "saint_petersburg",
+    "country": "russia",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/saint_petersburg.yaml",
+    "file": "raw/organicmaps/saint_petersburg.yaml",
+    "sha256": "7779f97b3e75cc92529f6ceae3cf7ffcbbf970f3f50474e24d2cbbb3395ae468",
+    "bytes": 15039
+  },
+  {
+    "city": "samara",
+    "country": "russia",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/samara.yaml",
+    "file": "raw/organicmaps/samara.yaml",
+    "sha256": "068c98e3d5887e2cf60d009721921db3f9c72cc929d79908e970110865257b20",
+    "bytes": 1722
+  },
+  {
+    "city": "volgograd",
+    "country": "russia",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/volgograd.yaml",
+    "file": "raw/organicmaps/volgograd.yaml",
+    "sha256": "0b1035527f9c96e38cf3397630acb25c8c447e951ab76319ed09bfdeebab220d",
+    "bytes": 7937
+  },
+  {
+    "city": "yekaterinburg",
+    "country": "russia",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/yekaterinburg.yaml",
+    "file": "raw/organicmaps/yekaterinburg.yaml",
+    "sha256": "3dfc16fdf5e74e56458e04a2d4b91bd78bbada49aee4cd25000cdb6d23cecc26",
+    "bytes": 1842
+  },
+  {
+    "city": "mecca",
+    "country": "saudi-arabia",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/mecca.yaml",
+    "file": "raw/organicmaps/mecca.yaml",
+    "sha256": "dbb459be27c48a9cefced8f6842c0b8dfc34c9010b09803d38990b5c99748389",
+    "bytes": 2046
+  },
+  {
+    "city": "riyadh",
+    "country": "saudi-arabia",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/riyadh.yaml",
+    "file": "raw/organicmaps/riyadh.yaml",
+    "sha256": "77d880d05f5f8b7bf22e982d926b18cf593977825b866ec486d288f80814f676",
+    "bytes": 17498
+  },
+  {
+    "city": "dakar",
+    "country": "senegal",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/dakar.yaml",
+    "file": "raw/organicmaps/dakar.yaml",
+    "sha256": "0bf02184af91ad6689589f68c45d6ae2f1c7a113f9f6b0d25ab40ca1eed00acf",
+    "bytes": 1831
+  },
+  {
+    "city": "singapore",
+    "country": "singapore",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/singapore.yaml",
+    "file": "raw/organicmaps/singapore.yaml",
+    "sha256": "9223be166cd726f45b90a45926ae78c3a87daf6bf9969cbcdcaf9ae33b2c543c",
+    "bytes": 32878
+  },
+  {
+    "city": "cape_town",
+    "country": "south-africa",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/cape_town.yaml",
+    "file": "raw/organicmaps/cape_town.yaml",
+    "sha256": "ccb2d9932df5ac4da81fe9bf536cce8d91bfc20883459e5019c804480f2329d7",
+    "bytes": 26974
+  },
+  {
+    "city": "durban",
+    "country": "south-africa",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/durban.yaml",
+    "file": "raw/organicmaps/durban.yaml",
+    "sha256": "62754b6a89e9a20760b83fb0c46c5fd820a6590717d2bbba03a5a343e01f0125",
+    "bytes": 17294
+  },
+  {
+    "city": "eastern_cape",
+    "country": "south-africa",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/eastern_cape.yaml",
+    "file": "raw/organicmaps/eastern_cape.yaml",
+    "sha256": "5288b5ba78a71a34ef15edcab202e600e1253e89b3a9f63841c770b03a4c5c05",
+    "bytes": 3513
+  },
+  {
+    "city": "johannesburg_-_gautrain",
+    "country": "south-africa",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/johannesburg_-_gautrain.yaml",
+    "file": "raw/organicmaps/johannesburg_-_gautrain.yaml",
+    "sha256": "5dd1d34636835c3da5a39fc99dbc9402e8187596207e2b4a55fe52daa4fec653",
+    "bytes": 2238
+  },
+  {
+    "city": "busan",
+    "country": "south-korea",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/busan.yaml",
+    "file": "raw/organicmaps/busan.yaml",
+    "sha256": "6a3ccd8eea7b068efd039c02274a985e016a7d8739bc8b7b1ff4fac53a6574c9",
+    "bytes": 18879
+  },
+  {
+    "city": "daegu",
+    "country": "south-korea",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/daegu.yaml",
+    "file": "raw/organicmaps/daegu.yaml",
+    "sha256": "358d9173234513a992d2e8d0ba7933d41ca63eb015fdb06983f7a2844d1c1ab8",
+    "bytes": 11422
+  },
+  {
+    "city": "daejeon",
+    "country": "south-korea",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/daejeon.yaml",
+    "file": "raw/organicmaps/daejeon.yaml",
+    "sha256": "d819097137def829919e06a70ab108c6ef36ba6b351d2d2ba770593679b37d78",
+    "bytes": 2733
+  },
+  {
+    "city": "gwangju",
+    "country": "south-korea",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/gwangju.yaml",
+    "file": "raw/organicmaps/gwangju.yaml",
+    "sha256": "79511b469e4db204c03ce35706854d5b95eb4bf9aa86885700f654ba6b5121be",
+    "bytes": 2663
+  },
+  {
+    "city": "incheon",
+    "country": "south-korea",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/incheon.yaml",
+    "file": "raw/organicmaps/incheon.yaml",
+    "sha256": "944481be571474b106dbd6c7644bb094a246dfa3c3db49977eb5d7b4e8c8f248",
+    "bytes": 8070
+  },
+  {
+    "city": "incheon_-_airport",
+    "country": "south-korea",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/incheon_-_airport.yaml",
+    "file": "raw/organicmaps/incheon_-_airport.yaml",
+    "sha256": "e3f66fcd8a319aaa00ad2c0ac67878589e0e399c1fc778b81e1ac9f61313908d",
+    "bytes": 1055
+  },
+  {
+    "city": "seoul",
+    "country": "south-korea",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/seoul.yaml",
+    "file": "raw/organicmaps/seoul.yaml",
+    "sha256": "3c2405e0060c22386296a3d629657e9ee775b26bb75d6f3b10e7214547c7676f",
+    "bytes": 238222
+  },
+  {
+    "city": "barcelona",
+    "country": "spain",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/barcelona.yaml",
+    "file": "raw/organicmaps/barcelona.yaml",
+    "sha256": "0912ec8da50dcf3e936a9eea58099458d4d8b720d81a0547fe7d77f0fb31cf45",
+    "bytes": 29484
+  },
+  {
+    "city": "bilbao",
+    "country": "spain",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/bilbao.yaml",
+    "file": "raw/organicmaps/bilbao.yaml",
+    "sha256": "32e911432bbc281d69cfb63aca0c0e0c648d0af0f965bc4f7b45177fed12b48f",
+    "bytes": 10645
+  },
+  {
+    "city": "cadiz",
+    "country": "spain",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/cadiz.yaml",
+    "file": "raw/organicmaps/cadiz.yaml",
+    "sha256": "a64a623045d7eea4e70aa7e4cdcde64b4fab45be501384b15f60fb4a025646c8",
+    "bytes": 6681
+  },
+  {
+    "city": "madrid",
+    "country": "spain",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/madrid.yaml",
+    "file": "raw/organicmaps/madrid.yaml",
+    "sha256": "0f5c306b100fdee929a93113defb9d0f721b627c85e2993535a0e91c3f173dcd",
+    "bytes": 47498
+  },
+  {
+    "city": "mlaga",
+    "country": "spain",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/mlaga.yaml",
+    "file": "raw/organicmaps/mlaga.yaml",
+    "sha256": "e0206b46c4caeb3fc4dbfd509f17424d5f0284239bf948810a2753627fae5e4d",
+    "bytes": 2991
+  },
+  {
+    "city": "palma",
+    "country": "spain",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/palma.yaml",
+    "file": "raw/organicmaps/palma.yaml",
+    "sha256": "3c70b31e4ebc7b08dd5b99a5cf49d076300fa094b21a32ecf186719a10a9aceb",
+    "bytes": 3080
+  },
+  {
+    "city": "seville",
+    "country": "spain",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/seville.yaml",
+    "file": "raw/organicmaps/seville.yaml",
+    "sha256": "c7f29de37f03c1f411ecbf682ed1fe074a6d21ddbfe08648f64a1b1b9c854b96",
+    "bytes": 2843
+  },
+  {
+    "city": "valencia",
+    "country": "spain",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/valencia.yaml",
+    "file": "raw/organicmaps/valencia.yaml",
+    "sha256": "fb79ddfb8b02d7db17b4478b3b8e86c37e3444a62e0dc5c72299a3755a85dd22",
+    "bytes": 18329
+  },
+  {
+    "city": "stockholm",
+    "country": "sweden",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/stockholm.yaml",
+    "file": "raw/organicmaps/stockholm.yaml",
+    "sha256": "cc057cb0263e2634bfa43e445969e0ed68fc18e8b4e50dfd1f774cf54659cb95",
+    "bytes": 34503
+  },
+  {
+    "city": "geneva",
+    "country": "switzerland",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/geneva.yaml",
+    "file": "raw/organicmaps/geneva.yaml",
+    "sha256": "a3d0d49fd663d3b5b112cbae8b6363f2e81d4830f9d4fc90830da49ccd91324e",
+    "bytes": 13752
+  },
+  {
+    "city": "lausanne",
+    "country": "switzerland",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/lausanne.yaml",
+    "file": "raw/organicmaps/lausanne.yaml",
+    "sha256": "f1d620801d5e6db0f80a61aca9fa6f77da9e946f0696d3309e633a6fa294784b",
+    "bytes": 4214
+  },
+  {
+    "city": "kaohsiung",
+    "country": "taiwan",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/kaohsiung.yaml",
+    "file": "raw/organicmaps/kaohsiung.yaml",
+    "sha256": "9fa35e9f3ed029d674a2aeea1dfa533c8d3bb4a85878312756247d8527737430",
+    "bytes": 10200
+  },
+  {
+    "city": "taichung",
+    "country": "taiwan",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/taichung.yaml",
+    "file": "raw/organicmaps/taichung.yaml",
+    "sha256": "deb2031c6ea5d69a556bec7210b7e86b9cd575d7714eaf51996f628c00950370",
+    "bytes": 2339
+  },
+  {
+    "city": "taipei",
+    "country": "taiwan",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/taipei.yaml",
+    "file": "raw/organicmaps/taipei.yaml",
+    "sha256": "1131f6e92146eb33dfe3959605a26527729803a7315546a3cbb4b3053bd022ab",
+    "bytes": 25761
+  },
+  {
+    "city": "taoyuan",
+    "country": "taiwan",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/taoyuan.yaml",
+    "file": "raw/organicmaps/taoyuan.yaml",
+    "sha256": "9f39e7e7abc82534e6b2f2bf45377ee5247d0d684fe66f0692de745a35b4c714",
+    "bytes": 4676
+  },
+  {
+    "city": "bangkok",
+    "country": "thailand",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/bangkok.yaml",
+    "file": "raw/organicmaps/bangkok.yaml",
+    "sha256": "d4b3568d6d528f4e96460bb1187fb67e0139bd746579e397502766bbe1e39385",
+    "bytes": 26733
+  },
+  {
+    "city": "bangkok_-_airport",
+    "country": "thailand",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/bangkok_-_airport.yaml",
+    "file": "raw/organicmaps/bangkok_-_airport.yaml",
+    "sha256": "899aacfccba2d4ae878e9a24395bec0a50e74fcf4a7fc17c57eb5dff3b204c1d",
+    "bytes": 1809
+  },
+  {
+    "city": "bangkok_-_skytrain",
+    "country": "thailand",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/bangkok_-_skytrain.yaml",
+    "file": "raw/organicmaps/bangkok_-_skytrain.yaml",
+    "sha256": "463fbf23d9b27fd4895c1099ade6df11fb879ea886cc17b5ec30709426693d9e",
+    "bytes": 14110
+  },
+  {
+    "city": "tunis",
+    "country": "tunisia",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/tunis.yaml",
+    "file": "raw/organicmaps/tunis.yaml",
+    "sha256": "915feca15feeb04394029d9a6c1148b6936f65ba80ed8ff89295d6c69dafca8a",
+    "bytes": 17228
+  },
+  {
+    "city": "adana",
+    "country": "turkey",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/adana.yaml",
+    "file": "raw/organicmaps/adana.yaml",
+    "sha256": "6d483cefd58883c0ce14c2ca894360dc270d064824472bcda09d79f89536a081",
+    "bytes": 1734
+  },
+  {
+    "city": "ankara",
+    "country": "turkey",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/ankara.yaml",
+    "file": "raw/organicmaps/ankara.yaml",
+    "sha256": "719fa39a0113fe190c88fa235b0ae20d5cd4d9f224c4de77887c234d9c1796e4",
+    "bytes": 11486
+  },
+  {
+    "city": "bursa",
+    "country": "turkey",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/bursa.yaml",
+    "file": "raw/organicmaps/bursa.yaml",
+    "sha256": "4980a4ce14ece23aa846c4757d2dba8d261f41ea424f06768aca3832a1682c2c",
+    "bytes": 7323
+  },
+  {
+    "city": "gaziantep",
+    "country": "turkey",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/gaziantep.yaml",
+    "file": "raw/organicmaps/gaziantep.yaml",
+    "sha256": "ae93a8ae7a12248c131e5a60815e6a5c26fe9a6dd07e9509b4cb66d6bf1ab851",
+    "bytes": 2070
+  },
+  {
+    "city": "istanbul",
+    "country": "turkey",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/istanbul.yaml",
+    "file": "raw/organicmaps/istanbul.yaml",
+    "sha256": "876ef20d0d9b3e1664ac13cf6300333aa325e6473ad2f050d7a4f30f715c9ac7",
+    "bytes": 33272
+  },
+  {
+    "city": "izmir",
+    "country": "turkey",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/izmir.yaml",
+    "file": "raw/organicmaps/izmir.yaml",
+    "sha256": "64d1be22a281da92a708455ea5a66b5231c3f970f3ef0243dccae6a4af583132",
+    "bytes": 11040
+  },
+  {
+    "city": "glasgow",
+    "country": "uk",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/glasgow.yaml",
+    "file": "raw/organicmaps/glasgow.yaml",
+    "sha256": "2561926a11296b576d0b99a62e24176ea543a982d27c96c3a61fc13a1c84a372",
+    "bytes": 2296
+  },
+  {
+    "city": "liverpool",
+    "country": "uk",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/liverpool.yaml",
+    "file": "raw/organicmaps/liverpool.yaml",
+    "sha256": "abd7c9f30985bc3971fb158e976b413896dd9afc766a6fdad9262a2d5377c5f9",
+    "bytes": 11321
+  },
+  {
+    "city": "london",
+    "country": "uk",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/london.yaml",
+    "file": "raw/organicmaps/london.yaml",
+    "sha256": "fbd6031e9e33b95102823ce0d0a441922487f9093e775cc341f1f1ec56f2fe8b",
+    "bytes": 158411
+  },
+  {
+    "city": "newcastle",
+    "country": "uk",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/newcastle.yaml",
+    "file": "raw/organicmaps/newcastle.yaml",
+    "sha256": "6a2258a1fcdad71c2caba678482c9db294ff3207d37eba83fd7eefc061225bbb",
+    "bytes": 8732
+  },
+  {
+    "city": "dnipro",
+    "country": "ukraine",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/dnipro.yaml",
+    "file": "raw/organicmaps/dnipro.yaml",
+    "sha256": "ed3bf9601eeee0190fd9781f51a722613da41e899ad181c61645c8bec0b34efa",
+    "bytes": 1241
+  },
+  {
+    "city": "kharkiv",
+    "country": "ukraine",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/kharkiv.yaml",
+    "file": "raw/organicmaps/kharkiv.yaml",
+    "sha256": "2d4cf93d9f2b1e9be3a321054ab13d952a1f203f3ec1a0c98a2965b43d8ed212",
+    "bytes": 6164
+  },
+  {
+    "city": "kiev",
+    "country": "ukraine",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/kiev.yaml",
+    "file": "raw/organicmaps/kiev.yaml",
+    "sha256": "0fd9e8f647b807aec861430040e9dcc0080dcd997bd82f6855e1d087f29eabcf",
+    "bytes": 9352
+  },
+  {
+    "city": "dubai",
+    "country": "united-arab-emirates",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/dubai.yaml",
+    "file": "raw/organicmaps/dubai.yaml",
+    "sha256": "79899d39256e280d8cb6661da11cabbf8e7fa4927ce3f44420a249514b9f48e6",
+    "bytes": 12655
+  },
+  {
+    "city": "atlanta",
+    "country": "usa",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/atlanta.yaml",
+    "file": "raw/organicmaps/atlanta.yaml",
+    "sha256": "9d2417c4c952fcd8e1f05362e87bf2dc8c255c2c67fa692c0adf184f6f02254f",
+    "bytes": 11759
+  },
+  {
+    "city": "austin",
+    "country": "usa",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/austin.yaml",
+    "file": "raw/organicmaps/austin.yaml",
+    "sha256": "fd74c8916e9ee6f794ec4375691790501525bca69e8dafe525a7ef231c26fabd",
+    "bytes": 1303
+  },
+  {
+    "city": "baltimore",
+    "country": "usa",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/baltimore.yaml",
+    "file": "raw/organicmaps/baltimore.yaml",
+    "sha256": "b4c0bb780da6389dcf9afc2af265dd173a033a0cbbe9516ed1cba32b504d7bb0",
+    "bytes": 9020
+  },
+  {
+    "city": "buffalo",
+    "country": "usa",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/buffalo.yaml",
+    "file": "raw/organicmaps/buffalo.yaml",
+    "sha256": "626441b30f54f01ecf05f3f88fb1c32d65eff1af61ba4fcd03e7b0e577ed33d9",
+    "bytes": 1954
+  },
+  {
+    "city": "charlotte",
+    "country": "usa",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/charlotte.yaml",
+    "file": "raw/organicmaps/charlotte.yaml",
+    "sha256": "ee09ea92e5f85426b24229bf6a03246e79d74ac2b7775c7e3ba191b1115719fc",
+    "bytes": 3633
+  },
+  {
+    "city": "chicago",
+    "country": "usa",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/chicago.yaml",
+    "file": "raw/organicmaps/chicago.yaml",
+    "sha256": "a4b70739aa65bf6cb7c7d08da0a1d0b7224caa86d2b8485abbc13b27990b5550",
+    "bytes": 24156
+  },
+  {
+    "city": "cleveland",
+    "country": "usa",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/cleveland.yaml",
+    "file": "raw/organicmaps/cleveland.yaml",
+    "sha256": "b70695922df3d8c231ea84b487edce1cad36f50569ce0399ddba4a2155429ddd",
+    "bytes": 9289
+  },
+  {
+    "city": "dallas",
+    "country": "usa",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/dallas.yaml",
+    "file": "raw/organicmaps/dallas.yaml",
+    "sha256": "3d6c552390037be54f807d4778eef07c3c8d963ad53e8b9e14bae644cd8a8894",
+    "bytes": 24068
+  },
+  {
+    "city": "denver",
+    "country": "usa",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/denver.yaml",
+    "file": "raw/organicmaps/denver.yaml",
+    "sha256": "23684f0a6e2e6f2527d9bb46bbe0bb9fc3b4d910d02c9353be6289377d912951",
+    "bytes": 16361
+  },
+  {
+    "city": "honolulu",
+    "country": "usa",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/honolulu.yaml",
+    "file": "raw/organicmaps/honolulu.yaml",
+    "sha256": "21a70245051b7b650cfb1629604ca86da379ba0073c0cb094d8fe46f07cd4558",
+    "bytes": 2935
+  },
+  {
+    "city": "houston",
+    "country": "usa",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/houston.yaml",
+    "file": "raw/organicmaps/houston.yaml",
+    "sha256": "f84a36d3a6553bf924fdd37b9544c54c8eecb926dffff2f7256ec5c903cd4193",
+    "bytes": 8175
+  },
+  {
+    "city": "las_vegas",
+    "country": "usa",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/las_vegas.yaml",
+    "file": "raw/organicmaps/las_vegas.yaml",
+    "sha256": "7fb04a3bcccb821eeba203e7a65469c897d8f7aab2ec4a9681fdc9dea9b8fee4",
+    "bytes": 1282
+  },
+  {
+    "city": "los_angeles",
+    "country": "usa",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/los_angeles.yaml",
+    "file": "raw/organicmaps/los_angeles.yaml",
+    "sha256": "18f85b1a7dcb39ea3f69fc67b1cb9da56dafcb492be71eb5902a910ac42e95ce",
+    "bytes": 17931
+  },
+  {
+    "city": "miami",
+    "country": "usa",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/miami.yaml",
+    "file": "raw/organicmaps/miami.yaml",
+    "sha256": "e8d0ecbf850c95cc5e17b876536e153bbfc0977d930116ed65c33b38cde090b6",
+    "bytes": 9624
+  },
+  {
+    "city": "minneapolis-st_paul",
+    "country": "usa",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/minneapolis-st_paul.yaml",
+    "file": "raw/organicmaps/minneapolis-st_paul.yaml",
+    "sha256": "ae4f0fa76e67a0df97c604ea96f5df0f964ffabb0ea249d5025cf4996f5fd801",
+    "bytes": 6468
+  },
+  {
+    "city": "new_york_-_jfk_airport",
+    "country": "usa",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/new_york_-_jfk_airport.yaml",
+    "file": "raw/organicmaps/new_york_-_jfk_airport.yaml",
+    "sha256": "4b3b57169a6ba4d5af253fb591ee3637af2cd5471f48d4d734e2539538f93528",
+    "bytes": 2124
+  },
+  {
+    "city": "new_york_city",
+    "country": "usa",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/new_york_city.yaml",
+    "file": "raw/organicmaps/new_york_city.yaml",
+    "sha256": "111abcacec499de8953b7b0cac4be8899d500ecfcb28369b9c09cde46e84d67c",
+    "bytes": 199536
+  },
+  {
+    "city": "new_york_city_-_new_jersey",
+    "country": "usa",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/new_york_city_-_new_jersey.yaml",
+    "file": "raw/organicmaps/new_york_city_-_new_jersey.yaml",
+    "sha256": "7a24b94a79156dda7281bb967af03037ea3aec152b412b1e7175abca7aee1036",
+    "bytes": 6801
+  },
+  {
+    "city": "new_york_city_-_path",
+    "country": "usa",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/new_york_city_-_path.yaml",
+    "file": "raw/organicmaps/new_york_city_-_path.yaml",
+    "sha256": "896423674f94ed5b3dd19bf4ffa6f899b720f032d3ab5b85a14c3e5f76c8dedf",
+    "bytes": 5091
+  },
+  {
+    "city": "new_york_city_-_staten_island",
+    "country": "usa",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/new_york_city_-_staten_island.yaml",
+    "file": "raw/organicmaps/new_york_city_-_staten_island.yaml",
+    "sha256": "d4250e37cd7dfb1910d38e9100f17b7266395410aeb2e36b4ce7298aec44691c",
+    "bytes": 4512
+  },
+  {
+    "city": "newark",
+    "country": "usa",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/newark.yaml",
+    "file": "raw/organicmaps/newark.yaml",
+    "sha256": "06c62db9a42ca7c30ca0e298571717528fd7cd1cc15dc5aae201b75682c0e3fc",
+    "bytes": 2856
+  },
+  {
+    "city": "norfolk",
+    "country": "usa",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/norfolk.yaml",
+    "file": "raw/organicmaps/norfolk.yaml",
+    "sha256": "bfe83c32d6db08eb4cb1ce7f5540ed8d43cfa4f6eae2c2cc66dcd6140c506f7a",
+    "bytes": 1680
+  },
+  {
+    "city": "orlando",
+    "country": "usa",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/orlando.yaml",
+    "file": "raw/organicmaps/orlando.yaml",
+    "sha256": "ddf7b61b2c266562b640c81c2884145b06becc16d7a7c8f68f60886cedeae06b",
+    "bytes": 2262
+  },
+  {
+    "city": "philadelphia",
+    "country": "usa",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/philadelphia.yaml",
+    "file": "raw/organicmaps/philadelphia.yaml",
+    "sha256": "c57197632d9f610bebe92aad0196f96bc43c660251a5eb35e1d796962f8ed9ca",
+    "bytes": 13192
+  },
+  {
+    "city": "philadelphia_-_patco",
+    "country": "usa",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/philadelphia_-_patco.yaml",
+    "file": "raw/organicmaps/philadelphia_-_patco.yaml",
+    "sha256": "a62b8f7da4c57f474da8bfd6e1c5b463cee6fef99370afb0b3f4bc3162ea5cf8",
+    "bytes": 2850
+  },
+  {
+    "city": "philadelphia_-_snjrg",
+    "country": "usa",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/philadelphia_-_snjrg.yaml",
+    "file": "raw/organicmaps/philadelphia_-_snjrg.yaml",
+    "sha256": "938c0e3ae85dbe37ff7def511d08b9594a4daaa7dcd3a2524a11f782be1708a8",
+    "bytes": 3155
+  },
+  {
+    "city": "phoenix",
+    "country": "usa",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/phoenix.yaml",
+    "file": "raw/organicmaps/phoenix.yaml",
+    "sha256": "0d0ba7d54b84d729e1fd9d723438e0b077791ad49e0858938b6a084881be04ba",
+    "bytes": 9698
+  },
+  {
+    "city": "pittsburgh",
+    "country": "usa",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/pittsburgh.yaml",
+    "file": "raw/organicmaps/pittsburgh.yaml",
+    "sha256": "399d486e05a857eff70a0edd052f42667c93463b1caa43a05b1f13de9e24be4e",
+    "bytes": 11496
+  },
+  {
+    "city": "portland",
+    "country": "usa",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/portland.yaml",
+    "file": "raw/organicmaps/portland.yaml",
+    "sha256": "964f34d43e2882644c71b8d000f65dd5b180900368aa047355ccefa59a428582",
+    "bytes": 21660
+  },
+  {
+    "city": "sacramento",
+    "country": "usa",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/sacramento.yaml",
+    "file": "raw/organicmaps/sacramento.yaml",
+    "sha256": "3736d411761bbc0a62019fb5d1b0e12ef0c9a7190313ffb558a634071a098238",
+    "bytes": 8717
+  },
+  {
+    "city": "salt_lake_city",
+    "country": "usa",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/salt_lake_city.yaml",
+    "file": "raw/organicmaps/salt_lake_city.yaml",
+    "sha256": "fab93afa3e45ef6fd12071b7d51c02a2e794023c31f993dd759ea4e0dd963152",
+    "bytes": 11902
+  },
+  {
+    "city": "san_diego",
+    "country": "usa",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/san_diego.yaml",
+    "file": "raw/organicmaps/san_diego.yaml",
+    "sha256": "a107b4594f76643a772e1b48491b6675e73b56dc5fdd06bcada3238c82d54973",
+    "bytes": 13455
+  },
+  {
+    "city": "san_francisco",
+    "country": "usa",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/san_francisco.yaml",
+    "file": "raw/organicmaps/san_francisco.yaml",
+    "sha256": "ecf3106c577011b54423a8755ed93dbc1be477b1be6e172d69b0ae140a1d3aa6",
+    "bytes": 21297
+  },
+  {
+    "city": "san_jos-santa_clara",
+    "country": "usa",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/san_jos-santa_clara.yaml",
+    "file": "raw/organicmaps/san_jos-santa_clara.yaml",
+    "sha256": "02c3ac61b6c9a476636138d048082acc5dafb0fc0143d8c620584b381fbb8c6f",
+    "bytes": 10560
+  },
+  {
+    "city": "san_juan_puerto_rico",
+    "country": "usa",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/san_juan_puerto_rico.yaml",
+    "file": "raw/organicmaps/san_juan_puerto_rico.yaml",
+    "sha256": "809fa8741e0fd99011ecf75f1262d77462f72b7c48912b01bb58fc032ffd1dcf",
+    "bytes": 2104
+  },
+  {
+    "city": "seattle",
+    "country": "usa",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/seattle.yaml",
+    "file": "raw/organicmaps/seattle.yaml",
+    "sha256": "6039eee73aef442a39afd2982c2b350e709337d8fa315b61765cc9abaee2f2c5",
+    "bytes": 8821
+  },
+  {
+    "city": "st_louis",
+    "country": "usa",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/st_louis.yaml",
+    "file": "raw/organicmaps/st_louis.yaml",
+    "sha256": "e675c4d5a261e6195b0b1eda6f3e8a0e236e93535ef485799fb8bd8aee07cb45",
+    "bytes": 6989
+  },
+  {
+    "city": "washington_dc",
+    "country": "usa",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/washington_dc.yaml",
+    "file": "raw/organicmaps/washington_dc.yaml",
+    "sha256": "f04a4c3097909b52615ab5eae01e8eb3f1afab6f2bb563437ada6e95e022523d",
+    "bytes": 24675
+  },
+  {
+    "city": "tashkent",
+    "country": "uzbekistan",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/tashkent.yaml",
+    "file": "raw/organicmaps/tashkent.yaml",
+    "sha256": "d16cbd2948ff82e7080f5b8743021316e1eb65ae6c2dfb19708568e45b479c12",
+    "bytes": 7315
+  },
+  {
+    "city": "caracas",
+    "country": "venezuela",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/caracas.yaml",
+    "file": "raw/organicmaps/caracas.yaml",
+    "sha256": "611b41189a0b474ade6d84d9947fc9c2a03bc450ba667f4aa19a365c4e5394d5",
+    "bytes": 10877
+  },
+  {
+    "city": "maracaibo",
+    "country": "venezuela",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/maracaibo.yaml",
+    "file": "raw/organicmaps/maracaibo.yaml",
+    "sha256": "b2f6ee3b31e9c3aae9ed491d2f7cc74a78420af3c775c6404af29413887e16bd",
+    "bytes": 956
+  },
+  {
+    "city": "valencia_carabobo",
+    "country": "venezuela",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/valencia_carabobo.yaml",
+    "file": "raw/organicmaps/valencia_carabobo.yaml",
+    "sha256": "10e25d86673725e00f22ccfc4c7f7b365ec0d6cc67bcacbd0eaf322f6d3c5896",
+    "bytes": 1342
+  },
+  {
+    "city": "hanoi",
+    "country": "vietnam",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/hanoi.yaml",
+    "file": "raw/organicmaps/hanoi.yaml",
+    "sha256": "cf5933d8a6700f6f74997a082e1a6e8760da239b9cbbfe0883c72e374b52024f",
+    "bytes": 2929
+  },
+  {
+    "city": "ho_chi_minh_city",
+    "country": "vietnam",
+    "status": "downloaded",
+    "url": "https://cdn.organicmaps.app/subway/ho_chi_minh_city.yaml",
+    "file": "raw/organicmaps/ho_chi_minh_city.yaml",
+    "sha256": "4f2b1f639f1287a6d1ad00f34d03588e999795c7781c521e005409c6cef77449",
+    "bytes": 2220
+  }
+]

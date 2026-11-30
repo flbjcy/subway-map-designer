@@ -1,0 +1,38 @@
+{
+  "seed": 20261129,
+  "steps": 50000,
+  "generator_lr": 3e-05,
+  "refiner_lr": 3e-05,
+  "warmup": 1000,
+  "weight_decay": 0.01,
+  "ema_decay": 0.999,
+  "rollout_steps": 24,
+  "grad_steps": 4,
+  "sample_steps": 24,
+  "reference_regularization": 0.0,
+  "eval_every": 1000,
+  "save_every": 500,
+  "log_every": 50,
+  "gradient_clip": 1.0,
+  "sampling": "shuffle each network group once per cycle; choose one reference per exposure; two graphs per optimizer update",
+  "refiner": {
+    "width": 256,
+    "layers": 4,
+    "heads": 8
+  },
+  "straightness_warmup": 5000,
+  "accumulate": 2,
+  "initialization": "from_scratch",
+  "timesteps": 1000,
+  "model": {
+    "width": 256,
+    "heads": 8,
+    "encoder_layers": 4,
+    "denoiser_layers": 8,
+    "dropout": 0.1,
+    "geographic_residual": true,
+    "stable_blocks": true,
+    "rich_features": true
+  },
+  "free_layout": true
+}

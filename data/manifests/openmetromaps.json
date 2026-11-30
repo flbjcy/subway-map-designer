@@ -1,0 +1,167 @@
+[
+  {
+    "city": "berlin",
+    "source": "openmetromaps",
+    "url": "https://raw.githubusercontent.com/OpenMetroMapsData/berlin/1c5392567e462d992e9cb5ac64b235e65d4456d5/README.md",
+    "file": "raw/openmetromaps/berlin/README.md",
+    "status": "downloaded",
+    "sha256": "6aca2caf3fa19be1cd7a2bb1fd6547e938da090b312dae2cd1ed64357867f325",
+    "revision": "1c5392567e462d992e9cb5ac64b235e65d4456d5",
+    "bytes": 1452,
+    "kind": "provenance"
+  },
+  {
+    "city": "berlin",
+    "source": "openmetromaps",
+    "url": "https://raw.githubusercontent.com/OpenMetroMapsData/berlin/1c5392567e462d992e9cb5ac64b235e65d4456d5/geographic.omm",
+    "file": "raw/openmetromaps/berlin/geographic.omm",
+    "status": "downloaded",
+    "sha256": "255bb96bb12369f9bc966eadee770170d734c2f0da13879df9672077fe0f117e",
+    "revision": "1c5392567e462d992e9cb5ac64b235e65d4456d5",
+    "bytes": 68844,
+    "kind": "map"
+  },
+  {
+    "city": "berlin",
+    "source": "openmetromaps",
+    "url": "https://raw.githubusercontent.com/OpenMetroMapsData/berlin/1c5392567e462d992e9cb5ac64b235e65d4456d5/schematic.omm",
+    "file": "raw/openmetromaps/berlin/schematic.omm",
+    "status": "downloaded",
+    "sha256": "e9a2351cbc852298990abea5b630f5286e995836de6dd448fd8896894690cbd4",
+    "revision": "1c5392567e462d992e9cb5ac64b235e65d4456d5",
+    "bytes": 68837,
+    "kind": "map"
+  },
+  {
+    "city": "vienna",
+    "source": "openmetromaps",
+    "url": "https://raw.githubusercontent.com/OpenMetroMapsData/vienna/b25aadc1e9c69dd49c50f46e0cc66ba3010e8379/README.md",
+    "file": "raw/openmetromaps/vienna/README.md",
+    "status": "downloaded",
+    "sha256": "5013bb4f047efb60c573da4fba3583a8604f3e4d6ae8d40bef7499ff1ac03a08",
+    "revision": "b25aadc1e9c69dd49c50f46e0cc66ba3010e8379",
+    "bytes": 325,
+    "kind": "provenance"
+  },
+  {
+    "city": "vienna",
+    "source": "openmetromaps",
+    "url": "https://raw.githubusercontent.com/OpenMetroMapsData/vienna/b25aadc1e9c69dd49c50f46e0cc66ba3010e8379/geographic.omm",
+    "file": "raw/openmetromaps/vienna/geographic.omm",
+    "status": "downloaded",
+    "sha256": "568ccb9312f42caecb7b0085398595dd39a50ac97f0c545737365d5c4e225b57",
+    "revision": "b25aadc1e9c69dd49c50f46e0cc66ba3010e8379",
+    "bytes": 17965,
+    "kind": "map"
+  },
+  {
+    "city": "vienna",
+    "source": "openmetromaps",
+    "url": "https://raw.githubusercontent.com/OpenMetroMapsData/vienna/b25aadc1e9c69dd49c50f46e0cc66ba3010e8379/schematic.omm",
+    "file": "raw/openmetromaps/vienna/schematic.omm",
+    "status": "downloaded",
+    "sha256": "25b6e961dcaee0064a0df5524df14beb25e2a6912c2e9cfe01f824d71cd77082",
+    "revision": "b25aadc1e9c69dd49c50f46e0cc66ba3010e8379",
+    "bytes": 17944,
+    "kind": "map"
+  },
+  {
+    "city": "stuttgart",
+    "source": "openmetromaps",
+    "url": "https://raw.githubusercontent.com/OpenMetroMapsData/stuttgart/4d9f3925ea5052886ba238613576651622189266/sbahn-geographic.omm",
+    "file": "raw/openmetromaps/stuttgart/sbahn-geographic.omm",
+    "status": "downloaded",
+    "sha256": "d4f816697babe232a3c8f6f50c52b27ba4e4a0bd05b9d6ec1659a45df63ec58c",
+    "revision": "4d9f3925ea5052886ba238613576651622189266",
+    "bytes": 18298,
+    "kind": "map"
+  },
+  {
+    "city": "stuttgart",
+    "source": "openmetromaps",
+    "url": "https://raw.githubusercontent.com/OpenMetroMapsData/stuttgart/4d9f3925ea5052886ba238613576651622189266/sbahn-schematic.omm",
+    "file": "raw/openmetromaps/stuttgart/sbahn-schematic.omm",
+    "status": "downloaded",
+    "sha256": "a5903dc4e70f8b5089f5844102cae3dfbfe810ab95b672b8844284a8fd04a77e",
+    "revision": "4d9f3925ea5052886ba238613576651622189266",
+    "bytes": 18309,
+    "kind": "map"
+  },
+  {
+    "city": "bart",
+    "source": "openmetromaps",
+    "url": "https://raw.githubusercontent.com/OpenMetroMapsData/bart/fe1e004109bf4b50dd338a83378e35371b9e3ed6/geographic.omm",
+    "file": "raw/openmetromaps/bart/geographic.omm",
+    "status": "downloaded",
+    "sha256": "d9c2fb98cfc7a1d0c30dd47830f874206d02effeac40f85bcd08c8639c44b61a",
+    "revision": "fe1e004109bf4b50dd338a83378e35371b9e3ed6",
+    "bytes": 7992,
+    "kind": "map"
+  },
+  {
+    "city": "bart",
+    "source": "openmetromaps",
+    "url": "https://raw.githubusercontent.com/OpenMetroMapsData/bart/fe1e004109bf4b50dd338a83378e35371b9e3ed6/schematic.omm",
+    "file": "raw/openmetromaps/bart/schematic.omm",
+    "status": "downloaded",
+    "sha256": "6d869b6bb4efd86d389078c1a70b5e9ff974783d4a0f1a08a6c28f1c93070d9e",
+    "revision": "fe1e004109bf4b50dd338a83378e35371b9e3ed6",
+    "bytes": 11368,
+    "kind": "map"
+  },
+  {
+    "city": "vbb-regio",
+    "source": "openmetromaps",
+    "url": "https://raw.githubusercontent.com/OpenMetroMapsData/vbb-regio/616dff54f97936e4dec99eafd7dbb9960d5a06ae/geographic.omm",
+    "file": "raw/openmetromaps/vbb-regio/geographic.omm",
+    "status": "downloaded",
+    "sha256": "15151ce3ecfd9c4e8f972e3ed26e6ef2d771b4d25c0571079834ab901dd80f1d",
+    "revision": "616dff54f97936e4dec99eafd7dbb9960d5a06ae",
+    "bytes": 52016,
+    "kind": "map"
+  },
+  {
+    "city": "vbb-regio",
+    "source": "openmetromaps",
+    "url": "https://raw.githubusercontent.com/OpenMetroMapsData/vbb-regio/616dff54f97936e4dec99eafd7dbb9960d5a06ae/schematic.omm",
+    "file": "raw/openmetromaps/vbb-regio/schematic.omm",
+    "status": "downloaded",
+    "sha256": "5fda92ed5c20398f82e9e12adea182e571c87f40fc169022875459262d31be6e",
+    "revision": "616dff54f97936e4dec99eafd7dbb9960d5a06ae",
+    "bytes": 78527,
+    "kind": "map"
+  },
+  {
+    "city": "managua",
+    "source": "openmetromaps",
+    "url": "https://raw.githubusercontent.com/OpenMetroMapsData/managua/14c6eebbb9248dad9d3d90e21e9c71c4cf3efdfc/README.md",
+    "file": "raw/openmetromaps/managua/README.md",
+    "status": "downloaded",
+    "sha256": "d47e54ce47166f39483289aed0adc3f8d2c6816fcebba2c3eef8d9ccc2d016fe",
+    "revision": "14c6eebbb9248dad9d3d90e21e9c71c4cf3efdfc",
+    "bytes": 328,
+    "kind": "provenance"
+  },
+  {
+    "city": "managua",
+    "source": "openmetromaps",
+    "url": "https://raw.githubusercontent.com/OpenMetroMapsData/managua/14c6eebbb9248dad9d3d90e21e9c71c4cf3efdfc/geographic.omm",
+    "file": "raw/openmetromaps/managua/geographic.omm",
+    "status": "downloaded",
+    "sha256": "58aa762acc8dd0c1182c77cc2a231d4380ba9bf22bf49190fcd53be52f0ddc2e",
+    "revision": "14c6eebbb9248dad9d3d90e21e9c71c4cf3efdfc",
+    "bytes": 206525,
+    "kind": "map"
+  },
+  {
+    "city": "gueret",
+    "source": "openmetromaps",
+    "url": "https://raw.githubusercontent.com/OpenMetroMapsData/gueret/d384358f6d75c59cd696eb66a0db1cc5c79affca/geographic.omm",
+    "file": "raw/openmetromaps/gueret/geographic.omm",
+    "status": "downloaded",
+    "sha256": "fd912b1d60d8d7ebc1f5cd787c0af04327a36701783a77d0bbaf11f5f2c50715",
+    "revision": "d384358f6d75c59cd696eb66a0db1cc5c79affca",
+    "bytes": 13552,
+    "kind": "map"
+  }
+]

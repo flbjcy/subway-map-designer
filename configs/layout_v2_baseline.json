@@ -1,0 +1,40 @@
+{
+  "model": {
+    "width": 64,
+    "heads": 4,
+    "encoder_layers": 2,
+    "denoiser_layers": 2,
+    "dropout": 0.0,
+    "geographic_residual": true
+  },
+  "timesteps": 100,
+  "sample_steps": 10,
+  "steps": 600,
+  "batch_size": 6,
+  "seed": 20261128,
+  "lr": 0.001,
+  "weight_decay": 0.01,
+  "gradient_clip": 1.0,
+  "cpu_threads": 2,
+  "geometry_warmup_steps": 100,
+  "geometry_every": 1,
+  "geometry_max_noise_fraction": 0.6,
+  "log_every": 50,
+  "eval_every": 600,
+  "sample_cities": 6,
+  "geometry_weights": {
+    "angle": 0.01,
+    "turning": 0.005,
+    "detour": 0.01,
+    "station_clearance": 0.15,
+    "edge_clearance": 0.05,
+    "station_edge_clearance": 0.05,
+    "crossing": 0.0,
+    "geographic_direction": 0.01,
+    "frame": 0.1,
+    "ring_area": 0.02,
+    "collision": 0.05
+  },
+  "prediction_type": "deterministic",
+  "edge_vector_weight": 0.15
+}

@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "subway-designer"
+version = "0.1.0"
+description = "Conditional graph diffusion for topology-preserving subway layouts"
+requires-python = ">=3.10"
+dependencies = ["torch>=2.5,<3", "numpy>=1.26", "Pillow>=10", "PyYAML>=6"]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.setuptools.packages.find]
+include = ["subway_designer*"]

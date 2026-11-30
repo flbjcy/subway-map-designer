@@ -4,11 +4,11 @@ A subway network fixes the stations and connections. Its drawing does not have t
 
 This project learns to turn geographic rail networks into schematic maps with long straight sections, 45-degree turns and more regular station spacing. A graph Transformer proposes a layout through conditional diffusion. Drawing heads choose anchors and spacing; a structured decoder constructs shared route paths while retaining the input network.
 
-[Project blog](https://flbjcy.github.io/blog/learning-to-draw-subway-maps/) · [Dataset catalog](data/catalog.csv) · [Data and sources](data/README.md) · [Experiment guide](docs/experiments.md)
+[Project blog](https://flbjcy.github.io/blog/learning-to-draw-subway-maps/) · [Map gallery](https://flbjcy.github.io/blog/learning-to-draw-subway-maps/gallery/) · [Dataset catalog](data/catalog.csv) · [Data and sources](data/README.md) · [Experiment guide](docs/experiments.md)
 
 ![Boston geographic input and generated map](figures/boston.svg)
 
-The Boston example uses the repaired structured model at 21,250 updates, EMA weights, seed 4421 and 24 DDIM steps. It is a saved intermediate result. Boston is excluded from training but has been inspected during development.
+The Boston example uses the repaired structured model at 41,000 updates, EMA weights, seed 4421 and 24 DDIM steps. It is the checkpoint selected on the development networks. Boston is excluded from training but has been inspected during development.
 
 ## Model
 
@@ -57,6 +57,8 @@ The complete human-reference dataset is not bundled. Amap, Baidu and historical 
 Boston, Beijing, Wuxi, Macau and Xi’an remain excluded from training. All versions and local crops of a city stay in the same split. These five cities have been viewed during development, so they are not an untouched final benchmark.
 
 ## Experiments and limitations
+
+The [November 30 results](docs/results-2026-11-30.md) include the selected control, the latest spacing snapshot, and a fixed-seed gallery of 114 network inputs. The main runs saved 42,853 and 42,032 updates; neither is reported as a completed 50,000-update run.
 
 The [experiment guide](docs/experiments.md) identifies the current configs and explains training and inference. The blog records earlier failures as well as promising outputs. Saved figures are rendered from model coordinates without manual straightening. Checkpoint update counts are explicit; a planned 50,000-update run is not represented as complete.
 

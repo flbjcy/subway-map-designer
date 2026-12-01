@@ -1,0 +1,1363 @@
+{
+  "comparison": "EMA evaluation outputs at the separately labeled training steps, seed 4421, 24 DDIM steps; shared physical routes rendered using the v10 bundle renderer. Reserved cities excluded from training and checkpoint selection; previously inspected during development. Inference only.",
+  "samples": [
+    {
+      "city": "boston",
+      "steps": {
+        "adamw": 30000,
+        "opal": 30000
+      },
+      "seed": 4421,
+      "extent": 0.94,
+      "source_network_sha256": "523f530558904276e22055b521a1c74073e9a2040a2a0f2f0f5f3b4a3e506445",
+      "inputs": {
+        "adamw": "42e284d8643613ecafdb31685ac4b0f3f3ec86e9e05af28b7af387fb55c9c3e3",
+        "opal": "808a7e2a8a90f851a15c3635cbe5000519b2a771e2ce840facdab754ec7c8f49"
+      },
+      "metrics": {
+        "adamw": {
+          "city": "boston",
+          "seed": 4421,
+          "cost": 6.281899226512237,
+          "loop_area_failures": 0,
+          "out_of_frame_stations": 0,
+          "crossings": 2,
+          "introduced_crossings": 2,
+          "angle_degrees": 2.981983995619225,
+          "mean_turn_degrees": 16.815950900074263,
+          "bend_fraction": 0.43801653385162354,
+          "collapsed_station_pairs": 0,
+          "short_edge_fraction": 0.0,
+          "station_count": 124,
+          "edge_count": 125,
+          "max_coordinate": 0.85,
+          "station_chord_crossings": 2,
+          "path_angle_degrees": 4.3176029800867236e-14,
+          "max_path_angle_degrees": 1.5775551220059043e-12,
+          "path_pieces": 160,
+          "meaningful_max_path_angle_degrees": 1.5775551220059043e-12,
+          "near_zero_path_pieces": 0,
+          "finite_geometry": true,
+          "endpoints_preserved": true,
+          "angle_quality_pass": true,
+          "stations_preserved": true,
+          "edges_preserved": true,
+          "internal_corners": 35,
+          "corridors": 35,
+          "path_spacing_median": 0.06423877969655992,
+          "path_spacing_reference": 0.06423877969655992,
+          "path_spacing_p10": 0.02728185812427408,
+          "path_spacing_p90": 0.09990232188292016,
+          "path_spacing_maximum": 0.1476063107471604,
+          "path_spacing_p90_ratio": 1.555171538980372,
+          "path_spacing_maximum_ratio": 2.297775758574457,
+          "path_spacing_short_fraction": 0.416,
+          "path_spacing_long_fraction": 0.104,
+          "path_spacing_routes": [
+            {
+              "route_index": 0,
+              "intervals": 11,
+              "median": 0.07380036774646745,
+              "mean_ratio": 1.0670646592492539,
+              "maximum_ratio": 1.2683706214729114
+            },
+            {
+              "route_index": 1,
+              "intervals": 22,
+              "median": 0.029323322306864092,
+              "mean_ratio": 0.5284083379782099,
+              "maximum_ratio": 0.8561215035747619
+            },
+            {
+              "route_index": 2,
+              "intervals": 18,
+              "median": 0.029424227299178013,
+              "mean_ratio": 0.5455371566616724,
+              "maximum_ratio": 0.8561215035747619
+            },
+            {
+              "route_index": 3,
+              "intervals": 24,
+              "median": 0.07294288335029614,
+              "mean_ratio": 1.0381029975519305,
+              "maximum_ratio": 2.0867424080712813
+            },
+            {
+              "route_index": 4,
+              "intervals": 24,
+              "median": 0.03105396172044838,
+              "mean_ratio": 0.6668378420224881,
+              "maximum_ratio": 1.355264104419654
+            },
+            {
+              "route_index": 5,
+              "intervals": 7,
+              "median": 0.03726280984545888,
+              "mean_ratio": 0.7309960537239872,
+              "maximum_ratio": 1.1196294011697348
+            },
+            {
+              "route_index": 6,
+              "intervals": 19,
+              "median": 0.06471604522602539,
+              "mean_ratio": 1.1694142710527906,
+              "maximum_ratio": 2.0731721517780946
+            },
+            {
+              "route_index": 7,
+              "intervals": 16,
+              "median": 0.07601913912747257,
+              "mean_ratio": 1.1971238139902447,
+              "maximum_ratio": 1.6501686537676328
+            },
+            {
+              "route_index": 8,
+              "intervals": 17,
+              "median": 0.08229573049142053,
+              "mean_ratio": 1.4756604366082449,
+              "maximum_ratio": 2.297775758574457
+            }
+          ],
+          "geographic_order_inversions": 33,
+          "geographic_order_pairs": 899,
+          "geographic_order_fraction": 0.036707453429698944,
+          "corridor_side_inversions": 29,
+          "corridor_side_pairs": 209,
+          "corridor_side_fraction": 0.13875597715377808,
+          "interval_outlier_ratio": 2.297775758574457,
+          "ink_close_station_pairs": 21
+        },
+        "opal": {
+          "city": "boston",
+          "seed": 4421,
+          "cost": 7.312309916742264,
+          "loop_area_failures": 0,
+          "out_of_frame_stations": 0,
+          "crossings": 2,
+          "introduced_crossings": 2,
+          "angle_degrees": 3.0718103279842928,
+          "mean_turn_degrees": 12.691774845932448,
+          "bend_fraction": 0.3636363744735718,
+          "collapsed_station_pairs": 0,
+          "short_edge_fraction": 0.0,
+          "station_count": 124,
+          "edge_count": 125,
+          "max_coordinate": 0.85,
+          "station_chord_crossings": 2,
+          "path_angle_degrees": 2.1915047740664746e-14,
+          "max_path_angle_degrees": 4.579998741307465e-13,
+          "path_pieces": 155,
+          "meaningful_max_path_angle_degrees": 4.579998741307465e-13,
+          "near_zero_path_pieces": 0,
+          "finite_geometry": true,
+          "endpoints_preserved": true,
+          "angle_quality_pass": true,
+          "stations_preserved": true,
+          "edges_preserved": true,
+          "internal_corners": 30,
+          "corridors": 30,
+          "path_spacing_median": 0.048265105120396924,
+          "path_spacing_reference": 0.048265105120396924,
+          "path_spacing_p10": 0.020748752212902538,
+          "path_spacing_p90": 0.09451626170316775,
+          "path_spacing_maximum": 0.17352699713112932,
+          "path_spacing_p90_ratio": 1.9582731969069098,
+          "path_spacing_maximum_ratio": 3.5952889090009768,
+          "path_spacing_short_fraction": 0.408,
+          "path_spacing_long_fraction": 0.12,
+          "path_spacing_routes": [
+            {
+              "route_index": 0,
+              "intervals": 11,
+              "median": 0.05214845260200434,
+              "mean_ratio": 0.9643506063682927,
+              "maximum_ratio": 1.1032434570122278
+            },
+            {
+              "route_index": 1,
+              "intervals": 22,
+              "median": 0.02414290653438369,
+              "mean_ratio": 0.5731743505424406,
+              "maximum_ratio": 0.9310977763755378
+            },
+            {
+              "route_index": 2,
+              "intervals": 18,
+              "median": 0.024927090751892995,
+              "mean_ratio": 0.5880949030442474,
+              "maximum_ratio": 0.8744715611711963
+            },
+            {
+              "route_index": 3,
+              "intervals": 24,
+              "median": 0.05909448872258818,
+              "mean_ratio": 1.117013024648181,
+              "maximum_ratio": 2.2598422411727754
+            },
+            {
+              "route_index": 4,
+              "intervals": 24,
+              "median": 0.02531878385253692,
+              "mean_ratio": 0.7687780038830487,
+              "maximum_ratio": 1.6656494043754115
+            },
+            {
+              "route_index": 5,
+              "intervals": 7,
+              "median": 0.027534660724134415,
+              "mean_ratio": 0.5709864952579072,
+              "maximum_ratio": 0.5850597083510279
+            },
+            {
+              "route_index": 6,
+              "intervals": 19,
+              "median": 0.04932602926524919,
+              "mean_ratio": 1.370612449143811,
+              "maximum_ratio": 2.4249930498903343
+            },
+            {
+              "route_index": 7,
+              "intervals": 16,
+              "median": 0.06857840987573931,
+              "mean_ratio": 1.4114446617837872,
+              "maximum_ratio": 2.1533557252612354
+            },
+            {
+              "route_index": 8,
+              "intervals": 17,
+              "median": 0.07204960215668003,
+              "mean_ratio": 1.959062761221647,
+              "maximum_ratio": 3.5952889090009768
+            }
+          ],
+          "geographic_order_inversions": 43,
+          "geographic_order_pairs": 899,
+          "geographic_order_fraction": 0.04783092439174652,
+          "corridor_side_inversions": 27,
+          "corridor_side_pairs": 209,
+          "corridor_side_fraction": 0.12918660044670105,
+          "interval_outlier_ratio": 3.5952889090009768,
+          "ink_close_station_pairs": 59
+        }
+      }
+    },
+    {
+      "city": "beijing",
+      "steps": {
+        "adamw": 30000,
+        "opal": 30000
+      },
+      "seed": 4421,
+      "extent": 0.94,
+      "source_network_sha256": "230f650b72023a70e607e2e15f487eab10c83ad8e5e2d89fd850570356d7bb16",
+      "inputs": {
+        "adamw": "d6591114e20b58981ced274a5010b1155faf34ae49b2c1e69e77060eb8e05821",
+        "opal": "97e7ac9607adbb88fc953c33ad71963c3f0ea9d70d07de921912200acd4ee68b"
+      },
+      "metrics": {
+        "adamw": {
+          "city": "beijing",
+          "seed": 4421,
+          "cost": 13.171794827238864,
+          "loop_area_failures": 1,
+          "out_of_frame_stations": 0,
+          "crossings": 17,
+          "introduced_crossings": 15,
+          "angle_degrees": 4.577530411718402,
+          "mean_turn_degrees": 20.747923179970666,
+          "bend_fraction": 0.5241090059280396,
+          "collapsed_station_pairs": 3,
+          "short_edge_fraction": 0.0020040080416947603,
+          "station_count": 411,
+          "edge_count": 499,
+          "max_coordinate": 0.85,
+          "station_chord_crossings": 21,
+          "path_angle_degrees": 1.0513354166082848e-13,
+          "max_path_angle_degrees": 1.2773107600757483e-11,
+          "path_pieces": 726,
+          "meaningful_max_path_angle_degrees": 1.2773107600757483e-11,
+          "near_zero_path_pieces": 0,
+          "finite_geometry": true,
+          "endpoints_preserved": true,
+          "angle_quality_pass": true,
+          "stations_preserved": true,
+          "edges_preserved": true,
+          "internal_corners": 227,
+          "corridors": 227,
+          "path_spacing_median": 0.030444212124529253,
+          "path_spacing_reference": 0.030444212124529253,
+          "path_spacing_p10": 0.020208366832887938,
+          "path_spacing_p90": 0.05066388640802231,
+          "path_spacing_maximum": 0.3585728396595021,
+          "path_spacing_p90_ratio": 1.6641549533548885,
+          "path_spacing_maximum_ratio": 11.778029866327065,
+          "path_spacing_short_fraction": 0.09218436873747494,
+          "path_spacing_long_fraction": 0.11022044088176353,
+          "path_spacing_routes": [
+            {
+              "route_index": 0,
+              "intervals": 7,
+              "median": 0.024471018458580383,
+              "mean_ratio": 0.8322122709332919,
+              "maximum_ratio": 0.9539121717909577
+            },
+            {
+              "route_index": 1,
+              "intervals": 35,
+              "median": 0.026257120671052094,
+              "mean_ratio": 0.9163320883974794,
+              "maximum_ratio": 1.819184528941409
+            },
+            {
+              "route_index": 2,
+              "intervals": 18,
+              "median": 0.020512276145549294,
+              "mean_ratio": 0.8728568386886938,
+              "maximum_ratio": 1.7150259452813867
+            },
+            {
+              "route_index": 3,
+              "intervals": 9,
+              "median": 0.03199076124919442,
+              "mean_ratio": 1.036764045772118,
+              "maximum_ratio": 1.3773426909761954
+            },
+            {
+              "route_index": 4,
+              "intervals": 34,
+              "median": 0.03287193458336206,
+              "mean_ratio": 0.9952544667352182,
+              "maximum_ratio": 1.8634586676634488
+            },
+            {
+              "route_index": 5,
+              "intervals": 22,
+              "median": 0.02481900630377329,
+              "mean_ratio": 0.9093622443217751,
+              "maximum_ratio": 1.5010651484387119
+            },
+            {
+              "route_index": 6,
+              "intervals": 35,
+              "median": 0.03014361656192016,
+              "mean_ratio": 1.0303828924409502,
+              "maximum_ratio": 1.7650993383253157
+            },
+            {
+              "route_index": 7,
+              "intervals": 29,
+              "median": 0.02151374968404013,
+              "mean_ratio": 0.7821098268725297,
+              "maximum_ratio": 1.819184528941409
+            },
+            {
+              "route_index": 8,
+              "intervals": 34,
+              "median": 0.03135985070341352,
+              "mean_ratio": 0.963555721302513,
+              "maximum_ratio": 1.3232188338118815
+            },
+            {
+              "route_index": 9,
+              "intervals": 12,
+              "median": 0.027122104380273758,
+              "mean_ratio": 0.9998539670719573,
+              "maximum_ratio": 1.9080002420755338
+            },
+            {
+              "route_index": 10,
+              "intervals": 45,
+              "median": 0.02568751431009158,
+              "mean_ratio": 0.8895942844127201,
+              "maximum_ratio": 1.371419044426706
+            },
+            {
+              "route_index": 11,
+              "intervals": 3,
+              "median": 0.014178104007239357,
+              "mean_ratio": 0.7681303928061193,
+              "maximum_ratio": 1.4138019423410888
+            },
+            {
+              "route_index": 12,
+              "intervals": 19,
+              "median": 0.028331368230923606,
+              "mean_ratio": 0.9343781286088657,
+              "maximum_ratio": 1.3795497593240047
+            },
+            {
+              "route_index": 13,
+              "intervals": 16,
+              "median": 0.04414414885785342,
+              "mean_ratio": 1.7529027027013484,
+              "maximum_ratio": 3.509062410091592
+            },
+            {
+              "route_index": 14,
+              "intervals": 32,
+              "median": 0.027378291539470218,
+              "mean_ratio": 0.9518108413606022,
+              "maximum_ratio": 1.3161592333970866
+            },
+            {
+              "route_index": 15,
+              "intervals": 19,
+              "median": 0.04047131129192155,
+              "mean_ratio": 1.324048367785546,
+              "maximum_ratio": 1.7174978843401842
+            },
+            {
+              "route_index": 16,
+              "intervals": 29,
+              "median": 0.03737408141247357,
+              "mean_ratio": 1.0929015708273986,
+              "maximum_ratio": 1.7771733374498855
+            },
+            {
+              "route_index": 17,
+              "intervals": 19,
+              "median": 0.05394530059110787,
+              "mean_ratio": 1.758909237896012,
+              "maximum_ratio": 3.14130708873241
+            },
+            {
+              "route_index": 18,
+              "intervals": 10,
+              "median": 0.03337255528857933,
+              "mean_ratio": 1.1710795534611946,
+              "maximum_ratio": 1.4494569991945354
+            },
+            {
+              "route_index": 19,
+              "intervals": 9,
+              "median": 0.05600907906676747,
+              "mean_ratio": 1.6633913689065638,
+              "maximum_ratio": 2.12026355127668
+            },
+            {
+              "route_index": 20,
+              "intervals": 19,
+              "median": 0.041180151337896535,
+              "mean_ratio": 1.6714596485155209,
+              "maximum_ratio": 3.706067691637852
+            },
+            {
+              "route_index": 21,
+              "intervals": 2,
+              "median": 0.31812392262105904,
+              "mean_ratio": 10.688030482299991,
+              "maximum_ratio": 10.92665530023914
+            },
+            {
+              "route_index": 22,
+              "intervals": 15,
+              "median": 0.026203115173288605,
+              "mean_ratio": 1.1494672396380767,
+              "maximum_ratio": 2.134935348393266
+            },
+            {
+              "route_index": 23,
+              "intervals": 4,
+              "median": 0.07051005499299262,
+              "mean_ratio": 4.550977583544996,
+              "maximum_ratio": 11.778029866327065
+            },
+            {
+              "route_index": 24,
+              "intervals": 5,
+              "median": 0.032237343978816724,
+              "mean_ratio": 1.0669940954302046,
+              "maximum_ratio": 1.1148160223016719
+            },
+            {
+              "route_index": 25,
+              "intervals": 8,
+              "median": 0.02890139636698208,
+              "mean_ratio": 0.9543956865306076,
+              "maximum_ratio": 0.9699316423036788
+            },
+            {
+              "route_index": 26,
+              "intervals": 13,
+              "median": 0.03582790250912468,
+              "mean_ratio": 1.1091801983605303,
+              "maximum_ratio": 1.4557174519536358
+            }
+          ],
+          "geographic_order_inversions": 28,
+          "geographic_order_pairs": 3049,
+          "geographic_order_fraction": 0.009183338843286037,
+          "corridor_side_inversions": 36,
+          "corridor_side_pairs": 980,
+          "corridor_side_fraction": 0.0367346927523613,
+          "interval_outlier_ratio": 11.778029866327065,
+          "ink_close_station_pairs": 267
+        },
+        "opal": {
+          "city": "beijing",
+          "seed": 4421,
+          "cost": 13.413622867658374,
+          "loop_area_failures": 0,
+          "out_of_frame_stations": 0,
+          "crossings": 13,
+          "introduced_crossings": 10,
+          "angle_degrees": 4.4078887244659795,
+          "mean_turn_degrees": 18.36170211850675,
+          "bend_fraction": 0.48427674174308777,
+          "collapsed_station_pairs": 2,
+          "short_edge_fraction": 0.0,
+          "station_count": 411,
+          "edge_count": 499,
+          "max_coordinate": 0.85,
+          "station_chord_crossings": 13,
+          "path_angle_degrees": 5.0253646229171124e-14,
+          "max_path_angle_degrees": 3.994776679918177e-12,
+          "path_pieces": 721,
+          "meaningful_max_path_angle_degrees": 3.994776679918177e-12,
+          "near_zero_path_pieces": 0,
+          "finite_geometry": true,
+          "endpoints_preserved": true,
+          "angle_quality_pass": true,
+          "stations_preserved": true,
+          "edges_preserved": true,
+          "internal_corners": 222,
+          "corridors": 222,
+          "path_spacing_median": 0.02887784030695732,
+          "path_spacing_reference": 0.02887784030695732,
+          "path_spacing_p10": 0.01988916426106766,
+          "path_spacing_p90": 0.04219973570597573,
+          "path_spacing_maximum": 0.35492259215794875,
+          "path_spacing_p90_ratio": 1.4613189649022635,
+          "path_spacing_maximum_ratio": 12.290482542506474,
+          "path_spacing_short_fraction": 0.06212424849699399,
+          "path_spacing_long_fraction": 0.09218436873747494,
+          "path_spacing_routes": [
+            {
+              "route_index": 0,
+              "intervals": 7,
+              "median": 0.02084678605832382,
+              "mean_ratio": 0.7615704248114422,
+              "maximum_ratio": 0.9479907422435448
+            },
+            {
+              "route_index": 1,
+              "intervals": 35,
+              "median": 0.02643532598602799,
+              "mean_ratio": 0.9254862822261072,
+              "maximum_ratio": 1.3904441946359603
+            },
+            {
+              "route_index": 2,
+              "intervals": 18,
+              "median": 0.021187650603737306,
+              "mean_ratio": 0.8991022056640403,
+              "maximum_ratio": 1.441763776163795
+            },
+            {
+              "route_index": 3,
+              "intervals": 9,
+              "median": 0.031478461087207726,
+              "mean_ratio": 1.058934372615102,
+              "maximum_ratio": 1.4529175250972743
+            },
+            {
+              "route_index": 4,
+              "intervals": 34,
+              "median": 0.028761001476422507,
+              "mean_ratio": 0.9621489029141874,
+              "maximum_ratio": 1.2757239789801942
+            },
+            {
+              "route_index": 5,
+              "intervals": 22,
+              "median": 0.025719995287283616,
+              "mean_ratio": 0.946968601054807,
+              "maximum_ratio": 1.4255010130610903
+            },
+            {
+              "route_index": 6,
+              "intervals": 35,
+              "median": 0.03063902317548778,
+              "mean_ratio": 1.0040136801473933,
+              "maximum_ratio": 1.6015015959083023
+            },
+            {
+              "route_index": 7,
+              "intervals": 29,
+              "median": 0.021414495507524334,
+              "mean_ratio": 0.7894311358993851,
+              "maximum_ratio": 1.380365491584692
+            },
+            {
+              "route_index": 8,
+              "intervals": 34,
+              "median": 0.029584372303987472,
+              "mean_ratio": 0.9778561429241992,
+              "maximum_ratio": 1.4646167975294118
+            },
+            {
+              "route_index": 9,
+              "intervals": 12,
+              "median": 0.028546093242842956,
+              "mean_ratio": 0.9563029315239115,
+              "maximum_ratio": 1.1206976940707511
+            },
+            {
+              "route_index": 10,
+              "intervals": 45,
+              "median": 0.02434906522049981,
+              "mean_ratio": 0.872415173519559,
+              "maximum_ratio": 1.2810871610652836
+            },
+            {
+              "route_index": 11,
+              "intervals": 3,
+              "median": 0.017559338417498512,
+              "mean_ratio": 0.6928709324289483,
+              "maximum_ratio": 0.9285044431685452
+            },
+            {
+              "route_index": 12,
+              "intervals": 19,
+              "median": 0.025527074272474137,
+              "mean_ratio": 0.9539237045271831,
+              "maximum_ratio": 1.399513712951826
+            },
+            {
+              "route_index": 13,
+              "intervals": 16,
+              "median": 0.03654044488438288,
+              "mean_ratio": 1.7751195965840167,
+              "maximum_ratio": 3.5830568704040426
+            },
+            {
+              "route_index": 14,
+              "intervals": 32,
+              "median": 0.026082139404471585,
+              "mean_ratio": 0.942541904788919,
+              "maximum_ratio": 1.3502474685268155
+            },
+            {
+              "route_index": 15,
+              "intervals": 19,
+              "median": 0.03449306263280213,
+              "mean_ratio": 1.1683287163498943,
+              "maximum_ratio": 1.3597379334588982
+            },
+            {
+              "route_index": 16,
+              "intervals": 29,
+              "median": 0.03083026564769828,
+              "mean_ratio": 1.0896911955556354,
+              "maximum_ratio": 1.6318178466468551
+            },
+            {
+              "route_index": 17,
+              "intervals": 19,
+              "median": 0.052362729531405576,
+              "mean_ratio": 1.765109096829617,
+              "maximum_ratio": 3.0472107568909053
+            },
+            {
+              "route_index": 18,
+              "intervals": 10,
+              "median": 0.03123226767534427,
+              "mean_ratio": 1.1654007974591238,
+              "maximum_ratio": 1.464375418198647
+            },
+            {
+              "route_index": 19,
+              "intervals": 9,
+              "median": 0.05035463836806549,
+              "mean_ratio": 1.6067099731081196,
+              "maximum_ratio": 2.1694841880323072
+            },
+            {
+              "route_index": 20,
+              "intervals": 19,
+              "median": 0.04755920960400799,
+              "mean_ratio": 1.5995182885555566,
+              "maximum_ratio": 3.6147234127150374
+            },
+            {
+              "route_index": 21,
+              "intervals": 2,
+              "median": 0.33804986110053326,
+              "mean_ratio": 11.998342775853798,
+              "maximum_ratio": 12.290482542506474
+            },
+            {
+              "route_index": 22,
+              "intervals": 15,
+              "median": 0.025257690450579018,
+              "mean_ratio": 1.152123570420408,
+              "maximum_ratio": 2.2401672265125785
+            },
+            {
+              "route_index": 23,
+              "intervals": 4,
+              "median": 0.06339896169461906,
+              "mean_ratio": 4.249703180699371,
+              "maximum_ratio": 11.540490173187811
+            },
+            {
+              "route_index": 24,
+              "intervals": 5,
+              "median": 0.03133818773503305,
+              "mean_ratio": 1.096001710573056,
+              "maximum_ratio": 1.1589745719419011
+            },
+            {
+              "route_index": 25,
+              "intervals": 8,
+              "median": 0.023486105161366178,
+              "mean_ratio": 0.8132396587301921,
+              "maximum_ratio": 0.823744665873069
+            },
+            {
+              "route_index": 26,
+              "intervals": 13,
+              "median": 0.022356568491862516,
+              "mean_ratio": 0.9111391501059549,
+              "maximum_ratio": 1.3047752319609576
+            }
+          ],
+          "geographic_order_inversions": 13,
+          "geographic_order_pairs": 3049,
+          "geographic_order_fraction": 0.004263693001121283,
+          "corridor_side_inversions": 23,
+          "corridor_side_pairs": 980,
+          "corridor_side_fraction": 0.023469388484954834,
+          "interval_outlier_ratio": 12.290482542506474,
+          "ink_close_station_pairs": 327
+        }
+      }
+    },
+    {
+      "city": "wuxi",
+      "steps": {
+        "adamw": 30000,
+        "opal": 30000
+      },
+      "seed": 4421,
+      "extent": 0.94,
+      "source_network_sha256": "9ad3cc4b9c81c0c2971720f07d9db059ccac64a9288c076823946bd6da1feab5",
+      "inputs": {
+        "adamw": "d8845dd19cb7c2b5a107444562d2f8434f824d84642d2988e03732bb6557fc18",
+        "opal": "7cd4d791ec5487fe893f93e510939c1c9f5dd3cc42444818e161de1b030c683d"
+      },
+      "metrics": {
+        "adamw": {
+          "city": "wuxi",
+          "seed": 4421,
+          "cost": 5.52126031499222,
+          "loop_area_failures": 0,
+          "out_of_frame_stations": 0,
+          "crossings": 0,
+          "introduced_crossings": 0,
+          "angle_degrees": 2.4952730521381863,
+          "mean_turn_degrees": 11.87619280802395,
+          "bend_fraction": 0.3448275923728943,
+          "collapsed_station_pairs": 3,
+          "short_edge_fraction": 0.0,
+          "station_count": 89,
+          "edge_count": 92,
+          "max_coordinate": 0.85,
+          "station_chord_crossings": 0,
+          "path_angle_degrees": 1.799448954918098e-14,
+          "max_path_angle_degrees": 2.862499213317165e-13,
+          "path_pieces": 111,
+          "meaningful_max_path_angle_degrees": 2.862499213317165e-13,
+          "near_zero_path_pieces": 0,
+          "finite_geometry": true,
+          "endpoints_preserved": true,
+          "angle_quality_pass": true,
+          "stations_preserved": true,
+          "edges_preserved": true,
+          "internal_corners": 19,
+          "corridors": 19,
+          "path_spacing_median": 0.03353156120602546,
+          "path_spacing_reference": 0.03353156120602546,
+          "path_spacing_p10": 0.023403599778746658,
+          "path_spacing_p90": 0.052189149419279345,
+          "path_spacing_maximum": 0.08877587801383827,
+          "path_spacing_p90_ratio": 1.5564187154489306,
+          "path_spacing_maximum_ratio": 2.6475319019111363,
+          "path_spacing_short_fraction": 0.021739130434782608,
+          "path_spacing_long_fraction": 0.09782608695652174,
+          "path_spacing_routes": [
+            {
+              "route_index": 0,
+              "intervals": 9,
+              "median": 0.08601765097482594,
+              "mean_ratio": 2.567971804868063,
+              "maximum_ratio": 2.6475319019111363
+            },
+            {
+              "route_index": 1,
+              "intervals": 26,
+              "median": 0.03102487271314691,
+              "mean_ratio": 1.1235117398243664,
+              "maximum_ratio": 1.5599216402715081
+            },
+            {
+              "route_index": 2,
+              "intervals": 20,
+              "median": 0.02338354797100678,
+              "mean_ratio": 0.7053566542871181,
+              "maximum_ratio": 0.7624399276348243
+            },
+            {
+              "route_index": 3,
+              "intervals": 20,
+              "median": 0.03345470121943661,
+              "mean_ratio": 0.9213016189276906,
+              "maximum_ratio": 1.0856848280272995
+            },
+            {
+              "route_index": 4,
+              "intervals": 17,
+              "median": 0.03753627989317682,
+              "mean_ratio": 1.1764937520786953,
+              "maximum_ratio": 1.4522955025501911
+            }
+          ],
+          "geographic_order_inversions": 1,
+          "geographic_order_pairs": 644,
+          "geographic_order_fraction": 0.001552795059978962,
+          "corridor_side_inversions": 0,
+          "corridor_side_pairs": 120,
+          "corridor_side_fraction": 0.0,
+          "interval_outlier_ratio": 2.6475319019111363,
+          "ink_close_station_pairs": 27
+        },
+        "opal": {
+          "city": "wuxi",
+          "seed": 4421,
+          "cost": 6.869774996108522,
+          "loop_area_failures": 0,
+          "out_of_frame_stations": 0,
+          "crossings": 1,
+          "introduced_crossings": 1,
+          "angle_degrees": 2.3953087863653444,
+          "mean_turn_degrees": 13.460553067815392,
+          "bend_fraction": 0.36781609058380127,
+          "collapsed_station_pairs": 2,
+          "short_edge_fraction": 0.0,
+          "station_count": 89,
+          "edge_count": 92,
+          "max_coordinate": 0.85,
+          "station_chord_crossings": 1,
+          "path_angle_degrees": 3.941615980242287e-14,
+          "max_path_angle_degrees": 9.287219669873468e-13,
+          "path_pieces": 112,
+          "meaningful_max_path_angle_degrees": 9.287219669873468e-13,
+          "near_zero_path_pieces": 0,
+          "finite_geometry": true,
+          "endpoints_preserved": true,
+          "angle_quality_pass": true,
+          "stations_preserved": true,
+          "edges_preserved": true,
+          "internal_corners": 20,
+          "corridors": 20,
+          "path_spacing_median": 0.03402529622184825,
+          "path_spacing_reference": 0.03402529622184825,
+          "path_spacing_p10": 0.02498604094125522,
+          "path_spacing_p90": 0.05436862191047495,
+          "path_spacing_maximum": 0.1249780869628491,
+          "path_spacing_p90_ratio": 1.5978882757107016,
+          "path_spacing_maximum_ratio": 3.6730932817742357,
+          "path_spacing_short_fraction": 0.043478260869565216,
+          "path_spacing_long_fraction": 0.10869565217391304,
+          "path_spacing_routes": [
+            {
+              "route_index": 0,
+              "intervals": 9,
+              "median": 0.07971298547480982,
+              "mean_ratio": 2.6315435744639624,
+              "maximum_ratio": 3.6730932817742357
+            },
+            {
+              "route_index": 1,
+              "intervals": 26,
+              "median": 0.03402529622184825,
+              "mean_ratio": 1.0866247983273456,
+              "maximum_ratio": 1.6052045369761556
+            },
+            {
+              "route_index": 2,
+              "intervals": 20,
+              "median": 0.026325388277361514,
+              "mean_ratio": 0.7687652489941883,
+              "maximum_ratio": 0.8327345834629523
+            },
+            {
+              "route_index": 3,
+              "intervals": 20,
+              "median": 0.03379582501561207,
+              "mean_ratio": 0.9265314699839806,
+              "maximum_ratio": 1.1083657165967478
+            },
+            {
+              "route_index": 4,
+              "intervals": 17,
+              "median": 0.0400594735718436,
+              "mean_ratio": 1.157254564563544,
+              "maximum_ratio": 1.312440547632205
+            }
+          ],
+          "geographic_order_inversions": 29,
+          "geographic_order_pairs": 644,
+          "geographic_order_fraction": 0.04503105580806732,
+          "corridor_side_inversions": 6,
+          "corridor_side_pairs": 120,
+          "corridor_side_fraction": 0.05000000074505806,
+          "interval_outlier_ratio": 3.6730932817742357,
+          "ink_close_station_pairs": 20
+        }
+      }
+    },
+    {
+      "city": "xian",
+      "steps": {
+        "adamw": 30000,
+        "opal": 30000
+      },
+      "seed": 4421,
+      "extent": 0.94,
+      "source_network_sha256": "3999f98f20b016dd203d5f002be40bc7c33f1552c41d824e94042a45253b8d43",
+      "inputs": {
+        "adamw": "39e6237f079230254ec3c0e1bb9329ed7f1e8c83d95de8d28f95f135b7c2234b",
+        "opal": "4a28fdf805242bbb5d85d9d4e6f6af9a2926202178116a36926122228c78860c"
+      },
+      "metrics": {
+        "adamw": {
+          "city": "xian",
+          "seed": 4421,
+          "cost": 4.775172343317431,
+          "loop_area_failures": 1,
+          "out_of_frame_stations": 0,
+          "crossings": 0,
+          "introduced_crossings": 0,
+          "angle_degrees": 3.3373655666029745,
+          "mean_turn_degrees": 14.337078801844406,
+          "bend_fraction": 0.4182509481906891,
+          "collapsed_station_pairs": 1,
+          "short_edge_fraction": 0.0,
+          "station_count": 247,
+          "edge_count": 274,
+          "max_coordinate": 0.85,
+          "station_chord_crossings": 1,
+          "path_angle_degrees": 4.745139519197381e-14,
+          "max_path_angle_degrees": 5.680470661093841e-12,
+          "path_pieces": 359,
+          "meaningful_max_path_angle_degrees": 5.680470661093841e-12,
+          "near_zero_path_pieces": 0,
+          "finite_geometry": true,
+          "endpoints_preserved": true,
+          "angle_quality_pass": true,
+          "stations_preserved": true,
+          "edges_preserved": true,
+          "internal_corners": 85,
+          "corridors": 85,
+          "path_spacing_median": 0.04312726974654035,
+          "path_spacing_reference": 0.04312726974654035,
+          "path_spacing_p10": 0.032259554917035756,
+          "path_spacing_p90": 0.056392712500080724,
+          "path_spacing_maximum": 0.14711423471268495,
+          "path_spacing_p90_ratio": 1.3075882807212602,
+          "path_spacing_maximum_ratio": 3.4111650372786784,
+          "path_spacing_short_fraction": 0.032846715328467155,
+          "path_spacing_long_fraction": 0.0364963503649635,
+          "path_spacing_routes": [
+            {
+              "route_index": 0,
+              "intervals": 29,
+              "median": 0.04377123086767587,
+              "mean_ratio": 1.0431198771550543,
+              "maximum_ratio": 1.4107630251882055
+            },
+            {
+              "route_index": 1,
+              "intervals": 24,
+              "median": 0.04758026941270055,
+              "mean_ratio": 1.1446978174404,
+              "maximum_ratio": 1.8686918816839198
+            },
+            {
+              "route_index": 2,
+              "intervals": 25,
+              "median": 0.04349808768608074,
+              "mean_ratio": 1.0371308660576979,
+              "maximum_ratio": 1.3941281060130475
+            },
+            {
+              "route_index": 3,
+              "intervals": 28,
+              "median": 0.03737517784153266,
+              "mean_ratio": 0.8640837989295601,
+              "maximum_ratio": 1.278159009264433
+            },
+            {
+              "route_index": 4,
+              "intervals": 33,
+              "median": 0.043024521467643684,
+              "mean_ratio": 0.9104349555402625,
+              "maximum_ratio": 1.1534945734176187
+            },
+            {
+              "route_index": 5,
+              "intervals": 31,
+              "median": 0.03474239620046217,
+              "mean_ratio": 0.8428816474849353,
+              "maximum_ratio": 1.2992331076977257
+            },
+            {
+              "route_index": 6,
+              "intervals": 37,
+              "median": 0.04075893480003015,
+              "mean_ratio": 0.9669632580674893,
+              "maximum_ratio": 1.2536507422786611
+            },
+            {
+              "route_index": 7,
+              "intervals": 14,
+              "median": 0.04204187275360914,
+              "mean_ratio": 1.0413737398024416,
+              "maximum_ratio": 1.3225243214418525
+            },
+            {
+              "route_index": 8,
+              "intervals": 16,
+              "median": 0.05460447664031892,
+              "mean_ratio": 1.2739784649496209,
+              "maximum_ratio": 1.3760331448730239
+            },
+            {
+              "route_index": 9,
+              "intervals": 17,
+              "median": 0.05526939070544043,
+              "mean_ratio": 1.3926495669442536,
+              "maximum_ratio": 3.4111650372786784
+            },
+            {
+              "route_index": 10,
+              "intervals": 12,
+              "median": 0.04686471615535697,
+              "mean_ratio": 1.1900239900795733,
+              "maximum_ratio": 1.396449633299185
+            },
+            {
+              "route_index": 11,
+              "intervals": 8,
+              "median": 0.050795343164147334,
+              "mean_ratio": 1.2611528801434093,
+              "maximum_ratio": 1.6059036942766536
+            }
+          ],
+          "geographic_order_inversions": 2,
+          "geographic_order_pairs": 1705,
+          "geographic_order_fraction": 0.0011730205733329058,
+          "corridor_side_inversions": 8,
+          "corridor_side_pairs": 523,
+          "corridor_side_fraction": 0.01529636699706316,
+          "interval_outlier_ratio": 3.4111650372786784,
+          "ink_close_station_pairs": 18
+        },
+        "opal": {
+          "city": "xian",
+          "seed": 4421,
+          "cost": 4.2517792764440845,
+          "loop_area_failures": 1,
+          "out_of_frame_stations": 0,
+          "crossings": 0,
+          "introduced_crossings": 0,
+          "angle_degrees": 3.1054961531827954,
+          "mean_turn_degrees": 14.950678866748122,
+          "bend_fraction": 0.41444867849349976,
+          "collapsed_station_pairs": 1,
+          "short_edge_fraction": 0.0,
+          "station_count": 247,
+          "edge_count": 274,
+          "max_coordinate": 0.85,
+          "station_chord_crossings": 1,
+          "path_angle_degrees": 4.5740242187013996e-14,
+          "max_path_angle_degrees": 1.7302217467161532e-12,
+          "path_pieces": 362,
+          "meaningful_max_path_angle_degrees": 1.7302217467161532e-12,
+          "near_zero_path_pieces": 0,
+          "finite_geometry": true,
+          "endpoints_preserved": true,
+          "angle_quality_pass": true,
+          "stations_preserved": true,
+          "edges_preserved": true,
+          "internal_corners": 88,
+          "corridors": 88,
+          "path_spacing_median": 0.0434863251300936,
+          "path_spacing_reference": 0.0434863251300936,
+          "path_spacing_p10": 0.03400893484976071,
+          "path_spacing_p90": 0.057987746265323124,
+          "path_spacing_maximum": 0.14542010610211686,
+          "path_spacing_p90_ratio": 1.3334708346094342,
+          "path_spacing_maximum_ratio": 3.3440421941168488,
+          "path_spacing_short_fraction": 0.025547445255474453,
+          "path_spacing_long_fraction": 0.043795620437956206,
+          "path_spacing_routes": [
+            {
+              "route_index": 0,
+              "intervals": 29,
+              "median": 0.0459968805367945,
+              "mean_ratio": 1.0755344203855983,
+              "maximum_ratio": 1.4384191903665222
+            },
+            {
+              "route_index": 1,
+              "intervals": 24,
+              "median": 0.04858421581644848,
+              "mean_ratio": 1.162558229716408,
+              "maximum_ratio": 1.9518171678170515
+            },
+            {
+              "route_index": 2,
+              "intervals": 25,
+              "median": 0.044371419323795416,
+              "mean_ratio": 1.0635747425111655,
+              "maximum_ratio": 1.7272750946245734
+            },
+            {
+              "route_index": 3,
+              "intervals": 28,
+              "median": 0.034426934783581366,
+              "mean_ratio": 0.8650486185273704,
+              "maximum_ratio": 1.3346996322420122
+            },
+            {
+              "route_index": 4,
+              "intervals": 33,
+              "median": 0.039704382542657346,
+              "mean_ratio": 0.9178653760467778,
+              "maximum_ratio": 1.1825024928333083
+            },
+            {
+              "route_index": 5,
+              "intervals": 31,
+              "median": 0.03527297629915992,
+              "mean_ratio": 0.8801576618171076,
+              "maximum_ratio": 1.3408163927990469
+            },
+            {
+              "route_index": 6,
+              "intervals": 37,
+              "median": 0.04100795191909895,
+              "mean_ratio": 0.9859208106189786,
+              "maximum_ratio": 1.341685536484272
+            },
+            {
+              "route_index": 7,
+              "intervals": 14,
+              "median": 0.040135868226126706,
+              "mean_ratio": 0.9570648714377337,
+              "maximum_ratio": 1.1316712579847934
+            },
+            {
+              "route_index": 8,
+              "intervals": 16,
+              "median": 0.04615833368445597,
+              "mean_ratio": 1.2798286658037612,
+              "maximum_ratio": 3.3440421941168488
+            },
+            {
+              "route_index": 9,
+              "intervals": 17,
+              "median": 0.06165192319959267,
+              "mean_ratio": 1.474918875943237,
+              "maximum_ratio": 2.51995877316338
+            },
+            {
+              "route_index": 10,
+              "intervals": 12,
+              "median": 0.04741457024273661,
+              "mean_ratio": 1.2087178884150314,
+              "maximum_ratio": 1.5075461736441165
+            },
+            {
+              "route_index": 11,
+              "intervals": 8,
+              "median": 0.05203184511945413,
+              "mean_ratio": 1.2390451460315965,
+              "maximum_ratio": 1.661803115642532
+            }
+          ],
+          "geographic_order_inversions": 0,
+          "geographic_order_pairs": 1705,
+          "geographic_order_fraction": 0.0,
+          "corridor_side_inversions": 5,
+          "corridor_side_pairs": 523,
+          "corridor_side_fraction": 0.009560229256749153,
+          "interval_outlier_ratio": 3.3440421941168488,
+          "ink_close_station_pairs": 15
+        }
+      }
+    },
+    {
+      "city": "macau",
+      "steps": {
+        "adamw": 30000,
+        "opal": 30000
+      },
+      "seed": 4421,
+      "extent": 0.94,
+      "source_network_sha256": "edba99098484b70e56998a2a7412e0fb8bb7995b87f0fcd8b44d8a6c4aac385b",
+      "inputs": {
+        "adamw": "07941e2bdfcdfb2a899f20a98c610c8b159f00528de001a728bb5b7941523022",
+        "opal": "a4438aae46dcef6ea056f9c73535e8566a83d2afd9cab4f79722ff8e666c136d"
+      },
+      "metrics": {
+        "adamw": {
+          "city": "macau",
+          "seed": 4421,
+          "cost": 1.5094397715527177,
+          "loop_area_failures": 0,
+          "out_of_frame_stations": 0,
+          "crossings": 0,
+          "introduced_crossings": 0,
+          "angle_degrees": 3.6675810290173865,
+          "mean_turn_degrees": 25.787532139254562,
+          "bend_fraction": 0.4545454680919647,
+          "collapsed_station_pairs": 0,
+          "short_edge_fraction": 0.0,
+          "station_count": 15,
+          "edge_count": 14,
+          "max_coordinate": 0.85,
+          "station_chord_crossings": 0,
+          "path_angle_degrees": 4.5436495449478804e-15,
+          "max_path_angle_degrees": 3.180554681463517e-14,
+          "path_pieces": 21,
+          "meaningful_max_path_angle_degrees": 3.180554681463517e-14,
+          "near_zero_path_pieces": 0,
+          "finite_geometry": true,
+          "endpoints_preserved": true,
+          "angle_quality_pass": true,
+          "stations_preserved": true,
+          "edges_preserved": true,
+          "internal_corners": 7,
+          "corridors": 7,
+          "path_spacing_median": 0.2062834579238054,
+          "path_spacing_reference": 0.2062834579238054,
+          "path_spacing_p10": 0.19165850961247116,
+          "path_spacing_p90": 0.33246913278310286,
+          "path_spacing_maximum": 0.6133006347250622,
+          "path_spacing_p90_ratio": 1.611710100893822,
+          "path_spacing_maximum_ratio": 2.9730965386065815,
+          "path_spacing_short_fraction": 0.0,
+          "path_spacing_long_fraction": 0.14285714285714285,
+          "path_spacing_routes": [
+            {
+              "route_index": 0,
+              "intervals": 1,
+              "median": 0.2801489395095374,
+              "mean_ratio": 1.3580775808645575,
+              "maximum_ratio": 1.3580775808645575
+            },
+            {
+              "route_index": 1,
+              "intervals": 1,
+              "median": 0.25276872697606456,
+              "mean_ratio": 1.2253465669042127,
+              "maximum_ratio": 1.2253465669042127
+            },
+            {
+              "route_index": 2,
+              "intervals": 12,
+              "median": 0.2060163498981004,
+              "mean_ratio": 1.1934463971508285,
+              "maximum_ratio": 2.9730965386065815
+            }
+          ],
+          "geographic_order_inversions": 0,
+          "geographic_order_pairs": 71,
+          "geographic_order_fraction": 0.0,
+          "corridor_side_inversions": 0,
+          "corridor_side_pairs": 4,
+          "corridor_side_fraction": 0.0,
+          "interval_outlier_ratio": 2.9730965386065815,
+          "ink_close_station_pairs": 0
+        },
+        "opal": {
+          "city": "macau",
+          "seed": 4421,
+          "cost": 1.038489492723157,
+          "loop_area_failures": 0,
+          "out_of_frame_stations": 0,
+          "crossings": 0,
+          "introduced_crossings": 0,
+          "angle_degrees": 7.263395758751099,
+          "mean_turn_degrees": 34.37256407985245,
+          "bend_fraction": 0.7272727489471436,
+          "collapsed_station_pairs": 0,
+          "short_edge_fraction": 0.0,
+          "station_count": 15,
+          "edge_count": 14,
+          "max_coordinate": 0.85,
+          "station_chord_crossings": 0,
+          "path_angle_degrees": 1.7348480080710092e-15,
+          "max_path_angle_degrees": 2.5444437451708134e-14,
+          "path_pieces": 22,
+          "meaningful_max_path_angle_degrees": 2.5444437451708134e-14,
+          "near_zero_path_pieces": 0,
+          "finite_geometry": true,
+          "endpoints_preserved": true,
+          "angle_quality_pass": true,
+          "stations_preserved": true,
+          "edges_preserved": true,
+          "internal_corners": 8,
+          "corridors": 8,
+          "path_spacing_median": 0.23328907568026436,
+          "path_spacing_reference": 0.23328907568026436,
+          "path_spacing_p10": 0.17859697196816074,
+          "path_spacing_p90": 0.31911147894840863,
+          "path_spacing_maximum": 0.38166069269129255,
+          "path_spacing_p90_ratio": 1.367880077615673,
+          "path_spacing_maximum_ratio": 1.6359989921447489,
+          "path_spacing_short_fraction": 0.07142857142857142,
+          "path_spacing_long_fraction": 0.07142857142857142,
+          "path_spacing_routes": [
+            {
+              "route_index": 0,
+              "intervals": 1,
+              "median": 0.1309646051683266,
+              "mean_ratio": 0.5613833600499187,
+              "maximum_ratio": 0.5613833600499187
+            },
+            {
+              "route_index": 1,
+              "intervals": 1,
+              "median": 0.3028549735096465,
+              "mean_ratio": 1.2981961226711107,
+              "maximum_ratio": 1.2981961226711107
+            },
+            {
+              "route_index": 2,
+              "intervals": 12,
+              "median": 0.23328907568026436,
+              "mean_ratio": 1.0329032607750714,
+              "maximum_ratio": 1.6359989921447489
+            }
+          ],
+          "geographic_order_inversions": 0,
+          "geographic_order_pairs": 71,
+          "geographic_order_fraction": 0.0,
+          "corridor_side_inversions": 0,
+          "corridor_side_pairs": 4,
+          "corridor_side_fraction": 0.0,
+          "interval_outlier_ratio": 1.6359989921447489,
+          "ink_close_station_pairs": 0
+        }
+      }
+    }
+  ],
+  "inference_job": 3282828,
+  "inference_device": "cpu",
+  "checkpoint_role": "Final update 30000, not selected best",
+  "sampling_note": "Both arms use CPU seed 4421; CPU noise is not identical to prior CUDA samples with the same numeric seed."
+}

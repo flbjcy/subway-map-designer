@@ -8,7 +8,7 @@ This project learns to turn geographic rail networks into schematic maps with lo
 
 ![Boston geographic input and generated map](figures/boston.svg)
 
-The Boston example uses the spacing model at 42,032 updates, EMA weights, seed 4421 and 24 DDIM steps. It is the latest saved spacing checkpoint. The gallery defaults to spacing and offers the selected control at 41,000 updates and side-by-side comparisons for every city. Boston is excluded from training but has been inspected during development.
+The Boston example uses the spacing model at 42,032 updates, EMA weights, seed 4421 and 24 DDIM steps. It is the latest saved spacing checkpoint. Each gallery city shows four drawings in a 2×2 grid, with spacing first, followed by the selected control at 41,000 updates and the final 30,000-update AdamW and OPAL models. Opening a city also shows its geographic input. Boston is excluded from training but has been inspected during development.
 
 ## Model
 

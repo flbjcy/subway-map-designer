@@ -23,3 +23,9 @@ The exact local curation chain uses `prepare`, `prepare_v4`, `prepare_v5`, `cura
 Checks cover station identity, route connectivity, transfer representation and finite coordinates before geometric quality. Visual-review gates cover directions, collapsed segments, overlaps, spacing and unnecessary turns. Passing a source-consistency check does not certify current operator service coverage.
 
 Never merge stations only because their names match. Preserve canonical IDs, resolve conflicting coordinates explicitly, and keep cross-source city versions together. The five reserved city groups must not enter training.
+
+## Expanded gallery inputs
+
+The 212 geographic snapshots in [gallery-openstreetmap](gallery-openstreetmap/) were prepared for gallery inference only. They do not modify the frozen training split. The manifest records source hashes, canonical station IDs, resolved stop-area aliases and input hashes. Sources are the Organic Maps topology snapshots and exact station coordinates/boundaries from the public OpenStreetMap API. These derived geographic records are © OpenStreetMap contributors, ODbL.
+
+Station names are never used for approximate identity matching. Different platform IDs remain separate; a stop-area alias is accepted only when its relation contains exactly one canonical station. Polygon stations use the center of their explicit boundary. This checks source identity and connectivity, not current operator service coverage. Staten Island Railway uses its complete 21-station all-stop route. The complete gallery and model failure exclusions are recorded in [the gallery catalog](../results/2026-11-30/gallery-catalog.json) and [expansion validation](../results/2026-11-30/gallery-expansion-validation.json).

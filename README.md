@@ -58,7 +58,7 @@ Boston, Beijing, Wuxi, Macau and Xi’an remain excluded from training. All vers
 
 ## Experiments and limitations
 
-The [November 30 results](docs/results-2026-11-30.md) include the selected control, the latest spacing snapshot, and a fixed-seed gallery of 114 network inputs. The main runs saved 42,853 and 42,032 updates; neither is reported as a completed 50,000-update run.
+The [November 30 results](docs/results-2026-11-30.md) include the selected control, the latest spacing snapshot, and a fixed-seed gallery of 329 network inputs. The main runs saved 42,853 and 42,032 updates; neither is reported as a completed 50,000-update run.
 
 The [experiment guide](docs/experiments.md) identifies the current configs and explains training and inference. The blog records earlier failures as well as promising outputs. Saved figures are rendered from model coordinates without manual straightening. Checkpoint update counts are explicit; a planned 50,000-update run is not represented as complete.
 

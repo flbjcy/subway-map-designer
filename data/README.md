@@ -29,3 +29,11 @@ Never merge stations only because their names match. Preserve canonical IDs, res
 The 212 geographic snapshots in [gallery-openstreetmap](gallery-openstreetmap/) were prepared for gallery inference only. They do not modify the frozen training split. The manifest records source hashes, canonical station IDs, resolved stop-area aliases and input hashes. Sources are the Organic Maps topology snapshots and exact station coordinates/boundaries from the public OpenStreetMap API. These derived geographic records are © OpenStreetMap contributors, ODbL.
 
 Station names are never used for approximate identity matching. Different platform IDs remain separate; a stop-area alias is accepted only when its relation contains exactly one canonical station. Polygon stations use the center of their explicit boundary. This checks source identity and connectivity, not current operator service coverage. Staten Island Railway uses its complete 21-station all-stop route. The complete gallery and model failure exclusions are recorded in [the gallery catalog](../results/2026-11-30/gallery-catalog.json) and [expansion validation](../results/2026-11-30/gallery-expansion-validation.json).
+
+## Singapore and tramway additions — December 1
+
+[Three additional gallery inputs](gallery-trams-singapore/) bring the gallery to 332 network snapshots. These are inference inputs only; the training split is unchanged. The manifest and source audit record the sources, station identities and route patterns.
+
+Belgrade uses the city's [official GTFS feed](https://data.gov.rs/sr/datasets/gradski-javni-prevoz-u-beogradu-gtfs/), version 34, under the Serbian Open Data Licence. Its 150 tram stop points and 165 connections retain the feed's separate directional platforms. Only tram routes are included. Display colors distinguish routes and are not official operator colors.
+
+Sarajevo uses OpenStreetMap route relations for six tram lines, checked against the [GRAS route list](https://gras.ba/sektori/). Its 45 stop points and 49 connections retain OSM identities. Singapore reuses the previously collected 197-station geographic snapshot. These two derived inputs are © OpenStreetMap contributors, ODbL 1.0. These are source snapshots, not guarantees of current service coverage.

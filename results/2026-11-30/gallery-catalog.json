@@ -1753,6 +1753,93 @@
     "display_name": "Beijing · 北京"
   },
   {
+    "id": "belgrade",
+    "name": "Belgrade",
+    "country": "Serbia",
+    "split": "Additional inference",
+    "stations": 150,
+    "connections": 165,
+    "crossings": 58,
+    "introduced": 23,
+    "close": 17,
+    "step": 41000,
+    "centroid": [
+      20.454811535232665,
+      44.79699000319267
+    ],
+    "source": "Belgrade city official GTFS tram feed, version 34",
+    "source_key": "geo__belgrade__tram",
+    "coordinate_source": "https://data.gov.rs/sr/datasets/gradski-javni-prevoz-u-beogradu-gtfs/",
+    "checkpoint_sha256": "8155446b7b2be7a492624996135f6f8cab3c3448fa9a63e7f3acea945267286c",
+    "input_sha256": "8cd31e10211a45ba7603898f9154717a9f3b4585ae94deaff394ac7b485e83a1",
+    "models": {
+      "control": {
+        "crossings": 58,
+        "introduced": 23,
+        "close": 17,
+        "step": 41000,
+        "checkpoint_sha256": "8155446b7b2be7a492624996135f6f8cab3c3448fa9a63e7f3acea945267286c",
+        "device": "cpu",
+        "seed": 4421,
+        "sampling_steps": 24,
+        "crowded_pairs": null,
+        "interval_ratio": null,
+        "decoder_revision": "closed-loop-junction-v1",
+        "decoder_patch_sha256": "c83060e1e715892af0d0a7980733fd21c8d0e5091cb2da59e546fa60ad6dc698"
+      },
+      "spacing": {
+        "crossings": 68,
+        "introduced": 43,
+        "close": 13,
+        "step": 42032,
+        "checkpoint_sha256": "0a37b12e93a379c371794a564c3fa7aa1e722f903c9adac21d29656ba5c902cc",
+        "device": "cpu",
+        "seed": 4421,
+        "sampling_steps": 24,
+        "crowded_pairs": null,
+        "interval_ratio": null,
+        "decoder_revision": "closed-loop-junction-v1",
+        "decoder_patch_sha256": "c83060e1e715892af0d0a7980733fd21c8d0e5091cb2da59e546fa60ad6dc698"
+      },
+      "adamw": {
+        "crossings": 62,
+        "introduced": 41,
+        "close": 20,
+        "step": 30000,
+        "checkpoint_sha256": "d63540253dcd7d15d1d16025d93190799c70edbd59b3a7a564e656f626462f55",
+        "device": "cpu",
+        "seed": 4421,
+        "sampling_steps": 24,
+        "crowded_pairs": 74,
+        "interval_ratio": 3.964679878962517,
+        "decoder_revision": "closed-loop-junction-v1",
+        "decoder_patch_sha256": "c83060e1e715892af0d0a7980733fd21c8d0e5091cb2da59e546fa60ad6dc698"
+      },
+      "opal": {
+        "crossings": 62,
+        "introduced": 25,
+        "close": 12,
+        "step": 30000,
+        "checkpoint_sha256": "0b69911cae6b2d5776d1c2ec09a8f2e2dacdc64d6adf6d1ed89151722e8c7942",
+        "device": "cpu",
+        "seed": 4421,
+        "sampling_steps": 24,
+        "crowded_pairs": 62,
+        "interval_ratio": 4.0775270184834405,
+        "decoder_revision": "closed-loop-junction-v1",
+        "decoder_patch_sha256": "c83060e1e715892af0d0a7980733fd21c8d0e5091cb2da59e546fa60ad6dc698"
+      }
+    },
+    "local_names": [
+      {
+        "lang": "sr-Cyrl",
+        "name": "Београд"
+      }
+    ],
+    "display_name": "Belgrade · Београд",
+    "mode": "tram"
+  },
+  {
     "id": "belo_horizonte",
     "name": "Belo Horizonte",
     "country": "Brazil",
@@ -19105,6 +19192,93 @@
     "display_name": "Sapporo · 札幌"
   },
   {
+    "id": "sarajevo",
+    "name": "Sarajevo",
+    "country": "Bosnia and Herzegovina",
+    "split": "Additional inference",
+    "stations": 45,
+    "connections": 49,
+    "crossings": 5,
+    "introduced": 2,
+    "close": 1,
+    "step": 41000,
+    "centroid": [
+      18.37528954,
+      43.85021996
+    ],
+    "source": "OpenStreetMap tram route relations, checked against GRAS route list",
+    "source_key": "geo__sarajevo__tram",
+    "coordinate_source": "https://gras.ba/sektori/",
+    "checkpoint_sha256": "8155446b7b2be7a492624996135f6f8cab3c3448fa9a63e7f3acea945267286c",
+    "input_sha256": "bfefe9e5d32a867cf8eb2b70f598854efd3d5f379011b365a88b50d942dfd529",
+    "models": {
+      "control": {
+        "crossings": 5,
+        "introduced": 2,
+        "close": 1,
+        "step": 41000,
+        "checkpoint_sha256": "8155446b7b2be7a492624996135f6f8cab3c3448fa9a63e7f3acea945267286c",
+        "device": "cpu",
+        "seed": 4421,
+        "sampling_steps": 24,
+        "crowded_pairs": null,
+        "interval_ratio": null,
+        "decoder_revision": "closed-loop-junction-v1",
+        "decoder_patch_sha256": "c83060e1e715892af0d0a7980733fd21c8d0e5091cb2da59e546fa60ad6dc698"
+      },
+      "spacing": {
+        "crossings": 9,
+        "introduced": 5,
+        "close": 1,
+        "step": 42032,
+        "checkpoint_sha256": "0a37b12e93a379c371794a564c3fa7aa1e722f903c9adac21d29656ba5c902cc",
+        "device": "cpu",
+        "seed": 4421,
+        "sampling_steps": 24,
+        "crowded_pairs": null,
+        "interval_ratio": null,
+        "decoder_revision": "closed-loop-junction-v1",
+        "decoder_patch_sha256": "c83060e1e715892af0d0a7980733fd21c8d0e5091cb2da59e546fa60ad6dc698"
+      },
+      "adamw": {
+        "crossings": 6,
+        "introduced": 6,
+        "close": 2,
+        "step": 30000,
+        "checkpoint_sha256": "d63540253dcd7d15d1d16025d93190799c70edbd59b3a7a564e656f626462f55",
+        "device": "cpu",
+        "seed": 4421,
+        "sampling_steps": 24,
+        "crowded_pairs": 7,
+        "interval_ratio": 1.3852571141309706,
+        "decoder_revision": "closed-loop-junction-v1",
+        "decoder_patch_sha256": "c83060e1e715892af0d0a7980733fd21c8d0e5091cb2da59e546fa60ad6dc698"
+      },
+      "opal": {
+        "crossings": 10,
+        "introduced": 8,
+        "close": 1,
+        "step": 30000,
+        "checkpoint_sha256": "0b69911cae6b2d5776d1c2ec09a8f2e2dacdc64d6adf6d1ed89151722e8c7942",
+        "device": "cpu",
+        "seed": 4421,
+        "sampling_steps": 24,
+        "crowded_pairs": 12,
+        "interval_ratio": 1.529365432306566,
+        "decoder_revision": "closed-loop-junction-v1",
+        "decoder_patch_sha256": "c83060e1e715892af0d0a7980733fd21c8d0e5091cb2da59e546fa60ad6dc698"
+      }
+    },
+    "local_names": [
+      {
+        "lang": "sr-Cyrl",
+        "name": "Сарајево"
+      }
+    ],
+    "display_name": "Sarajevo · Сарајево",
+    "mode": "tram"
+  },
+  {
     "id": "seattle",
     "name": "Seattle",
     "country": "United States",
@@ -19956,6 +20130,100 @@
       }
     ],
     "display_name": "Shiraz · شیراز"
+  },
+  {
+    "id": "singapore",
+    "name": "Singapore",
+    "country": "Singapore",
+    "split": "Additional inference",
+    "stations": 197,
+    "connections": 222,
+    "crossings": 7,
+    "introduced": 6,
+    "close": 2,
+    "step": 41000,
+    "centroid": [
+      103.84668429018231,
+      1.3420620235037986
+    ],
+    "source": "OpenStreetMap / Organic Maps; identity-reconciled geographic snapshot",
+    "source_key": "singapore",
+    "coordinate_source": "https://cdn.organicmaps.app/subway/singapore.geojson",
+    "checkpoint_sha256": "8155446b7b2be7a492624996135f6f8cab3c3448fa9a63e7f3acea945267286c",
+    "input_sha256": "fddda62d6a55c41e87f79b43427fe77eb782a7248c3f257147058fc9425970bc",
+    "models": {
+      "control": {
+        "crossings": 7,
+        "introduced": 6,
+        "close": 2,
+        "step": 41000,
+        "checkpoint_sha256": "8155446b7b2be7a492624996135f6f8cab3c3448fa9a63e7f3acea945267286c",
+        "device": "cpu",
+        "seed": 4421,
+        "sampling_steps": 24,
+        "crowded_pairs": null,
+        "interval_ratio": null,
+        "decoder_revision": "closed-loop-junction-v1",
+        "decoder_patch_sha256": "c83060e1e715892af0d0a7980733fd21c8d0e5091cb2da59e546fa60ad6dc698"
+      },
+      "spacing": {
+        "crossings": 14,
+        "introduced": 14,
+        "close": 3,
+        "step": 42032,
+        "checkpoint_sha256": "0a37b12e93a379c371794a564c3fa7aa1e722f903c9adac21d29656ba5c902cc",
+        "device": "cpu",
+        "seed": 4421,
+        "sampling_steps": 24,
+        "crowded_pairs": null,
+        "interval_ratio": null,
+        "decoder_revision": "closed-loop-junction-v1",
+        "decoder_patch_sha256": "c83060e1e715892af0d0a7980733fd21c8d0e5091cb2da59e546fa60ad6dc698"
+      },
+      "adamw": {
+        "crossings": 14,
+        "introduced": 13,
+        "close": 1,
+        "step": 30000,
+        "checkpoint_sha256": "d63540253dcd7d15d1d16025d93190799c70edbd59b3a7a564e656f626462f55",
+        "device": "cpu",
+        "seed": 4421,
+        "sampling_steps": 24,
+        "crowded_pairs": 88,
+        "interval_ratio": 4.767350273651148,
+        "decoder_revision": "closed-loop-junction-v1",
+        "decoder_patch_sha256": "c83060e1e715892af0d0a7980733fd21c8d0e5091cb2da59e546fa60ad6dc698"
+      },
+      "opal": {
+        "crossings": 21,
+        "introduced": 21,
+        "close": 2,
+        "step": 30000,
+        "checkpoint_sha256": "0b69911cae6b2d5776d1c2ec09a8f2e2dacdc64d6adf6d1ed89151722e8c7942",
+        "device": "cpu",
+        "seed": 4421,
+        "sampling_steps": 24,
+        "crowded_pairs": 111,
+        "interval_ratio": 4.252138174901558,
+        "decoder_revision": "closed-loop-junction-v1",
+        "decoder_patch_sha256": "c83060e1e715892af0d0a7980733fd21c8d0e5091cb2da59e546fa60ad6dc698"
+      }
+    },
+    "local_names": [
+      {
+        "lang": "zh-Hans",
+        "name": "新加坡"
+      },
+      {
+        "lang": "ta",
+        "name": "சிங்கப்பூர்"
+      },
+      {
+        "lang": "ms",
+        "name": "Singapura"
+      }
+    ],
+    "display_name": "Singapore · 新加坡 · சிங்கப்பூர் · Singapura"
   },
   {
     "id": "sobral",

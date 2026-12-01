@@ -1,0 +1,989 @@
+{
+  "arm": "adamw",
+  "step": 30000,
+  "checkpoint_sha256": "d63540253dcd7d15d1d16025d93190799c70edbd59b3a7a564e656f626462f55",
+  "base_code_sha256": "3d0cef084b063de16a059cef8273c539e688470e2fccb13e4054f3855f83c0fd",
+  "decoder_patch_sha256": "c83060e1e715892af0d0a7980733fd21c8d0e5091cb2da59e546fa60ad6dc698",
+  "decoder_revision": "closed-loop-junction-v1",
+  "seed": 4421,
+  "sampling_steps": 24,
+  "weights": "EMA",
+  "device": "cpu",
+  "weights_updated": false,
+  "samples": [
+    {
+      "city": "singapore",
+      "seed": 4421,
+      "cost": 8.64468274127086,
+      "loop_area_failures": 1,
+      "out_of_frame_stations": 0,
+      "crossings": 14,
+      "introduced_crossings": 13,
+      "angle_degrees": 4.914523059424415,
+      "mean_turn_degrees": 29.258278437350466,
+      "bend_fraction": 0.6346153616905212,
+      "collapsed_station_pairs": 1,
+      "short_edge_fraction": 0.0,
+      "station_count": 197,
+      "edge_count": 222,
+      "max_coordinate": 0.85,
+      "station_chord_crossings": 14,
+      "path_angle_degrees": 1.1525065845750407e-13,
+      "max_path_angle_degrees": 8.625664296129058e-12,
+      "path_pieces": 322,
+      "meaningful_max_path_angle_degrees": 8.625664296129058e-12,
+      "near_zero_path_pieces": 0,
+      "finite_geometry": true,
+      "endpoints_preserved": true,
+      "angle_quality_pass": true,
+      "stations_preserved": true,
+      "edges_preserved": true,
+      "internal_corners": 100,
+      "corridors": 100,
+      "path_spacing_median": 0.045607922190262246,
+      "path_spacing_reference": 0.045607922190262246,
+      "path_spacing_p10": 0.021748849460070406,
+      "path_spacing_p90": 0.07199749390180321,
+      "path_spacing_maximum": 0.217428940334407,
+      "path_spacing_p90_ratio": 1.5786181532553,
+      "path_spacing_maximum_ratio": 4.767350273651148,
+      "path_spacing_short_fraction": 0.2747747747747748,
+      "path_spacing_long_fraction": 0.08558558558558559,
+      "path_spacing_routes": [
+        {
+          "route_index": 0,
+          "intervals": 13,
+          "median": 0.02008117436176635,
+          "mean_ratio": 0.4432991186387134,
+          "maximum_ratio": 0.5389121000870325
+        },
+        {
+          "route_index": 1,
+          "intervals": 29,
+          "median": 0.0446675032700915,
+          "mean_ratio": 1.0719962569214871,
+          "maximum_ratio": 3.0508548324591147
+        },
+        {
+          "route_index": 2,
+          "intervals": 30,
+          "median": 0.044354009525061446,
+          "mean_ratio": 1.030164635757534,
+          "maximum_ratio": 3.0508548324591147
+        },
+        {
+          "route_index": 3,
+          "intervals": 29,
+          "median": 0.046241626258598664,
+          "mean_ratio": 1.0936651457138813,
+          "maximum_ratio": 3.0508548324591147
+        },
+        {
+          "route_index": 4,
+          "intervals": 34,
+          "median": 0.04465632569380125,
+          "mean_ratio": 0.9731837840297598,
+          "maximum_ratio": 1.6684417323429896
+        },
+        {
+          "route_index": 5,
+          "intervals": 32,
+          "median": 0.05894467680526799,
+          "mean_ratio": 1.2939511866729654,
+          "maximum_ratio": 2.1743338445268168
+        },
+        {
+          "route_index": 6,
+          "intervals": 2,
+          "median": 0.10523933980471892,
+          "mean_ratio": 3.537414824479977,
+          "maximum_ratio": 4.767350273651148
+        },
+        {
+          "route_index": 7,
+          "intervals": 16,
+          "median": 0.0460098769183634,
+          "mean_ratio": 1.168557757994004,
+          "maximum_ratio": 2.421089807663483
+        },
+        {
+          "route_index": 8,
+          "intervals": 26,
+          "median": 0.06926810423150113,
+          "mean_ratio": 1.316750225917389,
+          "maximum_ratio": 1.6918813506344041
+        },
+        {
+          "route_index": 9,
+          "intervals": 8,
+          "median": 0.022192767614346465,
+          "mean_ratio": 0.4736981397378644,
+          "maximum_ratio": 0.5436692344152584
+        },
+        {
+          "route_index": 10,
+          "intervals": 8,
+          "median": 0.013061122053123559,
+          "mean_ratio": 0.41477840840209473,
+          "maximum_ratio": 0.9910483120283216
+        },
+        {
+          "route_index": 11,
+          "intervals": 9,
+          "median": 0.02738176820155258,
+          "mean_ratio": 0.6326631109217974,
+          "maximum_ratio": 1.1207173736888631
+        },
+        {
+          "route_index": 12,
+          "intervals": 6,
+          "median": 0.024809043494360108,
+          "mean_ratio": 0.5522498153896258,
+          "maximum_ratio": 0.9835471842151666
+        },
+        {
+          "route_index": 13,
+          "intervals": 3,
+          "median": 0.022006040001616486,
+          "mean_ratio": 0.485874805779245,
+          "maximum_ratio": 0.49411111080243186
+        },
+        {
+          "route_index": 14,
+          "intervals": 1,
+          "median": 0.044704840675656,
+          "mean_ratio": 0.980199020888545,
+          "maximum_ratio": 0.980199020888545
+        },
+        {
+          "route_index": 15,
+          "intervals": 1,
+          "median": 0.049652211720389,
+          "mean_ratio": 1.0886751541378101,
+          "maximum_ratio": 1.0886751541378101
+        },
+        {
+          "route_index": 16,
+          "intervals": 1,
+          "median": 0.014933765810646498,
+          "mean_ratio": 0.3274379777343816,
+          "maximum_ratio": 0.3274379777343816
+        },
+        {
+          "route_index": 17,
+          "intervals": 1,
+          "median": 0.049289789716025864,
+          "mean_ratio": 1.08072868372306,
+          "maximum_ratio": 1.08072868372306
+        },
+        {
+          "route_index": 18,
+          "intervals": 1,
+          "median": 0.02985416194939277,
+          "mean_ratio": 0.6545828118380481,
+          "maximum_ratio": 0.6545828118380481
+        },
+        {
+          "route_index": 19,
+          "intervals": 26,
+          "median": 0.060514049114184044,
+          "mean_ratio": 1.26364818616359,
+          "maximum_ratio": 2.1900116094080038
+        },
+        {
+          "route_index": 20,
+          "intervals": 1,
+          "median": 0.019951635688136696,
+          "mean_ratio": 0.43745986946970744,
+          "maximum_ratio": 0.43745986946970744
+        },
+        {
+          "route_index": 21,
+          "intervals": 1,
+          "median": 0.03154039905889301,
+          "mean_ratio": 0.6915552725098099,
+          "maximum_ratio": 0.6915552725098099
+        },
+        {
+          "route_index": 22,
+          "intervals": 1,
+          "median": 0.013745819292610621,
+          "mean_ratio": 0.30139104419770063,
+          "maximum_ratio": 0.30139104419770063
+        },
+        {
+          "route_index": 23,
+          "intervals": 1,
+          "median": 0.013745819292610621,
+          "mean_ratio": 0.30139104419770063,
+          "maximum_ratio": 0.30139104419770063
+        }
+      ],
+      "geographic_order_inversions": 18,
+      "geographic_order_pairs": 1569,
+      "geographic_order_fraction": 0.011472275480628014,
+      "corridor_side_inversions": 12,
+      "corridor_side_pairs": 434,
+      "corridor_side_fraction": 0.0276497695595026,
+      "interval_outlier_ratio": 4.767350273651148,
+      "ink_close_station_pairs": 88
+    },
+    {
+      "city": "belgrade",
+      "seed": 4421,
+      "cost": 12.033153783861293,
+      "loop_area_failures": 0,
+      "out_of_frame_stations": 0,
+      "crossings": 62,
+      "introduced_crossings": 41,
+      "angle_degrees": 4.196917021949534,
+      "mean_turn_degrees": 24.71966387740997,
+      "bend_fraction": 0.46590909361839294,
+      "collapsed_station_pairs": 20,
+      "short_edge_fraction": 0.0,
+      "station_count": 150,
+      "edge_count": 165,
+      "max_coordinate": 0.85,
+      "station_chord_crossings": 65,
+      "path_angle_degrees": 2.1825185572801375e-14,
+      "max_path_angle_degrees": 9.287219669873468e-13,
+      "path_pieces": 232,
+      "meaningful_max_path_angle_degrees": 9.287219669873468e-13,
+      "near_zero_path_pieces": 0,
+      "finite_geometry": true,
+      "endpoints_preserved": true,
+      "angle_quality_pass": true,
+      "stations_preserved": true,
+      "edges_preserved": true,
+      "internal_corners": 67,
+      "corridors": 67,
+      "path_spacing_median": 0.05562347577113924,
+      "path_spacing_reference": 0.05562347577113924,
+      "path_spacing_p10": 0.03909146722008495,
+      "path_spacing_p90": 0.07747186025136278,
+      "path_spacing_maximum": 0.2205292751877948,
+      "path_spacing_p90_ratio": 1.392790708910711,
+      "path_spacing_maximum_ratio": 3.964679878962517,
+      "path_spacing_short_fraction": 0.06666666666666667,
+      "path_spacing_long_fraction": 0.06060606060606061,
+      "path_spacing_routes": [
+        {
+          "route_index": 0,
+          "intervals": 20,
+          "median": 0.04760478107335066,
+          "mean_ratio": 0.8590146655858005,
+          "maximum_ratio": 1.0205683791553548
+        },
+        {
+          "route_index": 1,
+          "intervals": 21,
+          "median": 0.04886429325602667,
+          "mean_ratio": 0.8521300079321854,
+          "maximum_ratio": 1.0788036203020488
+        },
+        {
+          "route_index": 2,
+          "intervals": 12,
+          "median": 0.05523127866227018,
+          "mean_ratio": 1.0561724097712135,
+          "maximum_ratio": 1.510572080648471
+        },
+        {
+          "route_index": 3,
+          "intervals": 12,
+          "median": 0.05831629321586548,
+          "mean_ratio": 1.0631089638312259,
+          "maximum_ratio": 1.2156370709956168
+        },
+        {
+          "route_index": 4,
+          "intervals": 23,
+          "median": 0.04801121364370925,
+          "mean_ratio": 0.8712556663541878,
+          "maximum_ratio": 1.0711546642741387
+        },
+        {
+          "route_index": 5,
+          "intervals": 22,
+          "median": 0.05300284117663304,
+          "mean_ratio": 0.9266419474393819,
+          "maximum_ratio": 1.27632471853959
+        },
+        {
+          "route_index": 6,
+          "intervals": 23,
+          "median": 0.047675204809238994,
+          "mean_ratio": 0.8863141704895658,
+          "maximum_ratio": 1.8524004643101277
+        },
+        {
+          "route_index": 7,
+          "intervals": 23,
+          "median": 0.05300284117663304,
+          "mean_ratio": 0.919016338132668,
+          "maximum_ratio": 1.4295012326096495
+        },
+        {
+          "route_index": 8,
+          "intervals": 21,
+          "median": 0.05571510081846713,
+          "mean_ratio": 1.0569640765680755,
+          "maximum_ratio": 2.321500482262995
+        },
+        {
+          "route_index": 9,
+          "intervals": 21,
+          "median": 0.05563102619214452,
+          "mean_ratio": 1.0551122404548265,
+          "maximum_ratio": 2.2451361506862395
+        },
+        {
+          "route_index": 10,
+          "intervals": 19,
+          "median": 0.065666570370436,
+          "mean_ratio": 1.2361832954573537,
+          "maximum_ratio": 3.964679878962517
+        },
+        {
+          "route_index": 11,
+          "intervals": 19,
+          "median": 0.06592437553869374,
+          "mean_ratio": 1.2437326613637552,
+          "maximum_ratio": 3.91432348017669
+        },
+        {
+          "route_index": 12,
+          "intervals": 26,
+          "median": 0.04863875971616893,
+          "mean_ratio": 0.9948165621958658,
+          "maximum_ratio": 1.8524004643101277
+        },
+        {
+          "route_index": 13,
+          "intervals": 25,
+          "median": 0.0540169170422945,
+          "mean_ratio": 1.0202324963582419,
+          "maximum_ratio": 1.8417450066005436
+        },
+        {
+          "route_index": 14,
+          "intervals": 24,
+          "median": 0.05366687540196152,
+          "mean_ratio": 1.1326932385937762,
+          "maximum_ratio": 3.964679878962517
+        },
+        {
+          "route_index": 15,
+          "intervals": 25,
+          "median": 0.04825198329408764,
+          "mean_ratio": 1.0654201670724701,
+          "maximum_ratio": 3.91432348017669
+        },
+        {
+          "route_index": 16,
+          "intervals": 17,
+          "median": 0.059720418592370206,
+          "mean_ratio": 1.0320563571953552,
+          "maximum_ratio": 1.6257724543291499
+        },
+        {
+          "route_index": 17,
+          "intervals": 17,
+          "median": 0.04886429325602667,
+          "mean_ratio": 1.0247847881986127,
+          "maximum_ratio": 2.1635640975018435
+        },
+        {
+          "route_index": 18,
+          "intervals": 23,
+          "median": 0.058506478868789846,
+          "mean_ratio": 1.1789301550508398,
+          "maximum_ratio": 3.964679878962517
+        },
+        {
+          "route_index": 19,
+          "intervals": 23,
+          "median": 0.05562347577113924,
+          "mean_ratio": 1.1603360145663062,
+          "maximum_ratio": 3.91432348017669
+        }
+      ],
+      "geographic_order_inversions": 30,
+      "geographic_order_pairs": 1005,
+      "geographic_order_fraction": 0.02985074557363987,
+      "corridor_side_inversions": 14,
+      "corridor_side_pairs": 280,
+      "corridor_side_fraction": 0.05000000074505806,
+      "interval_outlier_ratio": 3.964679878962517,
+      "ink_close_station_pairs": 74
+    },
+    {
+      "city": "sarajevo",
+      "seed": 4421,
+      "cost": 8.026983874658802,
+      "loop_area_failures": 0,
+      "out_of_frame_stations": 0,
+      "crossings": 6,
+      "introduced_crossings": 6,
+      "angle_degrees": 3.800317614752763,
+      "mean_turn_degrees": 24.777061680492167,
+      "bend_fraction": 0.5625,
+      "collapsed_station_pairs": 2,
+      "short_edge_fraction": 0.0,
+      "station_count": 45,
+      "edge_count": 49,
+      "max_coordinate": 0.85,
+      "station_chord_crossings": 8,
+      "path_angle_degrees": 3.386355278499392e-14,
+      "max_path_angle_degrees": 1.0050552793424713e-12,
+      "path_pieces": 68,
+      "meaningful_max_path_angle_degrees": 1.0050552793424713e-12,
+      "near_zero_path_pieces": 0,
+      "finite_geometry": true,
+      "endpoints_preserved": true,
+      "angle_quality_pass": true,
+      "stations_preserved": true,
+      "edges_preserved": true,
+      "internal_corners": 19,
+      "corridors": 19,
+      "path_spacing_median": 0.08719300467451686,
+      "path_spacing_reference": 0.08719300467451686,
+      "path_spacing_p10": 0.05079192905597035,
+      "path_spacing_p90": 0.10112395007997403,
+      "path_spacing_maximum": 0.12078473002782947,
+      "path_spacing_p90_ratio": 1.159771365345879,
+      "path_spacing_maximum_ratio": 1.3852571141309706,
+      "path_spacing_short_fraction": 0.14285714285714285,
+      "path_spacing_long_fraction": 0.0,
+      "path_spacing_routes": [
+        {
+          "route_index": 0,
+          "intervals": 22,
+          "median": 0.0867864236997852,
+          "mean_ratio": 0.9777759353318272,
+          "maximum_ratio": 1.142736821240388
+        },
+        {
+          "route_index": 1,
+          "intervals": 8,
+          "median": 0.0912292441398811,
+          "mean_ratio": 0.8854388568714467,
+          "maximum_ratio": 1.1114989880884605
+        },
+        {
+          "route_index": 2,
+          "intervals": 6,
+          "median": 0.1070651224152473,
+          "mean_ratio": 1.011189651270085,
+          "maximum_ratio": 1.3658292675840344
+        },
+        {
+          "route_index": 3,
+          "intervals": 10,
+          "median": 0.0878601371875255,
+          "mean_ratio": 1.0278518591663224,
+          "maximum_ratio": 1.3658292675840344
+        },
+        {
+          "route_index": 4,
+          "intervals": 13,
+          "median": 0.08404952579242314,
+          "mean_ratio": 0.8966195933608859,
+          "maximum_ratio": 1.1114989880884605
+        },
+        {
+          "route_index": 5,
+          "intervals": 15,
+          "median": 0.08899160077311824,
+          "mean_ratio": 1.0815408031598372,
+          "maximum_ratio": 1.3658292675840344
+        },
+        {
+          "route_index": 6,
+          "intervals": 17,
+          "median": 0.0912292441398811,
+          "mean_ratio": 0.9707296087642517,
+          "maximum_ratio": 1.142736821240388
+        },
+        {
+          "route_index": 7,
+          "intervals": 20,
+          "median": 0.08791337636822794,
+          "mean_ratio": 1.0491552169866099,
+          "maximum_ratio": 1.3658292675840344
+        },
+        {
+          "route_index": 8,
+          "intervals": 16,
+          "median": 0.08719300467451686,
+          "mean_ratio": 0.9877651853531345,
+          "maximum_ratio": 1.0972501806798292
+        },
+        {
+          "route_index": 9,
+          "intervals": 16,
+          "median": 0.08603272932710193,
+          "mean_ratio": 0.9990354556849782,
+          "maximum_ratio": 1.3852571141309706
+        },
+        {
+          "route_index": 10,
+          "intervals": 16,
+          "median": 0.08719300467451686,
+          "mean_ratio": 0.9668772819150807,
+          "maximum_ratio": 1.0972501806798292
+        },
+        {
+          "route_index": 11,
+          "intervals": 16,
+          "median": 0.08583627005545136,
+          "mean_ratio": 0.9839306697392931,
+          "maximum_ratio": 1.142736821240388
+        }
+      ],
+      "geographic_order_inversions": 1,
+      "geographic_order_pairs": 295,
+      "geographic_order_fraction": 0.003389830468222499,
+      "corridor_side_inversions": 1,
+      "corridor_side_pairs": 15,
+      "corridor_side_fraction": 0.06666667014360428,
+      "interval_outlier_ratio": 1.3852571141309706,
+      "ink_close_station_pairs": 7
+    }
+  ],
+  "paired_same_prediction_decoder_audit": {
+    "singapore": {
+      "before": {
+        "loop_area_failures": 1,
+        "out_of_frame_stations": 0,
+        "crossings": 14,
+        "introduced_crossings": 13,
+        "angle_degrees": 4.855432688942436,
+        "mean_turn_degrees": 30.133165102259323,
+        "bend_fraction": 0.6394230723381042,
+        "collapsed_station_pairs": 1,
+        "short_edge_fraction": 0.0,
+        "station_count": 197,
+        "edge_count": 222,
+        "max_coordinate": 0.85,
+        "station_chord_crossings": 13,
+        "path_angle_degrees": 1.1576822709725773e-13,
+        "max_path_angle_degrees": 8.625664296129058e-12,
+        "path_pieces": 321,
+        "meaningful_max_path_angle_degrees": 8.625664296129058e-12,
+        "near_zero_path_pieces": 0,
+        "finite_geometry": true,
+        "endpoints_preserved": false,
+        "angle_quality_pass": true,
+        "stations_preserved": true,
+        "edges_preserved": true,
+        "internal_corners": 99,
+        "corridors": 99,
+        "path_spacing_median": 0.04559558834884712,
+        "path_spacing_reference": 0.04559558834884712,
+        "path_spacing_p10": 0.021748849460070406,
+        "path_spacing_p90": 0.07199749390180321,
+        "path_spacing_maximum": 0.217428940334407,
+        "path_spacing_p90_ratio": 1.5790451775938903,
+        "path_spacing_maximum_ratio": 4.768639866446743,
+        "path_spacing_short_fraction": 0.27927927927927926,
+        "path_spacing_long_fraction": 0.08558558558558559,
+        "path_spacing_routes": [
+          {
+            "route_index": 0,
+            "intervals": 13,
+            "median": 0.02008117436176635,
+            "mean_ratio": 0.4434190333328045,
+            "maximum_ratio": 0.5390578785849063
+          },
+          {
+            "route_index": 1,
+            "intervals": 29,
+            "median": 0.0446675032700915,
+            "mean_ratio": 1.0722862374285775,
+            "maximum_ratio": 3.051680104399817
+          },
+          {
+            "route_index": 2,
+            "intervals": 30,
+            "median": 0.044354009525061446,
+            "mean_ratio": 1.030443300595713,
+            "maximum_ratio": 3.051680104399817
+          },
+          {
+            "route_index": 3,
+            "intervals": 29,
+            "median": 0.046241626258598664,
+            "mean_ratio": 1.0939609877669607,
+            "maximum_ratio": 3.051680104399817
+          },
+          {
+            "route_index": 4,
+            "intervals": 34,
+            "median": 0.04465632569380125,
+            "mean_ratio": 0.9734470352541582,
+            "maximum_ratio": 1.668893054422215
+          },
+          {
+            "route_index": 5,
+            "intervals": 32,
+            "median": 0.05894467680526799,
+            "mean_ratio": 1.2943012071313755,
+            "maximum_ratio": 2.174922013027172
+          },
+          {
+            "route_index": 6,
+            "intervals": 2,
+            "median": 0.10523933980471892,
+            "mean_ratio": 3.5383717134037656,
+            "maximum_ratio": 4.768639866446743
+          },
+          {
+            "route_index": 7,
+            "intervals": 16,
+            "median": 0.0460098769183634,
+            "mean_ratio": 1.1688738588843195,
+            "maximum_ratio": 2.4217447249223865
+          },
+          {
+            "route_index": 8,
+            "intervals": 26,
+            "median": 0.06926810423150113,
+            "mean_ratio": 1.3171064136333046,
+            "maximum_ratio": 1.6923390132510654
+          },
+          {
+            "route_index": 9,
+            "intervals": 8,
+            "median": 0.022192767614346465,
+            "mean_ratio": 0.47382627752368406,
+            "maximum_ratio": 0.5438162997424619
+          },
+          {
+            "route_index": 10,
+            "intervals": 8,
+            "median": 0.013061122053123559,
+            "mean_ratio": 0.4148906080972168,
+            "maximum_ratio": 0.991316395699526
+          },
+          {
+            "route_index": 11,
+            "intervals": 9,
+            "median": 0.02542657734658991,
+            "mean_ratio": 0.5613883004262546,
+            "maximum_ratio": 0.6114199555896798
+          },
+          {
+            "route_index": 12,
+            "intervals": 6,
+            "median": 0.024809043494360108,
+            "mean_ratio": 0.5523992018081634,
+            "maximum_ratio": 0.9838132387926751
+          },
+          {
+            "route_index": 13,
+            "intervals": 3,
+            "median": 0.022006040001616486,
+            "mean_ratio": 0.48600623741592525,
+            "maximum_ratio": 0.49424477040202874
+          },
+          {
+            "route_index": 14,
+            "intervals": 1,
+            "median": 0.044704840675656,
+            "mean_ratio": 0.9804641697706343,
+            "maximum_ratio": 0.9804641697706343
+          },
+          {
+            "route_index": 15,
+            "intervals": 1,
+            "median": 0.049652211720389,
+            "mean_ratio": 1.0889696463724754,
+            "maximum_ratio": 1.0889696463724754
+          },
+          {
+            "route_index": 16,
+            "intervals": 1,
+            "median": 0.014933765810646498,
+            "mean_ratio": 0.32752655139330156,
+            "maximum_ratio": 0.32752655139330156
+          },
+          {
+            "route_index": 17,
+            "intervals": 1,
+            "median": 0.049289789716025864,
+            "mean_ratio": 1.0810210263965627,
+            "maximum_ratio": 1.0810210263965627
+          },
+          {
+            "route_index": 18,
+            "intervals": 1,
+            "median": 0.02985416194939277,
+            "mean_ratio": 0.6547598798590266,
+            "maximum_ratio": 0.6547598798590266
+          },
+          {
+            "route_index": 19,
+            "intervals": 26,
+            "median": 0.060514049114184044,
+            "mean_ratio": 1.2639900095043353,
+            "maximum_ratio": 2.190604018824482
+          },
+          {
+            "route_index": 20,
+            "intervals": 1,
+            "median": 0.019951635688136696,
+            "mean_ratio": 0.43757820461683267,
+            "maximum_ratio": 0.43757820461683267
+          },
+          {
+            "route_index": 21,
+            "intervals": 1,
+            "median": 0.03154039905889301,
+            "mean_ratio": 0.6917423417717673,
+            "maximum_ratio": 0.6917423417717673
+          },
+          {
+            "route_index": 22,
+            "intervals": 1,
+            "median": 0.013745819292610621,
+            "mean_ratio": 0.30147257202698613,
+            "maximum_ratio": 0.30147257202698613
+          },
+          {
+            "route_index": 23,
+            "intervals": 1,
+            "median": 0.013745819292610621,
+            "mean_ratio": 0.30147257202698613,
+            "maximum_ratio": 0.30147257202698613
+          }
+        ],
+        "geographic_order_inversions": 18,
+        "geographic_order_pairs": 1568,
+        "geographic_order_fraction": 0.011479591950774193,
+        "corridor_side_inversions": 13,
+        "corridor_side_pairs": 434,
+        "corridor_side_fraction": 0.029953917488455772,
+        "interval_outlier_ratio": 4.768639866446743,
+        "ink_close_station_pairs": 90
+      },
+      "after": {
+        "city": "singapore",
+        "seed": 4421,
+        "cost": 8.64468274127086,
+        "loop_area_failures": 1,
+        "out_of_frame_stations": 0,
+        "crossings": 14,
+        "introduced_crossings": 13,
+        "angle_degrees": 4.914523059424415,
+        "mean_turn_degrees": 29.258278437350466,
+        "bend_fraction": 0.6346153616905212,
+        "collapsed_station_pairs": 1,
+        "short_edge_fraction": 0.0,
+        "station_count": 197,
+        "edge_count": 222,
+        "max_coordinate": 0.85,
+        "station_chord_crossings": 14,
+        "path_angle_degrees": 1.1525065845750407e-13,
+        "max_path_angle_degrees": 8.625664296129058e-12,
+        "path_pieces": 322,
+        "meaningful_max_path_angle_degrees": 8.625664296129058e-12,
+        "near_zero_path_pieces": 0,
+        "finite_geometry": true,
+        "endpoints_preserved": true,
+        "angle_quality_pass": true,
+        "stations_preserved": true,
+        "edges_preserved": true,
+        "internal_corners": 100,
+        "corridors": 100,
+        "path_spacing_median": 0.045607922190262246,
+        "path_spacing_reference": 0.045607922190262246,
+        "path_spacing_p10": 0.021748849460070406,
+        "path_spacing_p90": 0.07199749390180321,
+        "path_spacing_maximum": 0.217428940334407,
+        "path_spacing_p90_ratio": 1.5786181532553,
+        "path_spacing_maximum_ratio": 4.767350273651148,
+        "path_spacing_short_fraction": 0.2747747747747748,
+        "path_spacing_long_fraction": 0.08558558558558559,
+        "path_spacing_routes": [
+          {
+            "route_index": 0,
+            "intervals": 13,
+            "median": 0.02008117436176635,
+            "mean_ratio": 0.4432991186387134,
+            "maximum_ratio": 0.5389121000870325
+          },
+          {
+            "route_index": 1,
+            "intervals": 29,
+            "median": 0.0446675032700915,
+            "mean_ratio": 1.0719962569214871,
+            "maximum_ratio": 3.0508548324591147
+          },
+          {
+            "route_index": 2,
+            "intervals": 30,
+            "median": 0.044354009525061446,
+            "mean_ratio": 1.030164635757534,
+            "maximum_ratio": 3.0508548324591147
+          },
+          {
+            "route_index": 3,
+            "intervals": 29,
+            "median": 0.046241626258598664,
+            "mean_ratio": 1.0936651457138813,
+            "maximum_ratio": 3.0508548324591147
+          },
+          {
+            "route_index": 4,
+            "intervals": 34,
+            "median": 0.04465632569380125,
+            "mean_ratio": 0.9731837840297598,
+            "maximum_ratio": 1.6684417323429896
+          },
+          {
+            "route_index": 5,
+            "intervals": 32,
+            "median": 0.05894467680526799,
+            "mean_ratio": 1.2939511866729654,
+            "maximum_ratio": 2.1743338445268168
+          },
+          {
+            "route_index": 6,
+            "intervals": 2,
+            "median": 0.10523933980471892,
+            "mean_ratio": 3.537414824479977,
+            "maximum_ratio": 4.767350273651148
+          },
+          {
+            "route_index": 7,
+            "intervals": 16,
+            "median": 0.0460098769183634,
+            "mean_ratio": 1.168557757994004,
+            "maximum_ratio": 2.421089807663483
+          },
+          {
+            "route_index": 8,
+            "intervals": 26,
+            "median": 0.06926810423150113,
+            "mean_ratio": 1.316750225917389,
+            "maximum_ratio": 1.6918813506344041
+          },
+          {
+            "route_index": 9,
+            "intervals": 8,
+            "median": 0.022192767614346465,
+            "mean_ratio": 0.4736981397378644,
+            "maximum_ratio": 0.5436692344152584
+          },
+          {
+            "route_index": 10,
+            "intervals": 8,
+            "median": 0.013061122053123559,
+            "mean_ratio": 0.41477840840209473,
+            "maximum_ratio": 0.9910483120283216
+          },
+          {
+            "route_index": 11,
+            "intervals": 9,
+            "median": 0.02738176820155258,
+            "mean_ratio": 0.6326631109217974,
+            "maximum_ratio": 1.1207173736888631
+          },
+          {
+            "route_index": 12,
+            "intervals": 6,
+            "median": 0.024809043494360108,
+            "mean_ratio": 0.5522498153896258,
+            "maximum_ratio": 0.9835471842151666
+          },
+          {
+            "route_index": 13,
+            "intervals": 3,
+            "median": 0.022006040001616486,
+            "mean_ratio": 0.485874805779245,
+            "maximum_ratio": 0.49411111080243186
+          },
+          {
+            "route_index": 14,
+            "intervals": 1,
+            "median": 0.044704840675656,
+            "mean_ratio": 0.980199020888545,
+            "maximum_ratio": 0.980199020888545
+          },
+          {
+            "route_index": 15,
+            "intervals": 1,
+            "median": 0.049652211720389,
+            "mean_ratio": 1.0886751541378101,
+            "maximum_ratio": 1.0886751541378101
+          },
+          {
+            "route_index": 16,
+            "intervals": 1,
+            "median": 0.014933765810646498,
+            "mean_ratio": 0.3274379777343816,
+            "maximum_ratio": 0.3274379777343816
+          },
+          {
+            "route_index": 17,
+            "intervals": 1,
+            "median": 0.049289789716025864,
+            "mean_ratio": 1.08072868372306,
+            "maximum_ratio": 1.08072868372306
+          },
+          {
+            "route_index": 18,
+            "intervals": 1,
+            "median": 0.02985416194939277,
+            "mean_ratio": 0.6545828118380481,
+            "maximum_ratio": 0.6545828118380481
+          },
+          {
+            "route_index": 19,
+            "intervals": 26,
+            "median": 0.060514049114184044,
+            "mean_ratio": 1.26364818616359,
+            "maximum_ratio": 2.1900116094080038
+          },
+          {
+            "route_index": 20,
+            "intervals": 1,
+            "median": 0.019951635688136696,
+            "mean_ratio": 0.43745986946970744,
+            "maximum_ratio": 0.43745986946970744
+          },
+          {
+            "route_index": 21,
+            "intervals": 1,
+            "median": 0.03154039905889301,
+            "mean_ratio": 0.6915552725098099,
+            "maximum_ratio": 0.6915552725098099
+          },
+          {
+            "route_index": 22,
+            "intervals": 1,
+            "median": 0.013745819292610621,
+            "mean_ratio": 0.30139104419770063,
+            "maximum_ratio": 0.30139104419770063
+          },
+          {
+            "route_index": 23,
+            "intervals": 1,
+            "median": 0.013745819292610621,
+            "mean_ratio": 0.30139104419770063,
+            "maximum_ratio": 0.30139104419770063
+          }
+        ],
+        "geographic_order_inversions": 18,
+        "geographic_order_pairs": 1569,
+        "geographic_order_fraction": 0.011472275480628014,
+        "corridor_side_inversions": 12,
+        "corridor_side_pairs": 434,
+        "corridor_side_fraction": 0.0276497695595026,
+        "interval_outlier_ratio": 4.767350273651148,
+        "ink_close_station_pairs": 88
+      }
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "job": 3283685,
+  "cities": [
+    "belgrade",
+    "sarajevo",
+    "singapore"
+  ],
+  "outputs": 12,
+  "all_source_identity_and_geometry_checks_passed": true,
+  "decoder_revision": "closed-loop-junction-v1",
+  "paired_same_prediction_endpoints": {
+    "control": {
+      "before": false,
+      "after": true
+    },
+    "spacing": {
+      "before": false,
+      "after": true
+    },
+    "adamw": {
+      "before": false,
+      "after": true
+    },
+    "opal": {
+      "before": false,
+      "after": true
+    }
+  },
+  "weights_updated": false,
+  "older_gallery_drawings_unchanged": true
+}

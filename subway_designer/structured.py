@@ -64,7 +64,10 @@ def topology(g):
             body=body[start:]+body[:start]
             if tuple(g.ids[i] for i in body[1:])>tuple(g.ids[i] for i in body[:0:-1]):body=[body[0]]+body[:0:-1]
             seq=body+[body[0]]
-            count=len(seq)-1;cuts=sorted({0,count//3,2*count//3,count})
+            count=len(seq)-1
+            # A cycle rotation must retain existing interchanges as boundaries.
+            cuts=sorted({0,count//3,2*count//3,count} |
+                        {i for i,station in enumerate(body) if station in anchors})
             result.extend(seq[a:b+1] for a,b in zip(cuts,cuts[1:]));anchors.update(seq[i] for i in cuts)
         else:result.append(seq)
     result=[seq if g.ids[seq[0]]<g.ids[seq[-1]] else seq[::-1] for seq in result]

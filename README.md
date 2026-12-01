@@ -8,7 +8,7 @@ This project learns to turn geographic rail networks into schematic maps with lo
 
 ![Boston geographic input and generated map](figures/boston.svg)
 
-The Boston example uses the spacing model at 42,032 updates, EMA weights, seed 4421 and 24 DDIM steps. It is the latest saved spacing checkpoint. Each gallery city shows four drawings in a 2×2 grid, with spacing first, followed by the selected control at 41,000 updates and the final 30,000-update AdamW and OPAL models. Opening a city also shows its geographic input. Boston is excluded from training but has been inspected during development.
+The Boston example uses the spacing model at 42,032 updates, EMA weights, seed 4421 and 24 DDIM steps. It is the latest saved spacing checkpoint. Each gallery city defaults to four methods in a 2×2 grid—Spacing, Strict AdamW, AdamW and OPAL—with buttons to view one method at a time. The three AdamW/OPAL variants use their completed 30,000-update checkpoints. Strict AdamW replaces the older control in this display; earlier control results remain archived. Opening a city also shows its geographic input. Boston is excluded from training but has been inspected during development.
 
 The gallery contains 332 network snapshots, including Singapore and the Belgrade and Sarajevo tramways. Each has four drawings and its geographic input. [Addition details and sources](data/gallery-trams-singapore/).
 

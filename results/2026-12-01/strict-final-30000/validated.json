@@ -1,0 +1,12 @@
+{
+  "job": 3287229,
+  "replacement_task_job": "3287254_3",
+  "step": 30000,
+  "completed": 332,
+  "failures": [],
+  "checkpoint_sha256": "4e022750aba97f0f71a4169364711dda025d7677bb049abd297e990e5e834e1a",
+  "code_sha256": "403c34e4bf3fb4afba7bf450af21d382d40e072b679c4f2c3a02feb7efdea25e",
+  "weights_updated": false,
+  "integrity_checks_passed": true,
+  "rounded_corners": 0
+}

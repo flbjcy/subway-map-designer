@@ -1,0 +1,998 @@
+{
+  "boston": {
+    "input_sha256": "523f530558904276e22055b521a1c74073e9a2040a2a0f2f0f5f3b4a3e506445"
+  },
+  "abuja": {
+    "input_sha256": "9ddf634ea2d81d62906b1289401c88ad73185c913664d77b40f652f54edeccd3"
+  },
+  "adana": {
+    "input_sha256": "f391869bdfd499effa17b8eb68b20f8d4116068e21ccdad4efecffa14e61809d"
+  },
+  "addisababa": {
+    "input_sha256": "b45114906b9cb48a242a75e594c481fefc12e5c9ba7f484f3be145026fa70585"
+  },
+  "agra": {
+    "input_sha256": "fdcde75e7ff2503f2746a37af33c9bb9501ad748aae1630777bd503bbd99824a"
+  },
+  "ahmedabad": {
+    "input_sha256": "90f837f253ac79b18ccb60651bf12c6503a99bc554dd7863b897c63ea4e5d18e"
+  },
+  "algiers": {
+    "input_sha256": "2fe931c97ea9b3b133fe310e37feb534a06fdd282ccabe949303310b785f8eca"
+  },
+  "almaty": {
+    "input_sha256": "43fe48c81cbfd069ece810cadfa9e65abefdf718d6fd746c1eb79e0f4fefaf91"
+  },
+  "amsterdam": {
+    "input_sha256": "11c8270f7b156009dde724b9a57f2021bf6f469484eaa3247c4a38565d465933"
+  },
+  "ankara": {
+    "input_sha256": "6642a31ec901566e07217200d9dc8326ff3497ac17964e83705437b312ea87a0"
+  },
+  "astana": {
+    "input_sha256": "1730074fd2c0c088709ff8cfc14f106e164c4d78cc110b1ebf2cf2d45275dc12"
+  },
+  "athens": {
+    "input_sha256": "002089d462a37261d8da75f243ece33cdff871a814274c46c98d8414b5e444b1"
+  },
+  "atlanta": {
+    "input_sha256": "0286919fc365c9f5e2e3248d78a35203fc52f3ac70991b851abec2530d342b47"
+  },
+  "austin": {
+    "input_sha256": "291426c871771cc5c1ba8709a3ddbe8be70a098e824414188d5b98aa2de860c6"
+  },
+  "baixada_santista": {
+    "input_sha256": "abe68ee728d44d95d1ec6f48a124b8257ada960985c78090807b012b22c24e6c"
+  },
+  "baku": {
+    "input_sha256": "cd54b1c0e93b4231aaa0526186c6c0c86ab7580e733412214463defc08086cc8"
+  },
+  "baltimore": {
+    "input_sha256": "a80ed55cdf73b831dabf4defb7355e80b7107d4326e4bf9a3d18952b06452764"
+  },
+  "bangalore": {
+    "input_sha256": "d95ac5a39dc103002d456ba6fe0d92040467983f65147d314db407752b527fc4"
+  },
+  "bangkok": {
+    "input_sha256": "53e416884c267c081f8aae0c07e78ed02e996025fdfe89d208763232fea3a786"
+  },
+  "bangkok_-_airport": {
+    "input_sha256": "f5b31beb901cfd1a34033b50addc28d0f0946af4b80e29c1b6be7c1e2172cc4b"
+  },
+  "bangkok_-_skytrain": {
+    "input_sha256": "9d226c4fe79b30226f68154e60eca276b49c20b09569a568ba827fe72492fb9d"
+  },
+  "barcelona": {
+    "input_sha256": "e9289df819fdfbbf2f1c97cc8cf1171d19d0b214e910c140fa4da0ba9ec658fb"
+  },
+  "beijing": {
+    "input_sha256": "230f650b72023a70e607e2e15f487eab10c83ad8e5e2d89fd850570356d7bb16"
+  },
+  "belgrade": {
+    "input_sha256": "8cd31e10211a45ba7603898f9154717a9f3b4585ae94deaff394ac7b485e83a1"
+  },
+  "belo_horizonte": {
+    "input_sha256": "27376a3abe6b05124e39236979ee6c7ca2195829d3c0edfda25f2cc4b1dfa4f0"
+  },
+  "bergen": {
+    "input_sha256": "facf38dacde183d6d67be5835641741d67a7e67b56fd09b3b48c39908647c893"
+  },
+  "berlin": {
+    "input_sha256": "80e42f4005736cd7775e126e7fb452e416b32c2b6f5d621c751bc8faecd9e6a9"
+  },
+  "berlin_s-bahn": {
+    "input_sha256": "749a9b431c39f7ae82129f5eca73eb79ffb0918e62f519e78ae84ddbd6ee8c2f"
+  },
+  "bhopal": {
+    "input_sha256": "2b1b86e129747719ffea2ed4e926b62c3955cd9aa5984fab31a8454d42bcd236"
+  },
+  "bilbao": {
+    "input_sha256": "823bb7dabb2b5dff9add0ef0d1ecb7c733faecdbc8af6926013ea694fbe014c3"
+  },
+  "brasilia": {
+    "input_sha256": "3e556837cbaa31636b8a79bd3ff1b4c19ef9d114c4451c9a27a079fec6f567f3"
+  },
+  "bremen_s-bahn": {
+    "input_sha256": "ad86613ffb3001c0fe3e7c8f0cf4223ac5c780cedd9e362830b75502d5f7a0a2"
+  },
+  "brescia": {
+    "input_sha256": "736e5ec240e4307ddd19dbb677daac9f01f799c1f57cf5ab3dd9864a6b839f1a"
+  },
+  "brussels": {
+    "input_sha256": "42384be7d39281e4b78664b5b84b39d8482975aba1ed6c4391b57ee6f5aae67a"
+  },
+  "bucharest": {
+    "input_sha256": "2b19ed0a75a7783896061417d136e912d6fb529b45daf151cbfc83b1debce2be"
+  },
+  "budapest": {
+    "input_sha256": "fdd2b515e1582d62178071b46835df5aa38ddb41e9f51ecae3bec4d89812c042"
+  },
+  "budapest_hev": {
+    "input_sha256": "cc78640457c7ea61806bb6f23d8174ef8fb8c03239e995b46e9af986abebc9f5"
+  },
+  "buenos_aires": {
+    "input_sha256": "204ff98e2faf092828658cf27aed8b0d24e04d5f573866df141fc1dd03cc4379"
+  },
+  "buffalo": {
+    "input_sha256": "c067cae1347175d29bf55e0cf1151dcb2e91dbfa8f1f352485bbc903f7558e00"
+  },
+  "bursa": {
+    "input_sha256": "5bc9fccca6de92c86b4248329a7a71d36ded955f26172bb1affb6d165f5aa94e"
+  },
+  "cairo": {
+    "input_sha256": "91a0c6cf0697e7279d2a03362386c95c79cc8ef4ba004420865c8d418c1e6bef"
+  },
+  "calgary": {
+    "input_sha256": "dc3026ad13797f1ac1454acf4d190f60bd04a3bca29332ff65a23de2c36b5790"
+  },
+  "canberra": {
+    "input_sha256": "d389655af5ec0e8336dc714ed3a69b51107ad4059514e8d01535b15b91303a50"
+  },
+  "cape_town": {
+    "input_sha256": "b0a6b221840c9e8f61b718796f90ac9266fe5a2b1087929b5246ba7227a9bd4a"
+  },
+  "caracas": {
+    "input_sha256": "45652a2b534f69a56ea3bf36d89f2529810de5a6537370753c1baff5c740b9ee"
+  },
+  "cariri": {
+    "input_sha256": "23feb97ae223e0ef854b5a0b5cee187df7f95c789c0822a756c550d6b0bdee0c"
+  },
+  "catania": {
+    "input_sha256": "9eadedc0a88e0baa687847af4093cf50fdf60d8d230eb62f7753d2f23d43e947"
+  },
+  "changchun": {
+    "input_sha256": "b342c0dd908b202d3dc6779bf36578784a604df41b01c6415d82fbe4c6e92996"
+  },
+  "changsha": {
+    "input_sha256": "afc05c81dda074ab4aae601b0d672e3ee8a0aeabc286f5364a6eb29d1e3cd3bc"
+  },
+  "changzhou": {
+    "input_sha256": "6fe34f0e01d34070cc9232453a1a1322e36fb9833a563a607bd6b520790f0d5c"
+  },
+  "charlotte": {
+    "input_sha256": "614ca5f116b2e8c6bb330c576028a256d98127bbd9348bb196f1f3c979770ff0"
+  },
+  "chengdu": {
+    "input_sha256": "3afbd8a0b0a8f319e75281970a6abf3bcb53eda9edb9451befb0c0eb7eadcf37"
+  },
+  "chennai": {
+    "input_sha256": "c1de71394c9d74b094833d4b9de0751fa9b9231da9dbeb125adddb205223e2e0"
+  },
+  "chiba": {
+    "input_sha256": "c68c5eb8e4c78365f241c5f32159f5d4212afed79fb1d460c16d70eaa1736fc4"
+  },
+  "chibatoyo": {
+    "input_sha256": "5da49ae24ec82ff9b04581cdcec4b5528ad03324dbb54b1939132971744b0824"
+  },
+  "chibayukarigaoka": {
+    "input_sha256": "6a9b334b4e68f5d5859177283fd88d757740af7fdd7e3d6b1cfb9e26a95b5be3"
+  },
+  "chicago": {
+    "input_sha256": "5216305af9042a7044e008c0898d762f8dac856dd044272cb520d82dcca44db0"
+  },
+  "chongqing": {
+    "input_sha256": "915ba254e37c8258645bd9bfe354f739cee2a916080073c1c65f51b5a25a22cb"
+  },
+  "chuzhou": {
+    "input_sha256": "30503fabd06780875bd1883b147e76a7d9ad113225401d1f67ed6048da7b0433"
+  },
+  "cleveland": {
+    "input_sha256": "66e195c096d6303295594ea132b2b389fd15526df2f0d7e7f482e9c9a06aa122"
+  },
+  "cochabamba": {
+    "input_sha256": "46cbf3148ef7ec83f267a56d5feff9c1f6bd8daa3dc5acf40abf9b0a3d27cfd7"
+  },
+  "copenhagen": {
+    "input_sha256": "66f21ea5f34a8e2ba94941dc01d1d993b0976c6258bff1c4cf78db30694c604d"
+  },
+  "cadiz": {
+    "input_sha256": "6c5249e34e2b27dd8cf2a68053acf741ca43efb3571a928a1cc426109f8c7ee7"
+  },
+  "daegu": {
+    "input_sha256": "fb30f642739867e34a22212a88b850c37eff6eac3afff05803b715aa4360cb33"
+  },
+  "daejeon": {
+    "input_sha256": "897aeaa6eda16212c57506cb9224b58df3cac069b66caf93d7f333813a8e8a10"
+  },
+  "dakar": {
+    "input_sha256": "b1fce90ea3d354631dcafad8fde68fed09deed242dc651cdee849f8d9a1747c9"
+  },
+  "dalian": {
+    "input_sha256": "275306962d010897376bbcd670522c939142fdc35e9686f2321cbd4ec79237ac"
+  },
+  "dallas": {
+    "input_sha256": "3aeeb81cd2a56ee23ddcca277c1ef9e453cb3e89a4f5c05846d2efd44a614579"
+  },
+  "denver": {
+    "input_sha256": "28591a6a09dea6bdedb12498060ddbdfb5b2a7bd8010b0d8d9b13f5d905fceb5"
+  },
+  "dhaka": {
+    "input_sha256": "f0e591b2beb1c2b89fae2e570e4971e6191bd0e9ea96c9791facfb7c7e776244"
+  },
+  "dnipro": {
+    "input_sha256": "b5d0536e2b1dc7150b5cb48b58b82372cd004bb8332c2cf17153391159177baf"
+  },
+  "doha": {
+    "input_sha256": "4969eaf79ea489116c8ab16ce71bf81cdd285380ecf7c83f1130cf1795935b8a"
+  },
+  "dongguan": {
+    "input_sha256": "f219d9c01d186f0c7149a48f9e049635eeaf232dc0bb7623322d49bebbf753dc"
+  },
+  "dresden_s-bahn": {
+    "input_sha256": "6eac1ef00b4e174836970246887c8e465f9d1c0cb394cd9482c5e7eb7ac3563a"
+  },
+  "dubai": {
+    "input_sha256": "b907539438bd239cfb9009c0ff42f48aabdc875b76c727668810b86b7ddeb120"
+  },
+  "dublin": {
+    "input_sha256": "25b49f307bd7e237424c9b64920bdcc89b214b17a3074d8fb0d77ccbb14b76ef"
+  },
+  "durban": {
+    "input_sha256": "4b1e252589c6126807ffa155102ccca1b6948941224d154deaa0c78d7d54a02b"
+  },
+  "eastern_cape": {
+    "input_sha256": "ac5361ce10f487810784a091a345ecba94d5f27dfe1b67d24d26a5c8f7b213c6"
+  },
+  "edmonton": {
+    "input_sha256": "6c86d32f25163fe9c154b9f8c98a5ecf459cbe854a683776fc0dfda0793b6510"
+  },
+  "ezhou": {
+    "input_sha256": "a19e75bf4796eda8d2b104bbd068f8c828a97142a93bf34b235d9459e2ed2ba7"
+  },
+  "fortaleza": {
+    "input_sha256": "d8fdc7bb4021b826e669c64b923b57e8defe323b56b666b18af00aaad3dd19ba"
+  },
+  "foshan": {
+    "input_sha256": "e6092a7df22e11029af956e4349a3f256d4e0d048b4780b8f296d1f9c757c335"
+  },
+  "frankfurt": {
+    "input_sha256": "99aa80ab6c1fc1ab800c65e3608e443227dbe0d5a5f189411da92ca5c565cd20"
+  },
+  "fukuoka": {
+    "input_sha256": "01327a6f8bbd9be31882acc3d7e805638b3c20fe84ba334adf36a19e288019f0"
+  },
+  "fuzhou": {
+    "input_sha256": "6f809d8a1afa3c304d225fd7e244bedeef3e0430b456a703929ccd2fe33cd60c"
+  },
+  "gaziantep": {
+    "input_sha256": "55ff1224709bf175c62d025c17b54ae45b061ae477a6ace6b65f3628e8a6df5e"
+  },
+  "geneva": {
+    "input_sha256": "413dac1e17fe41d66ca00c0548f6e103b1c64acacca82521593d43e7e98286d0"
+  },
+  "genoa": {
+    "input_sha256": "2390d6b246dee546ada640c6fcbeb653a2ab927c139182807328224d3ca53355"
+  },
+  "glasgow": {
+    "input_sha256": "cfd4964ff31c857383b31b16d79488a9828ce49c3f0f6dd233e1670f97be427b"
+  },
+  "guadalajara": {
+    "input_sha256": "47ebc94cf2a0c59864ecb153f112b5633b8119dfa22d60412c6edb1650db91da"
+  },
+  "guangzhou": {
+    "input_sha256": "95cbcc27278aec8b543f7c2486ee3a8103dad518eab66277941a308d3813daab"
+  },
+  "guiyang": {
+    "input_sha256": "0794206b77645af47fc990269ebbead8826e0a0cea0d1350cba5e626ca89e029"
+  },
+  "gwangju": {
+    "input_sha256": "59938869c40a37807d6e084ca7ae0eaca2aef617f95487c16f15bc2c1014c0fa"
+  },
+  "hamburg": {
+    "input_sha256": "e98cc25c814dc20e6ddd526a831ca390121f5ef7fcd0206604f42e2f479a072f"
+  },
+  "hamburg_s-bahn": {
+    "input_sha256": "76c81266120f600d67911a219d57d56452c36d707a48c3efe41dfdae51b53f7c"
+  },
+  "hangzhou": {
+    "input_sha256": "1fc4e595acb2da1d3d11f2999dc749418e5ac683e21cab649b2bf16a617bc1a4"
+  },
+  "hannover_s-bahn": {
+    "input_sha256": "7449ca3612225a96bdc4e9537b3804d8c1a30bb7bac38cf904ee0bf07be2c5b5"
+  },
+  "hanoi": {
+    "input_sha256": "67f3dfdd6aa882a4a681e60eda0dfcc61dcbcbb31508fa5c40c94d0dda67752e"
+  },
+  "harbin": {
+    "input_sha256": "2f30d8f0d234ab6126e65e7b1f76e360ef4f676bc166f6c1d6db4dd9d7903a05"
+  },
+  "hefei": {
+    "input_sha256": "e1a238c87791962ab72d7a6030543bba31648068a8227b064f5e6cf83bca5b7b"
+  },
+  "helsinki": {
+    "input_sha256": "e00402591b8e124e6828b17925be7deea7edcbd18c2ba7fe8e7ff17db53f0cee"
+  },
+  "hiroshima": {
+    "input_sha256": "e3ced70565f65ad10886580632a97bacb5a7c2e56db2e15d92fd4b2963fb46eb"
+  },
+  "ho_chi_minh_city": {
+    "input_sha256": "09776657ee7b4df984be311c70f2e25be04f5ba2db3dde15a5211445f90eec16"
+  },
+  "hohhot": {
+    "input_sha256": "756c4bdc12b99ae269f43b0a74d4704f5e9e2f94dfe842add4f2a66e535af7f8"
+  },
+  "hong-kong": {
+    "input_sha256": "e4908af9fd34516ac6000841b1e8d77784c6c6af143730f0b57f584384dff61a"
+  },
+  "honolulu": {
+    "input_sha256": "23f70b247b33c3c976a29ae33245fc23d4229fbf4c4e44e8bae8ad1678d00153"
+  },
+  "houston": {
+    "input_sha256": "0ca168b49a075d20dcca94dd0895068bd1155de60e77e7ec16418e816b450626"
+  },
+  "hyderabad": {
+    "input_sha256": "20464971f55c1cb9d2a53b5cc78d391ab2068d583a45f18bba3ef3c8a5e0f922"
+  },
+  "incheon": {
+    "input_sha256": "08d63bfd0de6c31b7d63a0f05032ac62318e1b67652d0861c00cc8bda8136a01"
+  },
+  "incheon_-_airport": {
+    "input_sha256": "7cd08e5e4e9cffe7e30667b6526880be27fca97838003193fbb690abcd96b8cf"
+  },
+  "indore": {
+    "input_sha256": "520ab79f4a648aef5f22389c0e0352a93d11d878bd3a5682b25cc36f1ad7682e"
+  },
+  "isfahan": {
+    "input_sha256": "20e2517c584d7b537685b373ffab398a17839c793d2ececdfc65a2610ad24a24"
+  },
+  "istanbul": {
+    "input_sha256": "5e52e7629fca9388e16d61e49fc284ad5ee2cf0e68bebe102909f46d2d19a166"
+  },
+  "izmir": {
+    "input_sha256": "014b00e43fa5be2b4b520459fd175ae73fe77d98cd7d87e2f8d0c378f8c9100a"
+  },
+  "jaipur": {
+    "input_sha256": "a6cf3542b6115ac6d4bd9bd2c18e61f6bc32ad03a39b07fd40115c94e971391a"
+  },
+  "jakarta": {
+    "input_sha256": "7934762f4779e7a86a68556bcbca9ec143ffd2711e4bccf600e4b7a2e43236e9"
+  },
+  "jinan": {
+    "input_sha256": "6bcd6cea9f3f17a84c0e4e365510aef59ab77ab60b674991aae3cdd71cf8efba"
+  },
+  "jinhua": {
+    "input_sha256": "bad2ca2ac40af120976586907f7b15f8beb8ffae8ce5d96a867b895787edd50b"
+  },
+  "johannesburg_-_gautrain": {
+    "input_sha256": "13ca985f98d8b8bc62a02fcb861b3de7f04fefdd7f70e33d3fdb86d78661428f"
+  },
+  "kamakuraenoshima": {
+    "input_sha256": "ecab6eeed3e8ecbac2c5a077a7fbc3bf4147b49f98f4ad787642d46d5a7911c2"
+  },
+  "kanazawa": {
+    "input_sha256": "970e831f485517d570bcf588c8b756c746ae6664ecc49e4ce22fc19248778bb7"
+  },
+  "kanpur": {
+    "input_sha256": "d528135180ca196d3ae626a13074e0f6ddadeced1e1ef1405f4bdf732c9aa297"
+  },
+  "gaoxiong": {
+    "input_sha256": "50ea6764bc8d8fc04c026d2b2e468e4b2688348dc12764c6fda8d8419d4f44cc"
+  },
+  "karaj": {
+    "input_sha256": "9f9cded1ef29ed9712d352be218e10b75e03312eeee4899e10030aa46a7c8d13"
+  },
+  "kazan": {
+    "input_sha256": "7d70aa1538b9d4936f770c186c0ecf50cd3908bcd0b8c7d99f4dcbcc0033d168"
+  },
+  "kharkiv": {
+    "input_sha256": "f91f1f757de5233bba3216b31c86454859360b22f66d4a981b5f194720270710"
+  },
+  "kitakyushu": {
+    "input_sha256": "79f7691d353330453de97615bad3e4f9f7b911bf708a613a01a415ebad44e3ef"
+  },
+  "kobe": {
+    "input_sha256": "d4da496b3bfbf549abf0383038ea7fa42a345036c4067077d8f0a21297284b5d"
+  },
+  "kobe_new_transit": {
+    "input_sha256": "04e24baabab14e139daf8963c92c8d77a72c4a8e58e3a099eec52801753891cd"
+  },
+  "kochi": {
+    "input_sha256": "c2a3131abd402ff2fc5010ea67094ba6a8978b6c6e46f8fb098579bb2142c06e"
+  },
+  "kolkata": {
+    "input_sha256": "4d0eed44821f8be33919280e6c9970bd93268adc6561ecb885a5fbe66ed6cc1f"
+  },
+  "kuala_lumpur": {
+    "input_sha256": "daa7c08437b1c5917f0a7d72ffde60663ca76889d5f9f7710bf3d8dd160e2fdb"
+  },
+  "kunming": {
+    "input_sha256": "3addb65c79f29e45a278612d121dd5ac3219156ab7203bc3d95b52cf6fa38012"
+  },
+  "kiev": {
+    "input_sha256": "311680f68ecd485ec1d062a45c1f1a4555c43d7644a32248959a18135be991e1"
+  },
+  "kyoto": {
+    "input_sha256": "36d7d34454d1019081c4306c3d9a4b79f7a39ed3a9f3d4d074967acc5e97f6e0"
+  },
+  "lagos": {
+    "input_sha256": "d45a54c2351fe723afab2414fe1d61d251ae723e1b38b2b7a87f12363ce1b6c6"
+  },
+  "lahore": {
+    "input_sha256": "ce7940a0cdd0b09599d6a1d86da609741402a29792499ae7c24ad16cad22b380"
+  },
+  "lanzhou": {
+    "input_sha256": "139ea1a7eba5eebe8555fca52393bcdc888b3ff3aa4adc302d6899abd8e05d01"
+  },
+  "lasvegas": {
+    "input_sha256": "86b7fc6f6a9b8d2ffecc45003cfc118cea943d9e8597e76a6a6cd68c2f682b58"
+  },
+  "lausanne": {
+    "input_sha256": "082a0f6df761d7e9d581732992069aa8067fbb08cfe1483a76e386d2a2bf5296"
+  },
+  "leipzig_s-bahn": {
+    "input_sha256": "bdb5718bec46f5591b0f61d708872f43168793c2589267feb14fa4ef86a58fd5"
+  },
+  "lille": {
+    "input_sha256": "bcc9c3336c19b118925e06093f58a45f627f0d70f0e2bfff73ead0c6980b97ce"
+  },
+  "lima": {
+    "input_sha256": "147bdd3309d2e9a84a2bb439ef42ace699ab621af31daa442e3760dc1b30cf42"
+  },
+  "lisbon": {
+    "input_sha256": "6bf4ff1d19e38f6a9b669366440bd774191834bbdc247ee16bbc2bb14b6a3480"
+  },
+  "liverpool": {
+    "input_sha256": "2afbe3eb2927fea45c965f4a855afb4d77e28e076cced0845f8b7e1cffd94ed0"
+  },
+  "london": {
+    "input_sha256": "d3c2616e1a1b84682959ad8ec1c466f56546545299607ae19be1a0786e998af9"
+  },
+  "los_angeles": {
+    "input_sha256": "d546ce105f8b05047e7d6eaec0a97f0a8c104e7b0f9c0f77921631b14782e889"
+  },
+  "lucknow": {
+    "input_sha256": "2e291a9be10216b56ab05c21aef2f7401583bf72658be7c4bdc043a1584a2b7d"
+  },
+  "luoyang": {
+    "input_sha256": "cf2229a1e238d299be95ed623098d2cd54094c4692d84e2bcef17092d62b4d3b"
+  },
+  "lyon": {
+    "input_sha256": "7289977d6d89126be168427b0b3dbc77f2f5e6558a62f23f2eee9ac8c9c6168a"
+  },
+  "macau": {
+    "input_sha256": "edba99098484b70e56998a2a7412e0fb8bb7995b87f0fcd8b44d8a6c4aac385b"
+  },
+  "macei": {
+    "input_sha256": "89f9e1ffe8d432d292a21e362558a3954b949c107eeb2f707bbb164ae4c52c27"
+  },
+  "madrid": {
+    "input_sha256": "f585ca9304b9074c172b19bc04f8674caf06eaf5156d37e607b696aed0d22cd5"
+  },
+  "magdeburg_s-bahn": {
+    "input_sha256": "67644d1c66105befbb1007be430cbc0ff4e8d21088410578788b7fde0f5e6dcc"
+  },
+  "manila": {
+    "input_sha256": "703988002dd1bb1cbfdc55f194b2175337536484607b4396db7a686b6f59d541"
+  },
+  "maracaibo": {
+    "input_sha256": "355a9b57a3bafaaa7f9f2e0564ae2206991187f297ff72711075c33e1521b610"
+  },
+  "marseille": {
+    "input_sha256": "efcd78307668d48144d148fa4f881bd3cf2a4b404c0fcf0017b81d3dd05485e8"
+  },
+  "mashhad": {
+    "input_sha256": "70cf2505fc9f06d2ff28b73e25fbec97adcc5bdab1d81e2cb30d39f75b14c48f"
+  },
+  "matsuyama": {
+    "input_sha256": "86e1b21c327b4332d4bea19ff35060af195b6f6c13651b6dcd6312b01658ffc9"
+  },
+  "mauritius": {
+    "input_sha256": "74d43e8ec3337284133a189976706aaf78444b13c1c66eaac060de672bcae802"
+  },
+  "mecca": {
+    "input_sha256": "ecb4b81b27acb02f5fb4be99d5abebef3d22110fe60e17099fea35817e0e5769"
+  },
+  "medelln": {
+    "input_sha256": "97ccc4ce1309ccac789fd8db0c37bef4afb81121e8e92fe0ae768a8e487cd73a"
+  },
+  "meerut": {
+    "input_sha256": "88d0830ac84c046df442fe90fd804cb22673e5f5a7669e1bb5e760220f26abaa"
+  },
+  "mendoza": {
+    "input_sha256": "c653b74275d206373f56fe65e4eed7a1e8a79e331fed127b25fc0375438b205e"
+  },
+  "mexico_city": {
+    "input_sha256": "9f365310465e4521e2356aad24f2e966f3352ab245f178c6b390c1feded827fa"
+  },
+  "miami": {
+    "input_sha256": "f7bfb2f1c364fdfa7a637eefa171517176575d8d43834bb0a309ecbd6f8e08f4"
+  },
+  "milan": {
+    "input_sha256": "ceb2bdd1d6fa0a64d77c0809c88fc32e77dac2b8af7c8a7e5cb58381629c63b4"
+  },
+  "minneapolis-st_paul": {
+    "input_sha256": "8511ec9640de2787da99221dbfa0070f0de43aba1d86e8c3284cd4ac911fd2f7"
+  },
+  "minsk": {
+    "input_sha256": "9a2571a6e87a55838b4fa8d69dcc9054ab120af82f8c275e35edd10b035c6dd3"
+  },
+  "monterrey": {
+    "input_sha256": "b9ebbcdf562ad686de4d7ebe64eec78bbbbd900e704c2ae9242050bce302cdea"
+  },
+  "montreal": {
+    "input_sha256": "3dc3da9f96505b611810280368cc23eeb4fe9a6665b05059568c4845bdf8a142"
+  },
+  "moscow": {
+    "input_sha256": "1ff43c2123d0a99e40e6172f3f5cd07f4c3cce29a0766a350fe69eb1f1032667"
+  },
+  "moscow_-_aeroexpress": {
+    "input_sha256": "03d6215cba3df8b188059345fe4fb1c6699b7470a8690b32a313751e515df80f"
+  },
+  "mumbai": {
+    "input_sha256": "ba650eb8160a2ce93c20bed0513af9047a115ee45125790667242c9306c9e6ca"
+  },
+  "munich": {
+    "input_sha256": "81806272a7f4202d364158ca33d85a0e8852c59378ad9a23fe53a9bd49a1f322"
+  },
+  "munich_s-bahn": {
+    "input_sha256": "28b194e3feb4f235483839ebda9b92478de76af52fb5275a434674b8390f061f"
+  },
+  "mlaga": {
+    "input_sha256": "b7012092f651c5304d9e41f382968d2e918011555f523ac0800d5a119034c459"
+  },
+  "nagoya": {
+    "input_sha256": "e85294c116b4b5652ec7512c6a01129af0854f6ec6646180ae4297a07533b59e"
+  },
+  "nagpur": {
+    "input_sha256": "9000318348c6adfd33fd140884e21dd78da8fe0562866d1955174f99a71f7539"
+  },
+  "nanchang": {
+    "input_sha256": "62f413f6bbc2366fa340fa3af20689148aab7d555e7fc8a6c76be69a830eebe1"
+  },
+  "nanjing": {
+    "input_sha256": "46edef72689e0533e0092a9c3c1ac25bfb9f4445d38c4c643beecbc1e1f7aaa0"
+  },
+  "nanning": {
+    "input_sha256": "2396142e8787a52281dd393b37584e3c87bc1fe5b55a0ca5070911e5006f384a"
+  },
+  "nantong": {
+    "input_sha256": "ce5f07dc75e2d4443a4cd31b9855363d16761ac4ac266b6d55ece132c518cceb"
+  },
+  "naples": {
+    "input_sha256": "085c4a169e9800a59bcd48e500c0dcd4f5281692e6f8e3de9d2e874884609569"
+  },
+  "natal": {
+    "input_sha256": "d944962fa50b2a8b1e8f6eb185829c8d46a686991288841478fc5f2fa00cbbfd"
+  },
+  "new_york_-_jfk_airport": {
+    "input_sha256": "dcb298d4999622c3a27c0c6ecb130eee751c72dc00b8e3d287bee3e5c0f08d41"
+  },
+  "new_york_city_-_staten_island": {
+    "input_sha256": "6b06fb6664d2f852fd47d9117e39914d5b4959d4274e424cceb65857f64b7dcb"
+  },
+  "new-york": {
+    "input_sha256": "fcc1ba9ec7ee89cd7cea1f95e8fc8f4706a88e2e83aa1059cd8345ed205e6372"
+  },
+  "new_york_city_-_new_jersey": {
+    "input_sha256": "734515ec1eb82b304bd62607ffecc8f8022839a94e7a1550d2335a9a9f47d3d9"
+  },
+  "new_york_city_-_path": {
+    "input_sha256": "45efa0be729bac5ababcdf60916dbcb4c9fd876322f1e359dff69e55de5b0a9f"
+  },
+  "newark": {
+    "input_sha256": "6206eef6b80465a7c0b8ae006fb2a70f7a8a0ea8cac12e39886dc553aef3337e"
+  },
+  "newcastle": {
+    "input_sha256": "4fc0592e37a697594650c1f67b7f11e7b57d168295126a9b027cb569aaffc496"
+  },
+  "newcastlenlr": {
+    "input_sha256": "51e77fd9dea2c6ef84f9f6dba76ef0a5d70ab30df0b66761ea3eb808cf95d9cd"
+  },
+  "ningbo": {
+    "input_sha256": "a65c956032b6ee6ee50e114d2dc604878370829e212e3e0d7b29575bdf2098a5"
+  },
+  "nizhny_novgorod": {
+    "input_sha256": "b155ca831f42bb3ec5d4db50d7e200a17ed937f219d424b3d118f8c699b65d77"
+  },
+  "noida": {
+    "input_sha256": "48a6e6b7d6976d42dc0ef2bc392cc0e823ad51935abc4332f6c2ca4c72c4e399"
+  },
+  "norfolk": {
+    "input_sha256": "dfb834197b0eee54351162ec2bf1b1867ab11493f964e08a39e9c799769c2cc9"
+  },
+  "novosibirsk": {
+    "input_sha256": "1dc1b682274071d1d0c8f38227f79bf60f1aab4e80df68d2026e39442189cc8c"
+  },
+  "nuremberg": {
+    "input_sha256": "c6e4baa15a45d600334e3e2ecab84e0ca21ec31147f15f53ac5f8dc253818b4d"
+  },
+  "nuremberg_s-bahn": {
+    "input_sha256": "002c90f5eeb0898448a834ee9d1114916d6f26587baa9c214c23ea0b7eed55b7"
+  },
+  "okinawa": {
+    "input_sha256": "de24f8e2f0e27db68dbbfa6288402291356969b8b1a11ebbc7aac35e0b34a59c"
+  },
+  "orlando": {
+    "input_sha256": "1fb7fbba328c315bdb4599b3deb5eb403e516c65b9148b57ed4e7bd266783fe6"
+  },
+  "osaka": {
+    "input_sha256": "3320c85000ca19254ac871c834db46493222485bf0c8901e4f5fb078ecf3c400"
+  },
+  "osaka_-_rapit": {
+    "input_sha256": "25a008d4e9e4acd9f41ed1baf9e304f293e92d1549361592190bd0d0c86e1575"
+  },
+  "oslo": {
+    "input_sha256": "f26c3b46eb24c2bb805eebd1179e8de555803dd6ac84f1e5fca6b0dfc4e54a49"
+  },
+  "ottawa": {
+    "input_sha256": "99f30e8a3f1479cc71ad45a0e61e0c467388452feb14ceb3f10db00b0c38f356"
+  },
+  "palembang": {
+    "input_sha256": "0eb241d90ddee535c13208cc699b4d00bc899ad4606bbf3416ce75f0495fa0fc"
+  },
+  "palma": {
+    "input_sha256": "afadac3f82168f6679f691fd7c0ee22ed10a1be2cd430949eca078cb873e1c20"
+  },
+  "panama_city": {
+    "input_sha256": "e1a2e2aade8ed7206f9bfdb169e3729aacb6159a1a0e11db43b45506390e4a3f"
+  },
+  "paris": {
+    "input_sha256": "09d169291714078e0636f91f4a624256fcfca4eba17fbe3011b1cdee15808265"
+  },
+  "paris_rer": {
+    "input_sha256": "40555ded080d76f72d1a95753508d3e9407d9f79497ed33933e45a5aa0014df6"
+  },
+  "patna": {
+    "input_sha256": "0e2bdcc8c9da0819470e249ea0bca7874cc8e26eb07840f6011b52e8991ea7fb"
+  },
+  "perth": {
+    "input_sha256": "2574d69b5d85f4a057689971ba61f0ca2e7f6fa0bd03f66c63e14763124cbdfd"
+  },
+  "philadelphia": {
+    "input_sha256": "2603f43c92e150337e433da90c7c85ee4d84928e86507c4559960998c01402e3"
+  },
+  "philadelphia_-_patco": {
+    "input_sha256": "0008756e1a75223a55e4bc06a2a9dae71b8ed4dd75c929f86d738f08a6924722"
+  },
+  "philadelphia_-_snjrg": {
+    "input_sha256": "4b852222844ee97e7bcef674524be076065393d5e41645154804e27978c27116"
+  },
+  "phoenix": {
+    "input_sha256": "99e930210047109cccb3475ca7a07f2525e35b178f78a449c2eda1c9489b3f31"
+  },
+  "pittsburgh": {
+    "input_sha256": "ee3dfbb622d3e4ec0322463cf96da9e2f983de74931cf715c2ec2dfa93ff78ee"
+  },
+  "portland": {
+    "input_sha256": "91e3c8483f385c29e7bbc4982bee95ad89c4a9ec7ebf46ae4e10abd6da17dade"
+  },
+  "porto": {
+    "input_sha256": "aab32f39e91ae67327ff1b90520e2f92844849356aa4ac6adac5827af2861371"
+  },
+  "porto_alegre": {
+    "input_sha256": "f6e2ed623487dc49cbabbf8d4f9b7555dbe0548362d527d1106f7ebc82c4c495"
+  },
+  "prague": {
+    "input_sha256": "ad0514f903eea61be92254cd0c5d6a75ca88638800243b774854731624539da1"
+  },
+  "pune": {
+    "input_sha256": "1ea12ebf4ed411060a58dcc3d1e97793362ce89bcc1fbde11726ca17a005644d"
+  },
+  "pyongyang": {
+    "input_sha256": "d7d02bd1855d9389bf8fa1d4d6bdfc9d4f8bc02c2294b372501fdaf2b5be3431"
+  },
+  "qingdao": {
+    "input_sha256": "419a1629f4e8e664b337f52b219e68676ef2570489b230741f533ab4436204b8"
+  },
+  "qingyuan": {
+    "input_sha256": "c585c6b3551bef6b8467167b99ad7580eb76567d8fd54bfc69d62685ca29b353"
+  },
+  "quito": {
+    "input_sha256": "7965ec3aa1ca9301f12eee35e2de08869f85c96d6180d3f9bb5f6d9b10ccffee"
+  },
+  "recife": {
+    "input_sha256": "b40c054c526ec4ae3edc6d51d38ab34f402d4c85a66bb7351105393bae1f9e26"
+  },
+  "rennes": {
+    "input_sha256": "84a31ac3792e003dce2d3e9b77494eb0e8d9ea9ff60f0af6422c2b449573be1a"
+  },
+  "rhein-ruhr": {
+    "input_sha256": "ebd20c77a9b9d6b11038f083ab76ed9a9114234d6ebb887159e26e36a0846c10"
+  },
+  "rhine-main_s-bahn": {
+    "input_sha256": "0db3e51f09ee0015196c7278dac75172e796f54fa53902aed199e7c152c5b946"
+  },
+  "riodejaneiro": {
+    "input_sha256": "67b55d4ca3b114e6db37c37d7e9ffdeb91bf7e70c735a4092b7ed826a3516b4c"
+  },
+  "rio_de_janeiro_-_supervia": {
+    "input_sha256": "34c2f10df7510cccbad1060dea50784f56969a3f0d34217a8228117d27cd781a"
+  },
+  "riyadh": {
+    "input_sha256": "462f347a44a49c93f77162298f5e0e96a22ff8520d25a5641de4dce0c7e29e95"
+  },
+  "rome": {
+    "input_sha256": "88cb8026c08f3884cd16b166b93c8553bf751d8ce1d39826b8545f3d6ad2b0a4"
+  },
+  "romeleonardoexpress": {
+    "input_sha256": "3d0c509d046b08afdcb1d15132b7a7bcdfa7192814d2fc82f4337dbee17a8a27"
+  },
+  "rostock": {
+    "input_sha256": "7d218816afbe05f6eb05c9982f300dc51f1f4746381b5c1e0d41da7e7d9bc5b9"
+  },
+  "rotterdam": {
+    "input_sha256": "c92ca3c631fbb49fcb9b5b3e7c84a6321fc2b604206e9929e5858190636c7a26"
+  },
+  "sacramento": {
+    "input_sha256": "f9d0151a56585a84aba65b038f98f613fc97266214b3af69e236d73ccf4b2e30"
+  },
+  "saint_petersburg": {
+    "input_sha256": "98f62436b152b5fb81bc2889ae7c9f54fbbd6ce6c930e403f384b7c024206cda"
+  },
+  "saitama": {
+    "input_sha256": "4c3b09b5782328a7bdd178eacb66f7ad1b2bcde161512d6a55cc784f4ca62ea1"
+  },
+  "saitama_-_ina": {
+    "input_sha256": "4fbb38ca496c9a451657174d858f8c008111a6475f7e097452b85aeb5a005afd"
+  },
+  "salt_lake_city": {
+    "input_sha256": "73064c3cfa28ce2bea8eedc2e076e216af40480d85b5ac42292b23a9a5b07718"
+  },
+  "salvador": {
+    "input_sha256": "b091f0b0ee0e62055bc283f2441ff1f6d2eca971933a4fdbc19a00c01440c67c"
+  },
+  "samara": {
+    "input_sha256": "697aa9fa80801b1c5054bc23efa59410706d5663ef32f1817031762617df8ca9"
+  },
+  "san_diego": {
+    "input_sha256": "7afe70cae8e2e1e8a51e6e415f21a2a5a1b4d6e5e426a34c6b3fa5f056432fad"
+  },
+  "bart": {
+    "input_sha256": "0c8ea71ad93e220c177cd21c91f2d1fc77c933b708ad12557fddb5c0591c376b"
+  },
+  "san_jos-santa_clara": {
+    "input_sha256": "6b7750f1bd27f20396ccfff606a1101304f73e019f534f3175311eff83b3dc0b"
+  },
+  "sanjuanpuertorico": {
+    "input_sha256": "3f1589f45b2287744aa96ac29c40c42d6d68cc5577bc7fe2032cd1e6834e98cf"
+  },
+  "santiago": {
+    "input_sha256": "9c0780425a112563e36f92e8b19e19174c8d2e8fb59e5501303cff5f548e39e1"
+  },
+  "santo_domingo": {
+    "input_sha256": "148d719ac30b4632b662350e3ea568ff55631a34fc72d992a9562fd554fad938"
+  },
+  "sapporo": {
+    "input_sha256": "269d94baae3f7468925cce2bb7405ce58962bb1b1d1ced5c98c236e440e0116e"
+  },
+  "sarajevo": {
+    "input_sha256": "bfefe9e5d32a867cf8eb2b70f598854efd3d5f379011b365a88b50d942dfd529"
+  },
+  "seattle": {
+    "input_sha256": "1473858f5ca6559bf995b8315006bd9494ab8d4419e1e03e30a6ffa17342d31b"
+  },
+  "sendai": {
+    "input_sha256": "708bb70de48a6dfbfe6f3df095fde97207d960236328eac9a4b0518adda97665"
+  },
+  "seoul": {
+    "input_sha256": "9ecf53675ae61ef4ead304b713adf71feeabed6c7c0965bebad04cf60ea1bafb"
+  },
+  "seville": {
+    "input_sha256": "53800150659709fa8df83a9f82a2d0d2b1bba5440aee19844b06e518411bbd2f"
+  },
+  "shanghai": {
+    "input_sha256": "d39cca4033d21a94992bbba751ca16bb143587fb09db496c1dfe5fc185f51ee9"
+  },
+  "shanghai_-_s-train": {
+    "input_sha256": "59b8ecc91c77d38c57acf74f20bf294c413765627d382cb59fd0e932cad50b78"
+  },
+  "shaoxing": {
+    "input_sha256": "e9c8d85fb32c8d4b652752534fa5945c561b43cb5746adb891ead116a63feaa8"
+  },
+  "shenyang": {
+    "input_sha256": "e1a0fa3eed15302e5bb26f0db56315332ce23f8f2d8abaa80667a6f87a800806"
+  },
+  "shenzhen": {
+    "input_sha256": "b5847989e5d9639efbf31d7248f5a338a7aa92b738cb5d5944bcafc50dd6189c"
+  },
+  "shijiazhuang": {
+    "input_sha256": "2e62d375462f42e39be117917562a2418795271168ac6894b99660882751a317"
+  },
+  "shiraz": {
+    "input_sha256": "73c405705121ce30da1de8c9ee44e683be9ffbafa16de21c6e2ebb2841fe801d"
+  },
+  "singapore": {
+    "input_sha256": "fddda62d6a55c41e87f79b43427fe77eb782a7248c3f257147058fc9425970bc"
+  },
+  "sobral": {
+    "input_sha256": "96ebe1081bfd3417fa7bac1e127e18d701e1fca52618e470c65b6dcb808a5967"
+  },
+  "sofia": {
+    "input_sha256": "5773ab79b7f8e23a502502b60b46a6f8397b4275f0d4cce12fdb96d398be7ae7"
+  },
+  "stlouis": {
+    "input_sha256": "1637d4248d614bd8dae10e985a1856d676a3a74cadd31565be987fdffafb0a67"
+  },
+  "stockholm": {
+    "input_sha256": "aeb8095b915a953d0eb8070ea60805a28948330261ee7c00535e12e1b3c3dc57"
+  },
+  "stuttgart": {
+    "input_sha256": "e284a02928e35758eef9002ef2062f2fd8c2a309e401bcf1e9d74b963a976b8d"
+  },
+  "stuttgart_s-bahn": {
+    "input_sha256": "6f5d440e252d45e61666d41233afab5b54cf7a6e4033a69e707da8f1cfd4eca6"
+  },
+  "suzhou": {
+    "input_sha256": "ec8801834b50a808d531c208b9871abe7be78da287c8b352e0b57e0c9c6a0ce5"
+  },
+  "sydney": {
+    "input_sha256": "d5460f955c17365b50ac3ab2de0d3f7d506411cf1f33deda2d639ed5e6ab0856"
+  },
+  "so_paulo": {
+    "input_sha256": "acb836719a36bbf673804bc46ccee0741b4d9f7b50cdb078e1d57933580480f2"
+  },
+  "so_paulo_-_cptm": {
+    "input_sha256": "8b8cb96c64870c0aaaa5d82d870512ecce6470fbfab7e9ea83ce87871831bac3"
+  },
+  "tabriz": {
+    "input_sha256": "3522cfad21c32a0896704525ffb5f95138c8119f7ac51120f336596d7b656a7f"
+  },
+  "taizhong": {
+    "input_sha256": "f306c53eb4821254d407b5f8348b7348447b78c965439e6121cd9b4159eb3c69"
+  },
+  "taichung": {
+    "input_sha256": "224788db77412e064bf85b0da2eb71f62cb2f9ab3a5af33304b02dbb3a99c43b"
+  },
+  "taipei": {
+    "input_sha256": "fb502e72099c74a3375ace6f1644fe46ba19f1fee4233656a21f039c46532a75"
+  },
+  "taiyuan": {
+    "input_sha256": "4202edd164383d22abc994d2a94197714a857e9f11030332a345edd5b9681fdf"
+  },
+  "taizhou": {
+    "input_sha256": "9e89470c8ccc826d4758d9589c1bbc29445e6704dd09f5de01ed371d52a0ffcf"
+  },
+  "taoyuan": {
+    "input_sha256": "1eedf41629ffa2be883b87762bf2da38f4a7ee71abbc765b0297160d37cbedb5"
+  },
+  "tashkent": {
+    "input_sha256": "2ea15d0633bfbd52f1582511e451b028855461621969205d5175124f1dec96c5"
+  },
+  "tbilisi": {
+    "input_sha256": "73705f250fa6269c7607356563ce0b40a0fe8c0702ad3acea23d214f16f709cb"
+  },
+  "tehran": {
+    "input_sha256": "aea3229e5b9682071d412c5432730764ad22e67855276f8f0adae2eb114b9307"
+  },
+  "tel_aviv": {
+    "input_sha256": "adb9b0a3fc58841215138568c8644b0f59f8b03d8505d4576bb0a8ccd64b6fbf"
+  },
+  "thessaloniki_": {
+    "input_sha256": "f89e610d282fc397336272656a250e63fbc3d33247d1465f63dfa46ee9536b8c"
+  },
+  "tianjin": {
+    "input_sha256": "68916b6ea8a4263cd72122aa8d4dbdf538a1f9a2455b183ed1473bb3b91a12f4"
+  },
+  "tokyo": {
+    "input_sha256": "317f3e981b24a209dbd6f96952ee230580e1015a9075f92bb73756e53553d673"
+  },
+  "tokyohanedamonorail": {
+    "input_sha256": "10fc9d972256aa02588459921f88ebf2b5e8b147ba93566d2deffa94ccb12b43"
+  },
+  "tokyo_-_keio_new_line": {
+    "input_sha256": "bf6e5c0100d560b105a98b597fcef6109e77f4c2afd7b8af70ce2665c4a58e10"
+  },
+  "tokyo_-_meguro_line": {
+    "input_sha256": "c278776b881be0a5fb790828638c49ef72a8a2c18484d3d59e9ff7089fff2d56"
+  },
+  "tokyo_-_nippori-toneri_liner": {
+    "input_sha256": "f7a17794a498115c084d9fd6ad9de60686466145318cb8b88c756edf2edf59df"
+  },
+  "tokyorinkai": {
+    "input_sha256": "9e52eae0c18e348c6ccfa696b74c2f656c3a8d73c657bdcaed5d8cc3b8af7ca4"
+  },
+  "tokyo_-_seibu_yurakucho-ikebukuro": {
+    "input_sha256": "3f63ac0f6ed8e293a761dc130067951929433ce152f1b32181a6ba7f1995e869"
+  },
+  "tokyo_-_skyliner": {
+    "input_sha256": "1fa63864950eb821c1993b4717d2f2b02318fab2d51f16fe410d9da8e1750391"
+  },
+  "tokyo_-_skytree_line": {
+    "input_sha256": "be51c5dd303cae1a881b468ce7c32aa5072f245361175f987ff7f342cacb1000"
+  },
+  "tokyo_-_tama_monorail": {
+    "input_sha256": "4ebc9a8f671742e9fde7dca479469ee75eb2dec5c7a4012352529e41c7e88999"
+  },
+  "tokyo_-_toei": {
+    "input_sha256": "fb27ba79ecd76689ec055bc377cf3dcb9c7c01bcf7c01507938e9cb80c92e839"
+  },
+  "tokyo_-_tsukuba_express": {
+    "input_sha256": "7078ab1072dd7d9e81c8e816890d970bad56abe72ced075e57578940f267e858"
+  },
+  "tokyoyurikamome": {
+    "input_sha256": "321bfe67428c9b188ebfab46b19cf15bf6807759494ffea5b2ac5226a1929cc1"
+  },
+  "toronto": {
+    "input_sha256": "bfcb18189f4ac7a97cff6578eeef8a555dd1d8a315497526f879e6305590fcc8"
+  },
+  "toulouse": {
+    "input_sha256": "00339fead25e8367fd78cf4bbb3036e119999910c3dfefc5dd92fe64e514fd95"
+  },
+  "tunis": {
+    "input_sha256": "d74a03c3163785cc105b80971031feb12caa379e69af3f235dec227ff7b23533"
+  },
+  "turin": {
+    "input_sha256": "b7e6dd08e8c0e5ef3c89e2a9f9dd8c908b621e50b44a77154b8c1c0422482383"
+  },
+  "valencia": {
+    "input_sha256": "c388a3e94c1e96b52369d35b72561ed490447070553a6a18935d0eef0b406f73"
+  },
+  "valenciacarabobo": {
+    "input_sha256": "d679c3a4edd11b546e3f44acb5d73be09baed87f3cb17aaa4c1d2e5e2722e6ca"
+  },
+  "vancouver": {
+    "input_sha256": "b168b82aada4cd3523e09f61d0fef6ebabfaae7e32485c3fc13abd4738224b01"
+  },
+  "vienna": {
+    "input_sha256": "b6d2251b52d78a8584ddb6e06ac10be38b343355d6cd1fdc945b787370d0d62d"
+  },
+  "vienna_s-bahn": {
+    "input_sha256": "8a3cd77c3770bf936521055b93ceaee9d1ffb6d5b4645d1118aa9a4c1ab089a8"
+  },
+  "volgograd": {
+    "input_sha256": "6bda678c6866b97f0b9cb1f315e57a2a921cff3088fa6203774035fe44b66eef"
+  },
+  "warsaw": {
+    "input_sha256": "e7eefa7401767e9d070273bab553d423a246ea810d5f07ae84d585df9265454a"
+  },
+  "washington_dc": {
+    "input_sha256": "3018e8a6be3109244be73aab4fcc02785bdc5ad28e5c98c1979965b74cb12bf0"
+  },
+  "waterloo": {
+    "input_sha256": "3d50541c16111b472fe027060d3445539b08c91c771e0f118f1f8a9b89da824c"
+  },
+  "wenzhou": {
+    "input_sha256": "7886edf528e2dad3921dbed4c6138209867e5c65886f851bc2860d8352b92fe2"
+  },
+  "wuhan": {
+    "input_sha256": "e0b705f959a6a74f435ce28be2d666da7a63f5063d158574664687288555b6bc"
+  },
+  "wuhu": {
+    "input_sha256": "bc19347d91d44da561d35df6ac7aca2e44a6a02041c592d8617bc44156b54c51"
+  },
+  "wuxi": {
+    "input_sha256": "9ad3cc4b9c81c0c2971720f07d9db059ccac64a9288c076823946bd6da1feab5"
+  },
+  "xiamen": {
+    "input_sha256": "bbf902fdde47aba98864b7a266f76e64871d7f7f02fa184496648a7a4bf39405"
+  },
+  "xiangtan": {
+    "input_sha256": "8fc37ce79ca22fea82dd2b94db0da6d6a049f78f4f54b33e5c8b124fee12f359"
+  },
+  "xiangxi": {
+    "input_sha256": "005e8bda99bb1bb144c4879fb7e31293d6b7bb5d355b6104c820e9cc22b53962"
+  },
+  "xian": {
+    "input_sha256": "3999f98f20b016dd203d5f002be40bc7c33f1552c41d824e94042a45253b8d43"
+  },
+  "xuchang": {
+    "input_sha256": "a2c6c627ce5bc6b0af1ff432225a084b1addf0d3cc3be663eaf988e4bd1003c9"
+  },
+  "xuzhou": {
+    "input_sha256": "67bf49132e23cb75f576254cf94a6d2e981d479eb4a2e23c87dd198708747db1"
+  },
+  "yekaterinburg": {
+    "input_sha256": "fca2bba70c0d54a1cf31d8d941ca489485ca18e9ac3940269c393b0ca9d317b1"
+  },
+  "yerevan": {
+    "input_sha256": "17b666dae6deedb911682e466fa8432a0757ad91c2d04288417e485b1fddc00c"
+  },
+  "yokohama": {
+    "input_sha256": "888424efe967c1f03203210a01825fddcfd2cf528d3f86129014486c9ed83410"
+  },
+  "yokohama_-_denentoshi": {
+    "input_sha256": "be0a49bb8d513158427d9577d816e06b316bbe9e82df77675b5262653527e325"
+  },
+  "yokohama_-_minatomirai": {
+    "input_sha256": "e79e4d2b87eeb0ac8781617f0b68b1532dbdeeecdedb369e27a59e2f86b3a46d"
+  },
+  "zhengzhou": {
+    "input_sha256": "861ffc99519a60c9e28bde85cf99a755323aa1922f93ec8d62790d9b244c6211"
+  },
+  "ziyang": {
+    "input_sha256": "db6a8833b0424a8ba972d0bec89ce0b3fdf22a729fa94dfab03d437d46457873"
+  },
+  "wulumuqi": {
+    "input_sha256": "80bdd497c0ef5018626de0f7997adf2ff2b52d9fc4eb510eeb362e9659b42a06"
+  }
+}
